@@ -8,9 +8,9 @@ RED = "#b02a2a"
 BLUE = "#1f5fa8"
 DCOL, CCOL, ECOL, FCOL = "#8c6a36", "#5a3d12", "#a5814a", "#c08a3e"
 
-FW = 1540            # floor width
+FW = 1530            # floor width (measured mid-cabin)
 CX = FW / 2          # centre line
-SET = 20             # set-back from the rear edge of the floor
+SET = 140            # set-back from the rear edge of the floor (rear door pillars narrow the last ~120)
 TY = SET + 1200      # line T: back face of C
 D_X = (CX - 527, CX - 9, CX + 509)       # left faces of the D boards
 A0 = CX - 750        # left edge of the top panels
@@ -41,7 +41,7 @@ def build():
          t(W / 2, 44, "明天的组装图（按你量的实际尺寸 · 单位毫米）", 28, bold=True)]
     S = 0.52
     ox, oy = 150, 150
-    LEN = 2000
+    LEN = 2120
 
     def X(x):
         return ox + x * S
@@ -57,6 +57,15 @@ def build():
 
     o.append(t(X(FW / 2), oy - 34, "俯视图 · 下面是尾门，左边是左墙", 17, bold=True))
     o.append(box(0, 0, FW, LEN, "#f4efe6", sw=2.5, stroke="#6b6b6b"))
+    # rear door pillars and the open step well on the left
+    for pts in (((0, 0), (110, 0), (0, 125)), ((FW, 0), (FW - 110, 0), (FW, 125))):
+        d = " ".join(f"{X(a):.1f},{Y(b):.1f}" for a, b in pts)
+        o.append(f'<polygon points="{d}" fill="#6b6b6b"/>')
+    o.append(t(X(60), Y(-30) , "门柱", 12, fill="#444"))
+    o.append(t(X(FW - 60), Y(-30), "门柱", 12, fill="#444"))
+    o.append(box(0, 1710, 170, LEN, "#2b2b2b", extra='fill-opacity="0.75"'))
+    o.append(t(X(85), Y(2060), "台阶坑", 12, fill="#fff"))
+    o.append(t(X(85), Y(2010), "从171起", 11, fill="#fff"))
     for x0 in (0, FW - 210):
         o.append(box(x0, 490, x0 + 210, 1190, "#bdbdbd", extra='fill-opacity="0.7"'))
         o.append(t(X(x0 + 105), Y(840) + 5, "轮拱", 13))
@@ -73,10 +82,10 @@ def build():
     o.append(t(X(A0 + 660), Y(1380), "收纳箱", 14, fill="#666"))
     # reference lines
     o.append(ln(X(CX), Y(-40), X(CX), Y(LEN) - 0, BLUE, 1.5, 'stroke-dasharray="14 5 3 5"'))
-    o.append(t(X(CX) + 6, Y(LEN) + 18, "中线", 14, "start", BLUE, True))
+    o.append(t(X(CX) + 6, Y(LEN) - 8, "中线", 14, "start", BLUE, True))
     o.append(ln(X(0), Y(TY), X(FW), Y(TY), BLUE, 1.5, 'stroke-dasharray="14 5 3 5"'))
     o.append(t(X(0) - 8, Y(TY) - 4, "T 线", 15, "end", BLUE, True))
-    o.append(t(X(0) - 8, Y(TY) + 16, "离后边缘 1220", 12, "end", BLUE))
+    o.append(t(X(0) - 8, Y(TY) + 16, "离后边缘 1340", 12, "end", BLUE))
     # boards
     names = ("D-左", "D-中", "D-右")
     for xx, nm in zip(D_X, names):
@@ -88,7 +97,7 @@ def build():
     o.append(box(E_MID, TY + 18, E_MID + 18, FOOT1, ECOL))
     o.append(box(E_RIGHT, TY + 18, E_RIGHT + 18, FOOT1, ECOL))
     o.append(box(A0 + 440, TY + 170, A0 + 458, TY + 170 + 296, FCOL))
-    o.append(t(X(A0 + 18) + 8, Y(FOOT1) - 8, "E①（高400）", 13, "start", "#6b4d1c", True))
+    o.append(t(X(180), Y(FOOT1) - 8, "E①（高400）", 13, "start", "#6b4d1c", True))
     o.append(t(X(E_MID) - 6, Y(FOOT1) - 8, "E②（高399）", 13, "end", "#6b4d1c", True))
     o.append(t(X(E_RIGHT) + 26, Y(FOOT1) - 8, "E③（高395）", 13, "start", "#6b4d1c", True))
     o.append(t(X(A0 + 458) + 8, Y(TY + 320) + 5, "F（B1 正中间）", 14, "start", "#8a5a1c", True))
@@ -110,7 +119,7 @@ def build():
     for x in (D_X[0] + 40, D_X[1] + 40, D_X[2] - 22):
         o.append(br(x, TY - 14, RED))
     for y in (150, 450):
-        o.append(br(A0 + 32, TY + 18 + y))
+        o.append(br(A0 + 32, TY + 18 + (80 if y == 150 else 280)))
         o.append(br(E_MID - 14, TY + 18 + y))
         o.append(br(E_RIGHT - 14, TY + 18 + y))
     for y in (60, 240):
@@ -127,7 +136,7 @@ def build():
     o.append(t(X(D_X[0]), yb + 22, "D-左的左面", 13, "end", BLUE))
     o.append(t(X(D_X[2]), yb + 22, "D-右的左面", 13, "start", BLUE))
     o.append(t(X(FW / 2), yb + 52, "尾门", 16, bold=True))
-    o.append(t(X(-10), Y(SET / 2) + 5, "后退 20", 12, "end", BLUE))
+    o.append(t(X(-10), Y(SET / 2) + 5, "后退 140", 12, "end", BLUE))
     # legend
     ly = Y(0) + 110
     o.append(r(ox, ly, 14, 14, "#2f3b44"))
@@ -144,15 +153,16 @@ def build():
     lines = [
         ("上午：固定床（约 4.5 小时）", True),
         ("1. 拆旧床，清空，扫地。旧角码和螺丝留着。", False),
-        ("2. 画线。量地板宽度，在后边缘和 1220 处各找出正中间，", False),
-        ("    用 A 板的长边当直尺连成“中线”。再画 T 线（离后边缘 1220）。", False),
+        ("2. 画线。在离后边缘 140 和 1340 两处各量出地板正中间，", False),
+        ("    用 A 板的长边当直尺连成“中线”。再画 T 线（离后边缘 1340）。", False),
         ("    从中线往左量 527、9，往右量 509，画三条和中线平行的线。", False),
-        ("3. 立 D：每块 D 的左面贴着自己的线，车头那一头顶到 T 线。", False),
+        ("3. 立 D：每块 D 的左面贴着自己的线，车头那一头顶到 T 线", False),
+        ("    （D 的车尾端离地板后边缘 140，让开门柱）。", True),
         ("    把角码平的那边用短螺丝拧进地板。", False),
         ("4. 立 C：贴着三块 D 的车头端，左右居中。", False),
         ("    前面用 3 个角码拧到地板；后面用 3 个小角码把 C 和每块 D 连起来。", False),
         ("5. 把箱子推进巷道试一下。把一块 A 放上去，轻轻关尾门，", False),
-        ("    确认不顶到门。顶到就整体往车头挪一点再固定。", True),
+        ("    确认 A 板两角不碰门柱、不顶到门。碰到就整体再往车头挪。", True),
         ("6. 盖两块 A：左右居中，先放靠尾门的，再放靠车头的。", False),
         ("    确认铅笔线正对下面的 D，用 3 毫米钻头钻约 40 深，拧长螺丝。", False),
         ("", False),
@@ -169,6 +179,8 @@ def build():
         ("· 进地板和装角码只用短螺丝（T15 批头）；床面板用长螺丝（T20 批头）。", False),
         ("· C、F、E③ 比别的矮 4–5 毫米，是正常的，不用垫。余料那块会比 B1 低一点。", False),
         ("· F 比 E 矮 4 毫米：在 F 顶上垫一片硬纸板，让它顶住 B1。", False),
+        ("· E① 的车头那一段悬在左边台阶坑上面，没关系；它的角码装在有地板的那段。", False),
+        ("· D 靠墙那面的角码如果正好对着轮拱、电钻伸不进，就拆下来往车尾方向挪。", False),
         ("· 装完后右前角 约 325 × 600 是空的，这趟放高的东西，以后装柜子。", False),
     ]
     yy = 150
