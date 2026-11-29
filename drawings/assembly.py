@@ -69,7 +69,8 @@ def build():
     o.append(box(D_X[1] + 28, 110, D_X[2] - 10, 530, "#c9c2dd", extra=hint))
     o.append(t(X(CX + 250), Y(320), "20寸箱", 13, fill="#55498a"))
     o.append(t(X(CX - 268), Y(200), "鞋、脏衣袋", 13, fill="#666"))
-    o.append(t(X(470), Y(1530), "收纳箱（从过道拿）", 14, fill="#666"))
+    o.append(t(X(A0 + 230), Y(1380), "收纳箱", 14, fill="#666"))
+    o.append(t(X(A0 + 660), Y(1380), "收纳箱", 14, fill="#666"))
     # reference lines
     o.append(ln(X(CX), Y(-40), X(CX), Y(LEN) - 0, BLUE, 1.5, 'stroke-dasharray="14 5 3 5"'))
     o.append(t(X(CX) + 6, Y(LEN) + 18, "中线", 14, "start", BLUE, True))
@@ -86,11 +87,11 @@ def build():
     o.append(box(A0, TY + 18, A0 + 18, FOOT1, ECOL))
     o.append(box(E_MID, TY + 18, E_MID + 18, FOOT1, ECOL))
     o.append(box(E_RIGHT, TY + 18, E_RIGHT + 18, FOOT1, ECOL))
-    o.append(box(E_MID + 18, TY + 170, E_MID + 36, TY + 170 + 296, FCOL))
+    o.append(box(A0 + 440, TY + 170, A0 + 458, TY + 170 + 296, FCOL))
     o.append(t(X(A0 + 18) + 8, Y(FOOT1) - 8, "E①（高400）", 13, "start", "#6b4d1c", True))
     o.append(t(X(E_MID) - 6, Y(FOOT1) - 8, "E②（高399）", 13, "end", "#6b4d1c", True))
     o.append(t(X(E_RIGHT) + 26, Y(FOOT1) - 8, "E③（高395）", 13, "start", "#6b4d1c", True))
-    o.append(t(X(E_MID + 36) + 6, Y(TY + 320) + 5, "F", 15, "start", "#8a5a1c", True))
+    o.append(t(X(A0 + 458) + 8, Y(TY + 320) + 5, "F（B1 正中间）", 14, "start", "#8a5a1c", True))
     # panels (dashed)
     dash = 'stroke-dasharray="10 5"'
     for (x0, y0, x1, y1, lab, lx, ly) in (
@@ -113,7 +114,7 @@ def build():
         o.append(br(E_MID - 14, TY + 18 + y))
         o.append(br(E_RIGHT - 14, TY + 18 + y))
     for y in (60, 240):
-        o.append(br(E_MID + 50, TY + 170 + y))
+        o.append(br(A0 + 426, TY + 170 + y))
     # dimensions for D lines
     yb = Y(0) + 40
     for xx, lab in ((D_X[0], "527"), (D_X[2], "509")):
@@ -158,7 +159,8 @@ def build():
         ("晚上：床脚段（约 1.5 小时）", True),
         ("7. E①贴左边，放在 B1 左边缘正下方；E②放在 B1 右边缘正下方。", False),
         ("    先把 B1 摆上去比好位置，再用角码把 E 固定到地板。", False),
-        ("8. F 紧贴 E②的右面，前后居中。余料板摆上去，E③放在它右边缘正下方。", False),
+        ("8. F 放在 B1 正中间下面（左面离 B1 左边缘 440），前后居中。", True),
+        ("    余料板摆上去，E③放在它右边缘正下方。", False),
         ("9. B1 和余料都往后顶紧 A 板，钻孔、拧长螺丝进 E 和 F。", False),
         ("10. 磨掉毛刺，铺床垫，两个人坐上去、跪上去试。", False),
         ("", False),
@@ -166,7 +168,7 @@ def build():
         ("· A 板上的线改成：从一头量 232、750、1268（之前的 239、757、1275 作废）。", True),
         ("· 进地板和装角码只用短螺丝（T15 批头）；床面板用长螺丝（T20 批头）。", False),
         ("· C、F、E③ 比别的矮 4–5 毫米，是正常的，不用垫。余料那块会比 B1 低一点。", False),
-        ("· B1 中间跨度大，别站在上面。想更稳，用旧床的木料在中间顶一根腿。", False),
+        ("· F 比 E 矮 4 毫米：在 F 顶上垫一片硬纸板，让它顶住 B1。", False),
         ("· 装完后右前角 约 325 × 600 是空的，这趟放高的东西，以后装柜子。", False),
     ]
     yy = 150
