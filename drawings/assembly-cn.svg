@@ -5,6 +5,10 @@
 <rect x="150.0" y="150.0" width="795.6" height="1102.4" fill="#f4efe6" stroke="#6b6b6b" stroke-width="2.5" />
 <polygon points="150.0,1252.4 207.2,1252.4 150.0,1187.4" fill="#6b6b6b"/>
 <polygon points="945.6,1252.4 888.4,1252.4 945.6,1187.4" fill="#6b6b6b"/>
+<line x1="209.8" y1="1242.0" x2="157.8" y2="1179.6" stroke="#b02a2a" stroke-width="3" />
+<line x1="885.8" y1="1242.0" x2="937.8" y2="1179.6" stroke="#b02a2a" stroke-width="3" />
+<text x="235.8" y="1221.2" font-size="12" text-anchor="start" fill="#b02a2a" font-weight="bold">锯掉这个角</text>
+<text x="859.8" y="1221.2" font-size="12" text-anchor="end" fill="#b02a2a" font-weight="bold">锯掉这个角</text>
 <text x="181.2" y="1268.0" font-size="12" text-anchor="middle" fill="#444">门柱</text>
 <text x="914.4" y="1268.0" font-size="12" text-anchor="middle" fill="#444">门柱</text>
 <rect x="150.0" y="150.0" width="88.4" height="213.2" fill="#2b2b2b" stroke="#3a3a3a" stroke-width="1.2" fill-opacity="0.75"/>
@@ -25,50 +29,50 @@
 <text x="501.0" y="534.8" font-size="14" text-anchor="middle" fill="#666">收纳箱</text>
 <line x1="547.8" y1="1273.2" x2="547.8" y2="150.0" stroke="#1f5fa8" stroke-width="1.5" stroke-dasharray="14 5 3 5"/>
 <text x="553.8" y="142.0" font-size="14" text-anchor="start" fill="#1f5fa8" font-weight="bold">中线</text>
-<line x1="150.0" y1="555.6" x2="945.6" y2="555.6" stroke="#1f5fa8" stroke-width="1.5" stroke-dasharray="14 5 3 5"/>
-<text x="142.0" y="551.6" font-size="15" text-anchor="end" fill="#1f5fa8" font-weight="bold">T 线</text>
-<text x="142.0" y="571.6" font-size="12" text-anchor="end" fill="#1f5fa8">离后边缘 1340</text>
-<rect x="273.8" y="555.6" width="9.4" height="624.0" fill="#8c6a36" stroke="#3a3a3a" stroke-width="1.2" />
-<text x="278.4" y="1199.6" font-size="14" text-anchor="middle" fill="#8c6a36" font-weight="bold">D-左</text>
-<rect x="543.1" y="555.6" width="9.4" height="624.0" fill="#8c6a36" stroke="#3a3a3a" stroke-width="1.2" />
-<text x="547.8" y="1199.6" font-size="14" text-anchor="middle" fill="#8c6a36" font-weight="bold">D-中</text>
-<rect x="812.5" y="555.6" width="9.4" height="624.0" fill="#8c6a36" stroke="#3a3a3a" stroke-width="1.2" />
-<text x="817.2" y="1199.6" font-size="14" text-anchor="middle" fill="#8c6a36" font-weight="bold">D-右</text>
-<rect x="157.8" y="546.2" width="779.5" height="9.4" fill="#5a3d12" stroke="#3a3a3a" stroke-width="1.2" />
-<text x="615.4" y="547.6" font-size="17" text-anchor="middle" fill="#5a3d12" font-weight="bold">C</text>
-<rect x="157.8" y="235.3" width="9.4" height="311.0" fill="#a5814a" stroke="#3a3a3a" stroke-width="1.2" />
-<rect x="615.4" y="235.3" width="9.4" height="311.0" fill="#a5814a" stroke="#3a3a3a" stroke-width="1.2" />
-<rect x="769.8" y="235.3" width="9.4" height="311.0" fill="#a5814a" stroke="#3a3a3a" stroke-width="1.2" />
-<rect x="386.6" y="313.3" width="9.4" height="153.9" fill="#c08a3e" stroke="#3a3a3a" stroke-width="1.2" />
-<text x="243.6" y="227.3" font-size="13" text-anchor="start" fill="#6b4d1c" font-weight="bold">E①（高400）</text>
-<text x="609.4" y="227.3" font-size="13" text-anchor="end" fill="#6b4d1c" font-weight="bold">E②（高399）</text>
-<text x="795.8" y="227.3" font-size="13" text-anchor="start" fill="#6b4d1c" font-weight="bold">E③（高395）</text>
-<text x="404.0" y="394.2" font-size="14" text-anchor="start" fill="#8a5a1c" font-weight="bold">F（B1 正中间）</text>
-<rect x="157.8" y="867.6" width="780.0" height="312.0" fill="none" stroke="#b02a2a" stroke-width="2" stroke-dasharray="10 5"/>
+<line x1="150.0" y1="618.0" x2="945.6" y2="618.0" stroke="#1f5fa8" stroke-width="1.5" stroke-dasharray="14 5 3 5"/>
+<text x="142.0" y="614.0" font-size="15" text-anchor="end" fill="#1f5fa8" font-weight="bold">T 线</text>
+<text x="142.0" y="634.0" font-size="12" text-anchor="end" fill="#1f5fa8">离后边缘 1220</text>
+<rect x="273.8" y="618.0" width="9.4" height="624.0" fill="#8c6a36" stroke="#3a3a3a" stroke-width="1.2" />
+<text x="278.4" y="1262.0" font-size="14" text-anchor="middle" fill="#8c6a36" font-weight="bold">D-左</text>
+<rect x="543.1" y="618.0" width="9.4" height="624.0" fill="#8c6a36" stroke="#3a3a3a" stroke-width="1.2" />
+<text x="547.8" y="1262.0" font-size="14" text-anchor="middle" fill="#8c6a36" font-weight="bold">D-中</text>
+<rect x="812.5" y="618.0" width="9.4" height="624.0" fill="#8c6a36" stroke="#3a3a3a" stroke-width="1.2" />
+<text x="817.2" y="1262.0" font-size="14" text-anchor="middle" fill="#8c6a36" font-weight="bold">D-右</text>
+<rect x="157.8" y="608.6" width="779.5" height="9.4" fill="#5a3d12" stroke="#3a3a3a" stroke-width="1.2" />
+<text x="615.4" y="610.0" font-size="17" text-anchor="middle" fill="#5a3d12" font-weight="bold">C</text>
+<rect x="157.8" y="297.7" width="9.4" height="311.0" fill="#a5814a" stroke="#3a3a3a" stroke-width="1.2" />
+<rect x="615.4" y="297.7" width="9.4" height="311.0" fill="#a5814a" stroke="#3a3a3a" stroke-width="1.2" />
+<rect x="769.8" y="297.7" width="9.4" height="311.0" fill="#a5814a" stroke="#3a3a3a" stroke-width="1.2" />
+<rect x="386.6" y="375.7" width="9.4" height="153.9" fill="#c08a3e" stroke="#3a3a3a" stroke-width="1.2" />
+<text x="243.6" y="289.7" font-size="13" text-anchor="start" fill="#6b4d1c" font-weight="bold">E①（高400）</text>
+<text x="609.4" y="289.7" font-size="13" text-anchor="end" fill="#6b4d1c" font-weight="bold">E②（高399）</text>
+<text x="795.8" y="289.7" font-size="13" text-anchor="start" fill="#6b4d1c" font-weight="bold">E③（高395）</text>
+<text x="404.0" y="456.6" font-size="14" text-anchor="start" fill="#8a5a1c" font-weight="bold">F（B1 正中间）</text>
+<rect x="157.8" y="930.0" width="780.0" height="312.0" fill="none" stroke="#b02a2a" stroke-width="2" stroke-dasharray="10 5"/>
 <text x="677.8" y="1221.2" font-size="16" text-anchor="middle" fill="#b02a2a" font-weight="bold">A（600 宽那块）</text>
-<rect x="157.8" y="557.7" width="780.0" height="309.9" fill="none" stroke="#b02a2a" stroke-width="2" stroke-dasharray="10 5"/>
+<rect x="157.8" y="620.1" width="780.0" height="309.9" fill="none" stroke="#b02a2a" stroke-width="2" stroke-dasharray="10 5"/>
 <text x="350.2" y="654.4" font-size="16" text-anchor="middle" fill="#b02a2a" font-weight="bold">A（596 宽那块）</text>
-<rect x="157.8" y="245.7" width="467.0" height="312.0" fill="none" stroke="#b02a2a" stroke-width="2" stroke-dasharray="10 5"/>
+<rect x="157.8" y="308.1" width="467.0" height="312.0" fill="none" stroke="#b02a2a" stroke-width="2" stroke-dasharray="10 5"/>
 <text x="391.8" y="368.4" font-size="16" text-anchor="middle" fill="#b02a2a" font-weight="bold">B1</text>
-<rect x="624.8" y="245.7" width="154.4" height="312.0" fill="none" stroke="#b02a2a" stroke-width="2" stroke-dasharray="10 5"/>
+<rect x="624.8" y="308.1" width="154.4" height="312.0" fill="none" stroke="#b02a2a" stroke-width="2" stroke-dasharray="10 5"/>
 <text x="702.8" y="368.4" font-size="16" text-anchor="middle" fill="#b02a2a" font-weight="bold">余料</text>
-<rect x="779.2" y="235.3" width="166.4" height="311.0" fill="#e8f1e4" stroke="#5c8a4a" stroke-width="1.2" stroke-dasharray="5 4"/>
-<text x="862.4" y="384.0" font-size="14" text-anchor="middle" fill="#3f6b2e" font-weight="bold">空着</text>
-<text x="862.4" y="415.2" font-size="14" text-anchor="middle" fill="#3f6b2e" font-weight="bold">留给柜子</text>
-<rect x="223.6" y="533.0" width="14" height="14" fill="#2f3b44" stroke="#fff" stroke-width="1"/>
-<rect x="410.8" y="533.0" width="14" height="14" fill="#2f3b44" stroke="#fff" stroke-width="1"/>
-<rect x="696.8" y="533.0" width="14" height="14" fill="#2f3b44" stroke="#fff" stroke-width="1"/>
-<rect x="287.6" y="555.9" width="14" height="14" fill="#b02a2a" stroke="#fff" stroke-width="1"/>
-<rect x="556.9" y="555.9" width="14" height="14" fill="#b02a2a" stroke="#fff" stroke-width="1"/>
-<rect x="794.0" y="555.9" width="14" height="14" fill="#b02a2a" stroke="#fff" stroke-width="1"/>
-<rect x="167.4" y="497.6" width="14" height="14" fill="#2f3b44" stroke="#fff" stroke-width="1"/>
-<rect x="601.1" y="461.2" width="14" height="14" fill="#2f3b44" stroke="#fff" stroke-width="1"/>
-<rect x="755.6" y="461.2" width="14" height="14" fill="#2f3b44" stroke="#fff" stroke-width="1"/>
-<rect x="167.4" y="393.6" width="14" height="14" fill="#2f3b44" stroke="#fff" stroke-width="1"/>
-<rect x="601.1" y="305.2" width="14" height="14" fill="#2f3b44" stroke="#fff" stroke-width="1"/>
-<rect x="755.6" y="305.2" width="14" height="14" fill="#2f3b44" stroke="#fff" stroke-width="1"/>
-<rect x="372.3" y="429.0" width="14" height="14" fill="#2f3b44" stroke="#fff" stroke-width="1"/>
-<rect x="372.3" y="335.4" width="14" height="14" fill="#2f3b44" stroke="#fff" stroke-width="1"/>
+<rect x="779.2" y="297.7" width="166.4" height="311.0" fill="#e8f1e4" stroke="#5c8a4a" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="862.4" y="446.4" font-size="14" text-anchor="middle" fill="#3f6b2e" font-weight="bold">空着</text>
+<text x="862.4" y="477.6" font-size="14" text-anchor="middle" fill="#3f6b2e" font-weight="bold">留给柜子</text>
+<rect x="223.6" y="595.4" width="14" height="14" fill="#2f3b44" stroke="#fff" stroke-width="1"/>
+<rect x="410.8" y="595.4" width="14" height="14" fill="#2f3b44" stroke="#fff" stroke-width="1"/>
+<rect x="696.8" y="595.4" width="14" height="14" fill="#2f3b44" stroke="#fff" stroke-width="1"/>
+<rect x="287.6" y="618.3" width="14" height="14" fill="#b02a2a" stroke="#fff" stroke-width="1"/>
+<rect x="556.9" y="618.3" width="14" height="14" fill="#b02a2a" stroke="#fff" stroke-width="1"/>
+<rect x="794.0" y="618.3" width="14" height="14" fill="#b02a2a" stroke="#fff" stroke-width="1"/>
+<rect x="167.4" y="560.0" width="14" height="14" fill="#2f3b44" stroke="#fff" stroke-width="1"/>
+<rect x="601.1" y="523.6" width="14" height="14" fill="#2f3b44" stroke="#fff" stroke-width="1"/>
+<rect x="755.6" y="523.6" width="14" height="14" fill="#2f3b44" stroke="#fff" stroke-width="1"/>
+<rect x="167.4" y="456.0" width="14" height="14" fill="#2f3b44" stroke="#fff" stroke-width="1"/>
+<rect x="601.1" y="367.6" width="14" height="14" fill="#2f3b44" stroke="#fff" stroke-width="1"/>
+<rect x="755.6" y="367.6" width="14" height="14" fill="#2f3b44" stroke="#fff" stroke-width="1"/>
+<rect x="372.3" y="491.4" width="14" height="14" fill="#2f3b44" stroke="#fff" stroke-width="1"/>
+<rect x="372.3" y="397.8" width="14" height="14" fill="#2f3b44" stroke="#fff" stroke-width="1"/>
 <line x1="273.8" y1="1286.4" x2="273.8" y2="1298.4" stroke="#1f5fa8" stroke-width="1.5" />
 <line x1="812.5" y1="1286.4" x2="812.5" y2="1298.4" stroke="#1f5fa8" stroke-width="1.5" />
 <line x1="273.8" y1="1292.4" x2="547.8" y2="1292.4" stroke="#1f5fa8" stroke-width="1.5" />
@@ -79,7 +83,7 @@
 <text x="273.8" y="1314.4" font-size="13" text-anchor="end" fill="#1f5fa8">D-左的左面</text>
 <text x="812.5" y="1314.4" font-size="13" text-anchor="start" fill="#1f5fa8">D-右的左面</text>
 <text x="547.8" y="1344.4" font-size="16" text-anchor="middle" fill="#1d1d1d" font-weight="bold">尾门</text>
-<text x="144.8" y="1221.0" font-size="12" text-anchor="end" fill="#1f5fa8">后退 140</text>
+<text x="144.8" y="1252.2" font-size="12" text-anchor="end" fill="#1f5fa8">后退 20</text>
 <rect x="150.0" y="1362.4" width="14.0" height="14.0" fill="#2f3b44" stroke="#3a3a3a" stroke-width="1.2" />
 <text x="172.0" y="1374.4" font-size="14" text-anchor="start" fill="#1d1d1d">明天现场装的角码（拧在板上和地板上）</text>
 <rect x="480.0" y="1362.4" width="14.0" height="14.0" fill="#b02a2a" stroke="#3a3a3a" stroke-width="1.2" />
@@ -90,46 +94,49 @@
 <text x="380.0" y="1405.4" font-size="14" text-anchor="start" fill="#1d1d1d">要在地板上画的铅笔线</text>
 <text x="1010.0" y="150.0" font-size="16" text-anchor="start" fill="#b02a2a" font-weight="bold">上午：固定床（约 4.5 小时）</text>
 <text x="1010.0" y="181.0" font-size="15" text-anchor="start" fill="#1d1d1d">1. 拆旧床，清空，扫地。旧角码和螺丝留着。</text>
-<text x="1010.0" y="212.0" font-size="15" text-anchor="start" fill="#1d1d1d">2. 画线。在离后边缘 140 和 1340 两处各量出地板正中间，</text>
-<text x="1010.0" y="243.0" font-size="15" text-anchor="start" fill="#1d1d1d">    用 A 板的长边当直尺连成“中线”。再画 T 线（离后边缘 1340）。</text>
+<text x="1010.0" y="212.0" font-size="15" text-anchor="start" fill="#1d1d1d">2. 画线。在离后边缘 200 和 1220 两处各量出地板正中间，</text>
+<text x="1010.0" y="243.0" font-size="15" text-anchor="start" fill="#1d1d1d">    用 A 板的长边当直尺连成“中线”。再画 T 线（离后边缘 1220）。</text>
 <text x="1010.0" y="274.0" font-size="15" text-anchor="start" fill="#1d1d1d">    从中线往左量 527、9，往右量 509，画三条和中线平行的线。</text>
 <text x="1010.0" y="305.0" font-size="15" text-anchor="start" fill="#1d1d1d">3. 立 D：每块 D 的左面贴着自己的线，车头那一头顶到 T 线</text>
-<text x="1010.0" y="336.0" font-size="15" text-anchor="start" fill="#b02a2a">    （D 的车尾端离地板后边缘 140，让开门柱）。</text>
+<text x="1010.0" y="336.0" font-size="15" text-anchor="start" fill="#1d1d1d">    （D 在门柱里面，碰不到门柱）。</text>
 <text x="1010.0" y="367.0" font-size="15" text-anchor="start" fill="#1d1d1d">    把角码平的那边用短螺丝拧进地板。</text>
 <text x="1010.0" y="398.0" font-size="15" text-anchor="start" fill="#1d1d1d">4. 立 C：贴着三块 D 的车头端，左右居中。</text>
 <text x="1010.0" y="429.0" font-size="15" text-anchor="start" fill="#1d1d1d">    前面用 3 个角码拧到地板；后面用 3 个小角码把 C 和每块 D 连起来。</text>
-<text x="1010.0" y="460.0" font-size="15" text-anchor="start" fill="#1d1d1d">5. 把箱子推进巷道试一下。把一块 A 放上去，轻轻关尾门，</text>
-<text x="1010.0" y="491.0" font-size="15" text-anchor="start" fill="#b02a2a">    确认 A 板两角不碰门柱、不顶到门。碰到就整体再往车头挪。</text>
-<text x="1010.0" y="522.0" font-size="15" text-anchor="start" fill="#1d1d1d">6. 盖两块 A：左右居中，先放靠尾门的，再放靠车头的。</text>
-<text x="1010.0" y="553.0" font-size="15" text-anchor="start" fill="#1d1d1d">    确认铅笔线正对下面的 D，用 3 毫米钻头钻约 40 深，拧长螺丝。</text>
-<text x="1010.0" y="600.0" font-size="16" text-anchor="start" fill="#b02a2a" font-weight="bold">晚上：床脚段（约 1.5 小时）</text>
-<text x="1010.0" y="631.0" font-size="15" text-anchor="start" fill="#1d1d1d">7. E①贴左边，放在 B1 左边缘正下方；E②放在 B1 右边缘正下方。</text>
-<text x="1010.0" y="662.0" font-size="15" text-anchor="start" fill="#1d1d1d">    先把 B1 摆上去比好位置，再用角码把 E 固定到地板。</text>
-<text x="1010.0" y="693.0" font-size="16" text-anchor="start" fill="#b02a2a" font-weight="bold">8. F 放在 B1 正中间下面（左面离 B1 左边缘 440），前后居中。</text>
-<text x="1010.0" y="724.0" font-size="15" text-anchor="start" fill="#1d1d1d">    余料板摆上去，E③放在它右边缘正下方。</text>
-<text x="1010.0" y="755.0" font-size="15" text-anchor="start" fill="#1d1d1d">9. B1 和余料都往后顶紧 A 板，钻孔、拧长螺丝进 E 和 F。</text>
-<text x="1010.0" y="786.0" font-size="15" text-anchor="start" fill="#1d1d1d">10. 磨掉毛刺，铺床垫，两个人坐上去、跪上去试。</text>
-<text x="1010.0" y="833.0" font-size="16" text-anchor="start" fill="#b02a2a" font-weight="bold">要注意的</text>
-<text x="1010.0" y="864.0" font-size="15" text-anchor="start" fill="#b02a2a" font-weight="bold">· A 板上的线改成：从一头量 232、750、1268（之前的 239、757、1275 作废）。</text>
-<text x="1010.0" y="895.0" font-size="15" text-anchor="start" fill="#1d1d1d">· 进地板和装角码只用短螺丝（T15 批头）；床面板用长螺丝（T20 批头）。</text>
-<text x="1010.0" y="926.0" font-size="15" text-anchor="start" fill="#1d1d1d">· C、F、E③ 比别的矮 4–5 毫米，是正常的，不用垫。余料那块会比 B1 低一点。</text>
-<text x="1010.0" y="957.0" font-size="15" text-anchor="start" fill="#1d1d1d">· F 比 E 矮 4 毫米：在 F 顶上垫一片硬纸板，让它顶住 B1。</text>
-<text x="1010.0" y="988.0" font-size="15" text-anchor="start" fill="#1d1d1d">· E① 的车头那一段悬在左边台阶坑上面，没关系；它的角码装在有地板的那段。</text>
-<text x="1010.0" y="1019.0" font-size="15" text-anchor="start" fill="#1d1d1d">· D 靠墙那面的角码如果正好对着轮拱、电钻伸不进，就拆下来往车尾方向挪。</text>
-<text x="1010.0" y="1050.0" font-size="15" text-anchor="start" fill="#1d1d1d">· 装完后右前角 约 325 × 600 是空的，这趟放高的东西，以后装柜子。</text>
-<text x="1010.0" y="1101.0" font-size="16" text-anchor="start" fill="#b02a2a" font-weight="bold">哪块板放哪（按你写在板上的尺寸认）</text>
-<text x="1010.0" y="1131.0" font-size="14.5" text-anchor="start" fill="#1d1d1d" font-weight="bold">D-左 / D-中 / D-右</text>
-<text x="1240.0" y="1131.0" font-size="14.5" text-anchor="start" fill="#1d1d1d">三块 D 随便哪块都行（高 399–400）</text>
-<text x="1010.0" y="1158.0" font-size="14.5" text-anchor="start" fill="#1d1d1d" font-weight="bold">A 靠尾门</text>
-<text x="1240.0" y="1158.0" font-size="14.5" text-anchor="start" fill="#1d1d1d">600 × 1499 那块</text>
-<text x="1010.0" y="1185.0" font-size="14.5" text-anchor="start" fill="#1d1d1d" font-weight="bold">A 靠车头</text>
-<text x="1240.0" y="1185.0" font-size="14.5" text-anchor="start" fill="#1d1d1d">596 × 1500 那块</text>
-<text x="1010.0" y="1212.0" font-size="14.5" text-anchor="start" fill="#1d1d1d" font-weight="bold">E①（左墙边）</text>
-<text x="1240.0" y="1212.0" font-size="14.5" text-anchor="start" fill="#1d1d1d">596 × 400 那块</text>
-<text x="1010.0" y="1239.0" font-size="14.5" text-anchor="start" fill="#1d1d1d" font-weight="bold">E②（B1 右边缘下）</text>
-<text x="1240.0" y="1239.0" font-size="14.5" text-anchor="start" fill="#1d1d1d">598 × 399 那块</text>
-<text x="1010.0" y="1266.0" font-size="14.5" text-anchor="start" fill="#1d1d1d" font-weight="bold">E③（余料右边缘下）</text>
-<text x="1240.0" y="1266.0" font-size="14.5" text-anchor="start" fill="#1d1d1d">598 × 395 那块</text>
-<text x="1010.0" y="1293.0" font-size="14.5" text-anchor="start" fill="#1d1d1d" font-weight="bold">B2（597 × 598）</text>
-<text x="1240.0" y="1293.0" font-size="14.5" text-anchor="start" fill="#1d1d1d">这次不用，留着以后做柜子</text>
+<text x="1010.0" y="460.0" font-size="15" text-anchor="start" fill="#1d1d1d">5. 把箱子推进巷道试一下。</text>
+<text x="1010.0" y="491.0" font-size="16" text-anchor="start" fill="#b02a2a" font-weight="bold">5b. 靠尾门那块 A：两个后角要锯掉才放得进（做法见下）。</text>
+<text x="1010.0" y="522.0" font-size="15" text-anchor="start" fill="#1d1d1d">    放好后轻轻关尾门，</text>
+<text x="1010.0" y="553.0" font-size="15" text-anchor="start" fill="#1d1d1d">    确认不顶到门。</text>
+<text x="1010.0" y="584.0" font-size="15" text-anchor="start" fill="#1d1d1d">6. 盖两块 A：左右居中，先放靠尾门的，再放靠车头的。</text>
+<text x="1010.0" y="615.0" font-size="15" text-anchor="start" fill="#1d1d1d">    确认铅笔线正对下面的 D，用 3 毫米钻头钻约 40 深，拧长螺丝。</text>
+<text x="1010.0" y="662.0" font-size="16" text-anchor="start" fill="#b02a2a" font-weight="bold">晚上：床脚段（约 1.5 小时）</text>
+<text x="1010.0" y="693.0" font-size="15" text-anchor="start" fill="#1d1d1d">7. E①贴左边，放在 B1 左边缘正下方；E②放在 B1 右边缘正下方。</text>
+<text x="1010.0" y="724.0" font-size="15" text-anchor="start" fill="#1d1d1d">    先把 B1 摆上去比好位置，再用角码把 E 固定到地板。</text>
+<text x="1010.0" y="755.0" font-size="16" text-anchor="start" fill="#b02a2a" font-weight="bold">8. F 放在 B1 正中间下面（左面离 B1 左边缘 440），前后居中。</text>
+<text x="1010.0" y="786.0" font-size="15" text-anchor="start" fill="#1d1d1d">    余料板摆上去，E③放在它右边缘正下方。</text>
+<text x="1010.0" y="817.0" font-size="15" text-anchor="start" fill="#1d1d1d">9. B1 和余料都往后顶紧 A 板，钻孔、拧长螺丝进 E 和 F。</text>
+<text x="1010.0" y="848.0" font-size="15" text-anchor="start" fill="#1d1d1d">10. 磨掉毛刺，铺床垫，两个人坐上去、跪上去试。</text>
+<text x="1010.0" y="895.0" font-size="16" text-anchor="start" fill="#b02a2a" font-weight="bold">要注意的</text>
+<text x="1010.0" y="926.0" font-size="15" text-anchor="start" fill="#b02a2a" font-weight="bold">· A 板上的线改成：从一头量 232、750、1268（之前的 239、757、1275 作废）。</text>
+<text x="1010.0" y="957.0" font-size="15" text-anchor="start" fill="#1d1d1d">· 进地板和装角码只用短螺丝（T15 批头）；床面板用长螺丝（T20 批头）。</text>
+<text x="1010.0" y="988.0" font-size="15" text-anchor="start" fill="#1d1d1d">· C、F、E③ 比别的矮 4–5 毫米，是正常的，不用垫。余料那块会比 B1 低一点。</text>
+<text x="1010.0" y="1019.0" font-size="15" text-anchor="start" fill="#1d1d1d">· F 比 E 矮 4 毫米：在 F 顶上垫一片硬纸板，让它顶住 B1。</text>
+<text x="1010.0" y="1050.0" font-size="15" text-anchor="start" fill="#b02a2a" font-weight="bold">· 锯角：先用硬纸板比着门柱剪出形状，再把纸板放到 A 板角上描线，照线锯。</text>
+<text x="1010.0" y="1081.0" font-size="15" text-anchor="start" fill="#1d1d1d">· E① 的车头那一小段悬在左边台阶坑上面，没关系；角码装在有地板的那段。</text>
+<text x="1010.0" y="1112.0" font-size="15" text-anchor="start" fill="#1d1d1d">· D 靠墙那面的角码如果正好对着轮拱、电钻伸不进，就拆下来往车尾方向挪。</text>
+<text x="1010.0" y="1143.0" font-size="15" text-anchor="start" fill="#1d1d1d">· 装完后右前角 约 325 × 600 是空的，这趟放高的东西，以后装柜子。</text>
+<text x="1010.0" y="1194.0" font-size="16" text-anchor="start" fill="#b02a2a" font-weight="bold">哪块板放哪（按你写在板上的尺寸认）</text>
+<text x="1010.0" y="1224.0" font-size="14.5" text-anchor="start" fill="#1d1d1d" font-weight="bold">D-左 / D-中 / D-右</text>
+<text x="1240.0" y="1224.0" font-size="14.5" text-anchor="start" fill="#1d1d1d">三块 D 随便哪块都行（高 399–400）</text>
+<text x="1010.0" y="1251.0" font-size="14.5" text-anchor="start" fill="#1d1d1d" font-weight="bold">A 靠尾门</text>
+<text x="1240.0" y="1251.0" font-size="14.5" text-anchor="start" fill="#1d1d1d">600 × 1499 那块</text>
+<text x="1010.0" y="1278.0" font-size="14.5" text-anchor="start" fill="#1d1d1d" font-weight="bold">A 靠车头</text>
+<text x="1240.0" y="1278.0" font-size="14.5" text-anchor="start" fill="#1d1d1d">596 × 1500 那块</text>
+<text x="1010.0" y="1305.0" font-size="14.5" text-anchor="start" fill="#1d1d1d" font-weight="bold">E①（左墙边）</text>
+<text x="1240.0" y="1305.0" font-size="14.5" text-anchor="start" fill="#1d1d1d">596 × 400 那块</text>
+<text x="1010.0" y="1332.0" font-size="14.5" text-anchor="start" fill="#1d1d1d" font-weight="bold">E②（B1 右边缘下）</text>
+<text x="1240.0" y="1332.0" font-size="14.5" text-anchor="start" fill="#1d1d1d">598 × 399 那块</text>
+<text x="1010.0" y="1359.0" font-size="14.5" text-anchor="start" fill="#1d1d1d" font-weight="bold">E③（余料右边缘下）</text>
+<text x="1240.0" y="1359.0" font-size="14.5" text-anchor="start" fill="#1d1d1d">598 × 395 那块</text>
+<text x="1010.0" y="1386.0" font-size="14.5" text-anchor="start" fill="#1d1d1d" font-weight="bold">B2（597 × 598）</text>
+<text x="1240.0" y="1386.0" font-size="14.5" text-anchor="start" fill="#1d1d1d">这次不用，留着以后做柜子</text>
 </svg>
