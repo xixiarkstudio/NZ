@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1720" viewBox="0 0 1500 1720" font-family="WenQuanYi Zen Hei, Arial, sans-serif">
+<rect width="1500" height="1720" fill="#fff"/>
+<text x="750.0" y="44.0" font-size="28" text-anchor="middle" fill="#1d1d1d" font-weight="bold">今天的准备：D 板装角码、A 板画线（单位毫米）</text>
+<text x="70.0" y="100.0" font-size="19" text-anchor="start" fill="#1d1d1d" font-weight="bold">① 角码怎么装（从板的一头看）</text>
+<line x1="60.0" y1="300.0" x2="520.0" y2="300.0" stroke="#6b6b6b" stroke-width="4" />
+<text x="70.0" y="322.0" font-size="14" text-anchor="start" fill="#6b6b6b">地面</text>
+<rect x="270.0" y="130.0" width="36.0" height="170.0" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="288.0" y="210.0" font-size="20" text-anchor="middle" fill="#5a3d12" font-weight="bold">D</text>
+<text x="288.0" y="120.0" font-size="13" text-anchor="middle" fill="#666">上边</text>
+<rect x="265.0" y="246.0" width="5.0" height="54.0" fill="#5f6f7a" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="211.0" y="295.0" width="59.0" height="5.0" fill="#5f6f7a" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="306.0" y="246.0" width="5.0" height="54.0" fill="#5f6f7a" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="306.0" y="295.0" width="59.0" height="5.0" fill="#5f6f7a" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="385.0" y="270.0" font-size="14" text-anchor="start" fill="#1d1d1d">角码立着的一边贴板面</text>
+<text x="385.0" y="292.0" font-size="14" text-anchor="start" fill="#1d1d1d">平的一边贴地，和板的底边齐平</text>
+<text x="640.0" y="150.0" font-size="15" text-anchor="start" fill="#1d1d1d">做法：把 D 板底边朝下立在平地上，一人扶住；</text>
+<text x="640.0" y="180.0" font-size="15" text-anchor="start" fill="#1d1d1d">角码放在地上靠紧板面，用短螺丝（6g×16，T15 批头）拧进板里。</text>
+<text x="640.0" y="210.0" font-size="15" text-anchor="start" fill="#b02a2a">短螺丝不用先钻孔，直接拧。电钻扭力调到 6–8，贴紧就停。</text>
+<text x="640.0" y="240.0" font-size="15" text-anchor="start" fill="#1d1d1d">角码上朝板面的孔都要拧上螺丝。平的那一边今天不动，明天拧进车地板。</text>
+<text x="70.0" y="370.0" font-size="19" text-anchor="start" fill="#1d1d1d" font-weight="bold">② 三块 D 板：角码位置（从板的“尾门端”量到角码中心）</text>
+<text x="70.0" y="398.0" font-size="15" text-anchor="start" fill="#1d1d1d">先在每块 D 上用铅笔写：哪头是“尾”（朝尾门）、哪边是“上”。用大的那种角码（44.5×27×27），共 12 个。</text>
+<text x="70.0" y="512.0" font-size="20" text-anchor="start" fill="#5a3d12" font-weight="bold">D-左</text>
+<rect x="260.0" y="500.0" width="936.0" height="22.0" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="248.0" y="516.0" font-size="15" text-anchor="end" fill="#b02a2a" font-weight="bold">尾</text>
+<text x="1208.0" y="516.0" font-size="14" text-anchor="start" fill="#666">车头</text>
+<text x="728.0" y="516.0" font-size="13" text-anchor="middle" fill="#5a3d12">D（1200 长）</text>
+<rect x="399.0" y="478.0" width="34.0" height="22.0" fill="#5f6f7a" stroke="#3a3a3a" stroke-width="1.3" />
+<line x1="416.0" y1="478.0" x2="416.0" y2="466.0" stroke="#b02a2a" stroke-width="1" />
+<text x="416.0" y="460.0" font-size="15" text-anchor="middle" fill="#b02a2a" font-weight="bold">200</text>
+<rect x="555.0" y="478.0" width="34.0" height="22.0" fill="#5f6f7a" stroke="#3a3a3a" stroke-width="1.3" />
+<line x1="572.0" y1="478.0" x2="572.0" y2="466.0" stroke="#b02a2a" stroke-width="1" />
+<text x="572.0" y="460.0" font-size="15" text-anchor="middle" fill="#b02a2a" font-weight="bold">400</text>
+<rect x="477.0" y="522.0" width="34.0" height="22.0" fill="#5f6f7a" stroke="#3a3a3a" stroke-width="1.3" />
+<line x1="494.0" y1="544.0" x2="494.0" y2="556.0" stroke="#b02a2a" stroke-width="1" />
+<text x="494.0" y="572.0" font-size="15" text-anchor="middle" fill="#b02a2a" font-weight="bold">300</text>
+<rect x="1023.0" y="522.0" width="34.0" height="22.0" fill="#5f6f7a" stroke="#3a3a3a" stroke-width="1.3" />
+<line x1="1040.0" y1="544.0" x2="1040.0" y2="556.0" stroke="#b02a2a" stroke-width="1" />
+<text x="1040.0" y="572.0" font-size="15" text-anchor="middle" fill="#b02a2a" font-weight="bold">1000</text>
+<text x="1190.0" y="470.0" font-size="14" text-anchor="end" fill="#333">↑ 靠左墙的一面</text>
+<text x="1190.0" y="564.0" font-size="14" text-anchor="end" fill="#333">↓ 朝箱子巷道的一面</text>
+<text x="70.0" y="692.0" font-size="20" text-anchor="start" fill="#5a3d12" font-weight="bold">D-中</text>
+<rect x="260.0" y="680.0" width="936.0" height="22.0" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="248.0" y="696.0" font-size="15" text-anchor="end" fill="#b02a2a" font-weight="bold">尾</text>
+<text x="1208.0" y="696.0" font-size="14" text-anchor="start" fill="#666">车头</text>
+<text x="728.0" y="696.0" font-size="13" text-anchor="middle" fill="#5a3d12">D（1200 长）</text>
+<rect x="399.0" y="658.0" width="34.0" height="22.0" fill="#5f6f7a" stroke="#3a3a3a" stroke-width="1.3" />
+<line x1="416.0" y1="658.0" x2="416.0" y2="646.0" stroke="#b02a2a" stroke-width="1" />
+<text x="416.0" y="640.0" font-size="15" text-anchor="middle" fill="#b02a2a" font-weight="bold">200</text>
+<rect x="1023.0" y="658.0" width="34.0" height="22.0" fill="#5f6f7a" stroke="#3a3a3a" stroke-width="1.3" />
+<line x1="1040.0" y1="658.0" x2="1040.0" y2="646.0" stroke="#b02a2a" stroke-width="1" />
+<text x="1040.0" y="640.0" font-size="15" text-anchor="middle" fill="#b02a2a" font-weight="bold">1000</text>
+<rect x="477.0" y="702.0" width="34.0" height="22.0" fill="#5f6f7a" stroke="#3a3a3a" stroke-width="1.3" />
+<line x1="494.0" y1="724.0" x2="494.0" y2="736.0" stroke="#b02a2a" stroke-width="1" />
+<text x="494.0" y="752.0" font-size="15" text-anchor="middle" fill="#b02a2a" font-weight="bold">300</text>
+<rect x="945.0" y="702.0" width="34.0" height="22.0" fill="#5f6f7a" stroke="#3a3a3a" stroke-width="1.3" />
+<line x1="962.0" y1="724.0" x2="962.0" y2="736.0" stroke="#b02a2a" stroke-width="1" />
+<text x="962.0" y="752.0" font-size="15" text-anchor="middle" fill="#b02a2a" font-weight="bold">900</text>
+<text x="1190.0" y="650.0" font-size="14" text-anchor="end" fill="#333">↑ 左面</text>
+<text x="1190.0" y="744.0" font-size="14" text-anchor="end" fill="#333">↓ 右面</text>
+<text x="70.0" y="872.0" font-size="20" text-anchor="start" fill="#5a3d12" font-weight="bold">D-右</text>
+<rect x="260.0" y="860.0" width="936.0" height="22.0" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="248.0" y="876.0" font-size="15" text-anchor="end" fill="#b02a2a" font-weight="bold">尾</text>
+<text x="1208.0" y="876.0" font-size="14" text-anchor="start" fill="#666">车头</text>
+<text x="728.0" y="876.0" font-size="13" text-anchor="middle" fill="#5a3d12">D（1200 长）</text>
+<rect x="477.0" y="838.0" width="34.0" height="22.0" fill="#5f6f7a" stroke="#3a3a3a" stroke-width="1.3" />
+<line x1="494.0" y1="838.0" x2="494.0" y2="826.0" stroke="#b02a2a" stroke-width="1" />
+<text x="494.0" y="820.0" font-size="15" text-anchor="middle" fill="#b02a2a" font-weight="bold">300</text>
+<rect x="1023.0" y="838.0" width="34.0" height="22.0" fill="#5f6f7a" stroke="#3a3a3a" stroke-width="1.3" />
+<line x1="1040.0" y1="838.0" x2="1040.0" y2="826.0" stroke="#b02a2a" stroke-width="1" />
+<text x="1040.0" y="820.0" font-size="15" text-anchor="middle" fill="#b02a2a" font-weight="bold">1000</text>
+<rect x="399.0" y="882.0" width="34.0" height="22.0" fill="#5f6f7a" stroke="#3a3a3a" stroke-width="1.3" />
+<line x1="416.0" y1="904.0" x2="416.0" y2="916.0" stroke="#b02a2a" stroke-width="1" />
+<text x="416.0" y="932.0" font-size="15" text-anchor="middle" fill="#b02a2a" font-weight="bold">200</text>
+<rect x="555.0" y="882.0" width="34.0" height="22.0" fill="#5f6f7a" stroke="#3a3a3a" stroke-width="1.3" />
+<line x1="572.0" y1="904.0" x2="572.0" y2="916.0" stroke="#b02a2a" stroke-width="1" />
+<text x="572.0" y="932.0" font-size="15" text-anchor="middle" fill="#b02a2a" font-weight="bold">400</text>
+<text x="1190.0" y="830.0" font-size="14" text-anchor="end" fill="#333">↑ 朝箱子巷道的一面</text>
+<text x="1190.0" y="924.0" font-size="14" text-anchor="end" fill="#333">↓ 靠右墙的一面</text>
+<text x="70.0" y="968.0" font-size="15" text-anchor="start" fill="#b02a2a">“左、右”是指：站在尾门外、面朝车里时的左和右。</text>
+<text x="70.0" y="996.0" font-size="15" text-anchor="start" fill="#1d1d1d">两面的角码故意错开，螺丝才不会在板里顶到一起。靠墙一面的两个都在尾门那一头，是为了避开轮拱（那里伸不进电钻）。</text>
+<text x="70.0" y="1024.0" font-size="15" text-anchor="start" fill="#1d1d1d" font-weight="bold">C、E、F 的角码今天先不装，明天在车里现场装。</text>
+<text x="70.0" y="1100.0" font-size="19" text-anchor="start" fill="#1d1d1d" font-weight="bold">③ 两块 A 板：今天只画线，不钻孔</text>
+<rect x="300.0" y="1170.0" width="900.0" height="360.0" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="750.0" y="1556.0" font-size="14" text-anchor="middle" fill="#5a3d12">A（1500 × 600），两块画法一样</text>
+<text x="286.0" y="1355.0" font-size="14" text-anchor="end" fill="#666">左墙这头</text>
+<line x1="443.4" y1="1170.0" x2="443.4" y2="1530.0" stroke="#b02a2a" stroke-width="2" stroke-dasharray="9 5"/>
+<text x="443.4" y="1158.0" font-size="16" text-anchor="middle" fill="#b02a2a" font-weight="bold">239</text>
+<circle cx="443.4" cy="1215.0" r="5" fill="#fff" stroke="#b02a2a" stroke-width="2"/>
+<circle cx="443.4" cy="1305.0" r="5" fill="#fff" stroke="#b02a2a" stroke-width="2"/>
+<circle cx="443.4" cy="1395.0" r="5" fill="#fff" stroke="#b02a2a" stroke-width="2"/>
+<circle cx="443.4" cy="1485.0" r="5" fill="#fff" stroke="#b02a2a" stroke-width="2"/>
+<line x1="754.2" y1="1170.0" x2="754.2" y2="1530.0" stroke="#b02a2a" stroke-width="2" stroke-dasharray="9 5"/>
+<text x="754.2" y="1158.0" font-size="16" text-anchor="middle" fill="#b02a2a" font-weight="bold">757</text>
+<circle cx="754.2" cy="1215.0" r="5" fill="#fff" stroke="#b02a2a" stroke-width="2"/>
+<circle cx="754.2" cy="1305.0" r="5" fill="#fff" stroke="#b02a2a" stroke-width="2"/>
+<circle cx="754.2" cy="1395.0" r="5" fill="#fff" stroke="#b02a2a" stroke-width="2"/>
+<circle cx="754.2" cy="1485.0" r="5" fill="#fff" stroke="#b02a2a" stroke-width="2"/>
+<line x1="1065.0" y1="1170.0" x2="1065.0" y2="1530.0" stroke="#b02a2a" stroke-width="2" stroke-dasharray="9 5"/>
+<text x="1065.0" y="1158.0" font-size="16" text-anchor="middle" fill="#b02a2a" font-weight="bold">1275</text>
+<circle cx="1065.0" cy="1215.0" r="5" fill="#fff" stroke="#b02a2a" stroke-width="2"/>
+<circle cx="1065.0" cy="1305.0" r="5" fill="#fff" stroke="#b02a2a" stroke-width="2"/>
+<circle cx="1065.0" cy="1395.0" r="5" fill="#fff" stroke="#b02a2a" stroke-width="2"/>
+<circle cx="1065.0" cy="1485.0" r="5" fill="#fff" stroke="#b02a2a" stroke-width="2"/>
+<text x="1214.0" y="1220.0" font-size="14" text-anchor="start" fill="#b02a2a">75</text>
+<text x="1214.0" y="1310.0" font-size="14" text-anchor="start" fill="#b02a2a">225</text>
+<text x="1214.0" y="1400.0" font-size="14" text-anchor="start" fill="#b02a2a">375</text>
+<text x="1214.0" y="1490.0" font-size="14" text-anchor="start" fill="#b02a2a">525</text>
+<text x="1214.0" y="1158.0" font-size="13" text-anchor="start" fill="#b02a2a">离板边</text>
+<text x="300.0" y="1130.0" font-size="14" text-anchor="start" fill="#b02a2a">从左墙这头量：</text>
+<text x="70.0" y="1600.0" font-size="15" text-anchor="start" fill="#1d1d1d">在板的上面，从同一头量 239、757、1275，各画一条横穿板子的铅笔线（三条线 = 三块 D 的位置）。</text>
+<text x="70.0" y="1628.0" font-size="15" text-anchor="start" fill="#1d1d1d">每条线上点 4 个记号：离板边 75、225、375、525。</text>
+<text x="70.0" y="1656.0" font-size="15" text-anchor="start" fill="#b02a2a">今天不要钻。明天 D 板固定好、A 板盖上去之后，先看线是不是正对着下面的 D，对准了再用 3 毫米钻头</text>
+<text x="70.0" y="1684.0" font-size="15" text-anchor="start" fill="#1d1d1d">连板带 D 一起钻下去（钻约 40 深），然后拧长螺丝（8g×40，T20 批头）。</text>
+</svg>
