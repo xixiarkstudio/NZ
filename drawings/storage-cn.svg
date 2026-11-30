@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1760" height="1280" viewBox="0 0 1760 1280" font-family="WenQuanYi Zen Hei, Arial, sans-serif">
+<rect width="1760" height="1280" fill="#fff"/>
+<text x="880.0" y="42.0" font-size="26" text-anchor="middle" fill="#1d1d1d" font-weight="bold">东西放哪：功能草图（前面那一块的尺寸还没量准，量完再改）</text>
+<text x="431.2" y="88.0" font-size="17" text-anchor="middle" fill="#1d1d1d" font-weight="bold">① 俯视（上面是车头）</text>
+<rect x="150.0" y="110.0" width="566.1" height="1013.8" fill="#f4efe6" stroke="#6b6b6b" stroke-width="2.5" />
+<rect x="150.0" y="110.0" width="566.1" height="88.8" fill="#d9d4c8" stroke="#3a3a3a" stroke-width="1.2" />
+<rect x="150.0" y="198.8" width="62.9" height="292.3" fill="#3a3a3a" stroke="#3a3a3a" stroke-width="1.2" fill-opacity="0.8"/>
+<text x="181.4" y="380.6" font-size="12" text-anchor="middle" fill="#fff">鞋</text><text x="181.4" y="395.6" font-size="12" text-anchor="middle" fill="#fff">上下车</text>
+<rect x="150.0" y="672.4" width="92.5" height="451.4" fill="#e9e2d2" stroke="#3a3a3a" stroke-width="1.2" /><text x="196.2" y="887.4" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">左侧槽</text><text x="196.2" y="902.4" font-size="12" text-anchor="middle" fill="#1d1d1d">折叠椅×2</text><text x="196.2" y="917.4" font-size="12" text-anchor="middle" fill="#1d1d1d">雨伞</text>
+<rect x="627.3" y="672.4" width="88.8" height="451.4" fill="#e9e2d2" stroke="#3a3a3a" stroke-width="1.2" /><text x="671.7" y="887.4" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">右侧槽</text><text x="671.7" y="902.4" font-size="12" text-anchor="middle" fill="#1d1d1d">折叠椅×2</text><text x="671.7" y="917.4" font-size="12" text-anchor="middle" fill="#1d1d1d">营地电缆</text>
+<rect x="249.9" y="672.4" width="181.3" height="451.4" fill="#d7cfe6" stroke="#3a3a3a" stroke-width="1.2" /><text x="340.6" y="886.5" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">巷道 1</text><text x="340.6" y="902.8" font-size="13" text-anchor="middle" fill="#1d1d1d">28寸箱（里）</text><text x="340.6" y="919.0" font-size="13" text-anchor="middle" fill="#1d1d1d">20寸箱（外）</text>
+<rect x="438.6" y="672.4" width="181.3" height="451.4" fill="#d7cfe6" stroke="#3a3a3a" stroke-width="1.2" /><text x="529.2" y="886.5" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">巷道 2</text><text x="529.2" y="902.8" font-size="13" text-anchor="middle" fill="#1d1d1d">收纳箱 ×2</text><text x="529.2" y="919.0" font-size="13" text-anchor="middle" fill="#1d1d1d">（换季、备用）</text>
+<text x="431.2" y="1094.2" font-size="12" text-anchor="middle" fill="#666">固定床下面 · 从尾门取</text>
+<rect x="153.7" y="450.4" width="159.1" height="222.0" fill="#f4f4f1" stroke="#3a3a3a" stroke-width="1.2" /><text x="233.2" y="557.9" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">马桶</text><text x="233.2" y="574.1" font-size="13" text-anchor="middle" fill="#1d1d1d">（夜里用）</text>
+<rect x="312.8" y="450.4" width="162.8" height="222.0" fill="#d7cfe6" stroke="#3a3a3a" stroke-width="1.2" /><text x="394.2" y="557.9" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">24寸箱</text><text x="394.2" y="574.1" font-size="13" text-anchor="middle" fill="#1d1d1d">或收纳箱</text>
+<rect x="483.0" y="450.4" width="114.7" height="222.0" fill="#e9e2d2" stroke="#3a3a3a" stroke-width="1.2" /><text x="540.4" y="550.7" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">窄格</text><text x="540.4" y="565.7" font-size="12" text-anchor="middle" fill="#1d1d1d">工具箱</text><text x="540.4" y="580.7" font-size="12" text-anchor="middle" fill="#1d1d1d">脏衣袋</text>
+<text x="372.0" y="657.6" font-size="12" text-anchor="middle" fill="#666">床脚下面 · 从过道取</text>
+<rect x="597.7" y="450.4" width="118.4" height="222.0" fill="#c7a06c" stroke="#3a3a3a" stroke-width="2" /><text x="656.9" y="550.7" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">矮柜</text><text x="656.9" y="565.7" font-size="12" text-anchor="middle" fill="#1d1d1d">上:净水壶</text><text x="656.9" y="580.7" font-size="12" text-anchor="middle" fill="#1d1d1d">下:电池(以后)</text>
+<rect x="549.6" y="276.5" width="166.5" height="173.9" fill="#e6d3b3" stroke="#3a3a3a" stroke-width="2" /><text x="632.9" y="352.8" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">水槽</text><text x="632.9" y="367.8" font-size="12" text-anchor="middle" fill="#1d1d1d">下:垃圾桶</text><text x="632.9" y="382.8" font-size="12" text-anchor="middle" fill="#1d1d1d">洗洁精</text>
+<rect x="549.6" y="110.0" width="166.5" height="166.5" fill="#bcd9ee" stroke="#3a3a3a" stroke-width="2" /><text x="632.9" y="175.1" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">转角</text><text x="632.9" y="190.1" font-size="12" text-anchor="middle" fill="#1d1d1d">清水桶</text><text x="632.9" y="205.1" font-size="12" text-anchor="middle" fill="#1d1d1d">废水桶</text><text x="632.9" y="220.1" font-size="12" text-anchor="middle" fill="#1d1d1d">(右门外拿)</text>
+<rect x="212.9" y="110.0" width="148.0" height="166.5" fill="#e6d3b3" stroke="#3a3a3a" stroke-width="2" /><text x="286.9" y="190.0" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">抽屉 ×2</text><text x="286.9" y="205.0" font-size="12" text-anchor="middle" fill="#1d1d1d">锅、碗、餐具</text>
+<rect x="360.9" y="110.0" width="188.7" height="166.5" fill="#e6d3b3" stroke="#3a3a3a" stroke-width="2" /><text x="455.2" y="182.6" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">储物柜</text><text x="455.2" y="197.6" font-size="12" text-anchor="middle" fill="#1d1d1d">电器、食物</text><text x="455.2" y="212.6" font-size="12" text-anchor="middle" fill="#1d1d1d">(以后:冰箱)</text>
+<text x="379.4" y="361.5" font-size="14" text-anchor="middle" fill="#1d1d1d">过道</text><text x="379.4" y="379.0" font-size="14" text-anchor="middle" fill="#1d1d1d">折叠凳 · 站着做饭</text>
+<rect x="9.4" y="110.0" width="140.6" height="148.0" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.2" fill-opacity="0.35" stroke-dasharray="5 4"/>
+<text x="79.7" y="173.3" font-size="12" text-anchor="middle" fill="#1d1d1d">翻板桌</text><text x="79.7" y="188.3" font-size="12" text-anchor="middle" fill="#1d1d1d">卡式炉</text><text x="79.7" y="203.3" font-size="12" text-anchor="middle" fill="#1d1d1d">在这用</text>
+<text x="127.8" y="328.3" font-size="13" text-anchor="end" fill="#2e7d32" font-weight="bold">左门</text>
+<text x="738.3" y="328.3" font-size="13" text-anchor="start" fill="#2e7d32" font-weight="bold">右门</text>
+<text x="431.2" y="1149.7" font-size="15" text-anchor="middle" fill="#1d1d1d" font-weight="bold">尾门</text>
+<text x="431.2" y="159.4" font-size="12" text-anchor="middle" fill="#555">座椅后鼓包（柜子压在上面）</text>
+<text x="1192.8" y="110.0" font-size="17" text-anchor="middle" fill="#1d1d1d" font-weight="bold">② 厨房正面（坐在过道往车头看）</text>
+<rect x="880.0" y="150.0" width="625.6" height="584.2" fill="#f6f4ef" stroke="#6b6b6b" stroke-width="2.5" />
+<rect x="889.2" y="633.0" width="165.6" height="87.4" fill="#f1e3c8" stroke="#3a3a3a" stroke-width="1.2" /><text x="972.0" y="680.5" font-size="11" text-anchor="middle" fill="#1d1d1d" font-weight="bold">浅抽屉：餐具、开瓶器、打火机</text>
+<rect x="889.2" y="435.2" width="165.6" height="188.6" fill="#f1e3c8" stroke="#3a3a3a" stroke-width="1.2" /><text x="972.0" y="518.8" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">深抽屉</text><text x="972.0" y="533.8" font-size="12" text-anchor="middle" fill="#1d1d1d">炒锅、汤锅</text><text x="972.0" y="548.8" font-size="12" text-anchor="middle" fill="#1d1d1d">碗、盘子</text>
+<rect x="1073.2" y="435.2" width="216.2" height="285.2" fill="#f1e3c8" stroke="#3a3a3a" stroke-width="1.2" /><text x="1181.3" y="544.8" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">储物柜（两层搁板）</text><text x="1181.3" y="559.8" font-size="12" text-anchor="middle" fill="#1d1d1d">空气炸锅</text><text x="1181.3" y="574.8" font-size="12" text-anchor="middle" fill="#1d1d1d">电煮锅、烧水壶</text><text x="1181.3" y="589.8" font-size="12" text-anchor="middle" fill="#1d1d1d">米、面、罐头</text><text x="1181.3" y="604.8" font-size="12" text-anchor="middle" fill="#1d1d1d"></text><text x="1181.3" y="619.8" font-size="12" text-anchor="middle" fill="#1d1d1d">以后放前开门冰箱</text>
+<rect x="1298.6" y="426.0" width="207.0" height="308.2" fill="#e6d3b3" stroke="#3a3a3a" stroke-width="1.2" fill-opacity="0.9"/><text x="1402.1" y="562.0" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">水槽柜</text><text x="1402.1" y="577.0" font-size="12" text-anchor="middle" fill="#1d1d1d">带盖垃圾桶</text><text x="1402.1" y="592.0" font-size="12" text-anchor="middle" fill="#1d1d1d">洗洁精、抹布</text><text x="1402.1" y="607.0" font-size="12" text-anchor="middle" fill="#1d1d1d">后面：两个水桶</text>
+<rect x="880.0" y="412.2" width="625.6" height="13.8" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.2" />
+<rect x="1326.2" y="412.2" width="151.8" height="64.4" fill="#b8c0c6" stroke="#3a3a3a" stroke-width="1.2" /><text x="1402.1" y="448.2" font-size="11" text-anchor="middle" fill="#1d1d1d" font-weight="bold">水槽</text>
+<rect x="1077.8" y="292.6" width="202.4" height="92.0" fill="#cfe6f5" stroke="#3a3a3a" stroke-width="1.2" /><text x="1179.0" y="342.8" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">小窗</text>
+<rect x="880.0" y="154.6" width="625.6" height="87.4" fill="#f1e3c8" stroke="#3a3a3a" stroke-width="1.2" stroke-dasharray="7 4"/><text x="1192.8" y="202.5" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">顶柜（以后加）：调料、干货、杯子、纸巾</text>
+<text x="976.6" y="337.1" font-size="12" text-anchor="middle" fill="#555">台面：备菜</text><text x="976.6" y="352.1" font-size="12" text-anchor="middle" fill="#555">卡式炉平时</text><text x="976.6" y="367.1" font-size="12" text-anchor="middle" fill="#555">收在深抽屉</text>
+<text x="1192.8" y="760.2" font-size="13" text-anchor="middle" fill="#555">实线 = 这次做的柜体；虚线 = 以后加装</text>
+<text x="880.0" y="860.0" font-size="17" text-anchor="start" fill="#1d1d1d" font-weight="bold">③ 每样东西去哪</text>
+<text x="880.0" y="892.0" font-size="14.5" text-anchor="start" fill="#1d1d1d" font-weight="bold">锅、碗、餐具、卡式炉</text>
+<text x="1210.0" y="892.0" font-size="14.5" text-anchor="start" fill="#1d1d1d">厨房抽屉</text>
+<text x="880.0" y="923.0" font-size="14.5" text-anchor="start" fill="#1d1d1d" font-weight="bold">空气炸锅、电煮锅、烧水壶、米面罐头</text>
+<text x="1210.0" y="923.0" font-size="14.5" text-anchor="start" fill="#1d1d1d">厨房储物柜（冰箱来了以后改放顶柜和收纳箱）</text>
+<text x="880.0" y="954.0" font-size="14.5" text-anchor="start" fill="#1d1d1d" font-weight="bold">净水壶</text>
+<text x="1210.0" y="954.0" font-size="14.5" text-anchor="start" fill="#1d1d1d">矮柜顶上，靠着水槽</text>
+<text x="880.0" y="985.0" font-size="14.5" text-anchor="start" fill="#1d1d1d" font-weight="bold">清水桶、废水桶</text>
+<text x="1210.0" y="985.0" font-size="14.5" text-anchor="start" fill="#1d1d1d">转角柜，右门外取</text>
+<text x="880.0" y="1016.0" font-size="14.5" text-anchor="start" fill="#1d1d1d" font-weight="bold">垃圾桶、洗洁精</text>
+<text x="1210.0" y="1016.0" font-size="14.5" text-anchor="start" fill="#1d1d1d">水槽下面</text>
+<text x="880.0" y="1047.0" font-size="14.5" text-anchor="start" fill="#1d1d1d" font-weight="bold">马桶</text>
+<text x="1210.0" y="1047.0" font-size="14.5" text-anchor="start" fill="#1d1d1d">床脚左格</text>
+<text x="880.0" y="1078.0" font-size="14.5" text-anchor="start" fill="#1d1d1d" font-weight="bold">当季衣服</text>
+<text x="1210.0" y="1078.0" font-size="14.5" text-anchor="start" fill="#1d1d1d">右侧墙吊柜（以后加）；现在先放一个收纳箱</text>
+<text x="880.0" y="1109.0" font-size="14.5" text-anchor="start" fill="#1d1d1d" font-weight="bold">换季衣服、备用品</text>
+<text x="1210.0" y="1109.0" font-size="14.5" text-anchor="start" fill="#1d1d1d">28寸、24寸、20寸箱和 2 个收纳箱，床底</text>
+<text x="880.0" y="1140.0" font-size="14.5" text-anchor="start" fill="#1d1d1d" font-weight="bold">折叠椅 ×4、折叠桌、雨伞、电缆</text>
+<text x="1210.0" y="1140.0" font-size="14.5" text-anchor="start" fill="#1d1d1d">轮拱上方两条侧槽</text>
+<text x="880.0" y="1171.0" font-size="14.5" text-anchor="start" fill="#1d1d1d" font-weight="bold">鞋</text>
+<text x="1210.0" y="1171.0" font-size="14.5" text-anchor="start" fill="#1d1d1d">左门台阶坑</text>
+<text x="880.0" y="1202.0" font-size="14.5" text-anchor="start" fill="#1d1d1d" font-weight="bold">工具、脏衣袋</text>
+<text x="1210.0" y="1202.0" font-size="14.5" text-anchor="start" fill="#1d1d1d">床脚右边窄格</text>
+<text x="880.0" y="1243.0" font-size="14.5" text-anchor="start" fill="#b02a2a" font-weight="bold">柜子做好后，床底只放得下 2 到 3 个收纳箱；另外 2 个箱子里的东西要搬进柜子。</text>
+</svg>
