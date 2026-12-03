@@ -145,3 +145,9 @@
 - Supercheap HardKorr 100Ah：https://www.supercheapauto.co.nz/p/hardkorr-hardkorr-black-series-lifepo4-100ah-deep-cycle-battery/729630.html
 - RV Supercentre Powertech 100Ah：https://www.rvsupercentre.co.nz/powertech-lithium-battery-12.8v-100ah
 - Marine Deals Porta Potti 165：https://www.marine-deals.co.nz/thetford-porta-potti-165-camping-rv-manual-flush-portable-toilet-21l
+
+### 前区方案 B（2026-12-03，QQ 提出，待看图确认）
+- 隔墙板立在铁台后面（离车尾地板边约 250），柜子全部落在地板上；铁台上方不做柜子。检修只掀座椅，不动柜子。
+- 水桶：清水 30 升 + 一个小桶；废水同样。立在右门口水槽柜里的地板上。30 升桶的实物和尺寸还没找到。
+- 待核实：QQ 量的"地板到床面 50"与板高 40 + 1.8 不符，要掀开床垫重量（地板到木板上面）。
+- 图：drawings/front-b-cn.png（front2.py）
