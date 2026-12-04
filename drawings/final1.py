@@ -1,0 +1,525 @@
+#!/usr/bin/env python3
+"""Layout I2, build drawings: cabinets, bed, overall. All dimensions in cm.
+x from left wall, y from rear edge of ply floor toward the cab, z up from floor."""
+import os, math
+from front2 import t, mt, r, ln, FONT, RED
+from front4 import dh, dv, BLUE
+
+OUT = os.path.dirname(os.path.abspath(__file__))
+PLY18, PLY12, BEN, MAT, GREY = "#d9b98a", "#efe0c4", "#b98b56", "#8fa6b8", "#8d8d8d"
+CUSH, CUSH2, EXIST = "#d98f6c", "#e7b49b", "#e9dcc3"
+
+
+def poly(pts, fill, stroke="#3a3a3a", sw=1.3, extra=""):
+    p = " ".join(f"{x:.1f},{y:.1f}" for x, y in pts)
+    return f'<polygon points="{p}" fill="{fill}" stroke="{stroke}" stroke-width="{sw}" {extra}/>'
+
+
+class V:
+    """A view: a = horizontal model axis, b = vertical model axis (up)."""
+    def __init__(self, o, ox, oy, S, a0, b1, flip=False):
+        self.o, self.ox, self.oy, self.S, self.a0, self.b1 = o, ox, oy, S, a0, b1
+
+    def A(self, a):
+        return self.ox + (a - self.a0) * self.S
+
+    def B(self, b):
+        return self.oy + (self.b1 - b) * self.S
+
+    def box(self, a0, b0, a1, b1, fill, lab=None, size=12, **kw):
+        s = r(self.A(a0), self.B(b1), (a1 - a0) * self.S, (b1 - b0) * self.S, fill, **kw)
+        if lab:
+            s += mt(self.A((a0 + a1) / 2), self.B((b0 + b1) / 2), lab, size)
+        self.o.append(s)
+
+    def line(self, a0, b0, a1, b1, col="#3a3a3a", sw=1.5, dash=None):
+        s = ln(self.A(a0), self.B(b0), self.A(a1), self.B(b1), col, sw)
+        if dash:
+            s = s.replace("/>", f' stroke-dasharray="{dash}"/>')
+        self.o.append(s)
+
+    def H(self, a0, a1, b, label, off=0, up=True, col=RED, size=13):
+        self.o.append(dh(self.A(a0), self.A(a1), self.B(b) + off, label, up, col, size))
+
+    def Vd(self, a, b0, b1, label, off=0, left=False, col=RED, size=13):
+        self.o.append(dv(self.A(a) + off, self.B(b1), self.B(b0), label, left, col, size))
+
+    def text(self, a, b, s, size=12, anchor="middle", fill="#1d1d1d", bold=False, dx=0, dy=0, rot=None):
+        self.o.append(t(self.A(a) + dx, self.B(b) + dy, s, size, anchor, fill, bold, rot))
+
+    def note(self, a, b, lines, size=12, fill="#1d1d1d"):
+        self.o.append(mt(self.A(a), self.B(b), lines, size, fill))
+
+
+def head(W, H, title, sub):
+    return [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="{FONT}">',
+            f'<rect width="{W}" height="{H}" fill="#fff"/>', t(W / 2, 42, title, 26, bold=True), t(W / 2, 72, sub, 15, fill="#444")]
+
+
+def table(o, x, y, title, rows, widths, size=14, lh=27):
+    o.append(t(x, y, title, 18, "start", bold=True))
+    y += 14
+    tw = sum(widths)
+    for i, row in enumerate(rows):
+        yy = y + i * lh
+        o.append(r(x, yy, tw, lh, "#f1ede4" if i == 0 else ("#fff" if i % 2 else "#faf8f3"), stroke="#bbb", sw=0.8))
+        cx = x
+        for j, c in enumerate(row):
+            col = RED if (isinstance(c, str) and c.startswith("!")) else "#1d1d1d"
+            c = c[1:] if isinstance(c, str) and c.startswith("!") else c
+            o.append(t(cx + 7, yy + lh * 0.68, str(c), size, "start", col, i == 0))
+            cx += widths[j]
+    return y + len(rows) * lh
+
+
+# ---------------------------------------------------------------- cabinets
+def cabinets():
+    W, H = 2850, 2530
+    o = head(W, H, "图 1 / 3 · 橱柜一排 + 隔墙 + 马桶凳 · 单位厘米",
+             "18 = 18 毫米胶合板（深色），12 = 12 毫米胶合板（浅色）。红色 = 尺寸。标“现场”的要到车里比着量。")
+    # ---- front elevation
+    v = V(o, 150, 150, 6.2, -6, 132)
+    o.append(t(v.A(74.5), 122, "① 正面（坐在床上往车头看）", 19, bold=True))
+    o.append(poly([(v.A(0), v.B(0)), (v.A(4.5), v.B(70)), (v.A(7.5), v.B(125)), (v.A(74.5), v.B(130)), (v.A(141.5), v.B(125)),
+                   (v.A(144.5), v.B(70)), (v.A(149), v.B(0))], "#f6f4ef", stroke="#6b6b6b", sw=2.5))
+    for a0 in (0, 133):
+        v.box(a0, -25.5, a0 + 16, 0, "#cfcfcf", stroke="#6b6b6b")
+    v.text(-14, -12, "左台阶坑", 11, "end")
+    v.text(152, -12, "右台阶坑", 11, "start")
+    v.box(0, 70, 149, 120, PLY12, extra='fill-opacity="0.55"', stroke="#a08a63")
+    v.box(56, 78, 100, 112, "#cfe6f5", ["隔墙开口 44 × 34", "通驾驶室（要不要、多大：你定）"], 12, extra='stroke-dasharray="6 4"')
+    v.text(28, 98, "隔墙 P1（12）", 13, bold=True)
+    v.text(28, 91, "149 × 120，两边按车身现场修", 11)
+    # carcass
+    v.box(4.5, -25.5, 6.3, 68.2, PLY18)
+    v.box(142.7, -25.5, 144.5, 68.2, PLY18)
+    v.box(49.1, 0, 50.9, 68.2, PLY18)
+    v.box(104.1, 0, 105.9, 68.2, PLY18)
+    v.box(4.5, 68.2, 144.5, 70, BEN)
+    # doors
+    for (a0, a1, b0, b1, lab) in ((4.8, 27.2, 0.3, 67.9, "门"), (27.5, 49.9, 0.3, 67.9, "门"), (50.1, 77.3, 0.3, 67.9, "门"),
+                                  (77.6, 104.9, 0.3, 67.9, "门"), (105.1, 124.6, 35.3, 67.9, "门"), (124.9, 144.4, 35.3, 67.9, "门")):
+        v.box(a0, b0, a1, b1, PLY12, extra='fill-opacity="0.85"')
+    v.note(27.3, 30, ["水槽柜", "清水桶 废水桶"], 13)
+    v.note(77.5, 30, ["中间柜", "锅 碗 电器", "（以后可在门里加抽屉）"], 13)
+    v.note(125, 52, ["上柜", "调料 干货"], 12)
+    v.box(8, 54, 42, 70, "#b8c0c6", ["水槽 34 × 30"], 11, extra='fill-opacity="0.7" stroke-dasharray="4 3"')
+    v.box(105, 0, 149, 35, "#c9a572", ["马桶凳（在柜子前面）", "44 × 40 × 高 35"], 12, sw=2, extra='fill-opacity="0.8"')
+    v.box(105, 35, 149, 60, "none", stroke="#7a5a2c", extra='stroke-dasharray="5 4"')
+    # flap table
+    v.box(-40.5, 68.2, 4.5, 70, BEN, extra='stroke-dasharray="6 4" fill-opacity="0.5"')
+    v.text(-18, 74, "翻板桌 K4 45 × 38", 12)
+    # dims
+    v.H(4.5, 144.5, -25.5, "台面 K1 宽 140", off=74, up=False, size=14)
+    v.H(6.3, 49.1, -25.5, "净 42.8", off=14, up=False)
+    v.H(50.9, 104.1, -25.5, "净 53.2", off=14, up=False)
+    v.H(105.9, 142.7, -25.5, "净 36.8", off=14, up=False)
+    v.H(0, 4.5, -25.5, "4.5", off=44, up=False)
+    v.H(4.5, 50, -25.5, "45.5", off=44, up=False)
+    v.H(50, 105, -25.5, "55", off=44, up=False)
+    v.H(105, 144.5, -25.5, "39.5", off=44, up=False)
+    v.H(144.5, 149, -25.5, "4.5", off=44, up=False)
+    v.H(0, 149, -25.5, "车内宽 149（地板处）；70 高处约 140", off=104, up=False, size=14)
+    v.Vd(0, 0, 70, "台面上皮 70", off=-40, left=True)
+    v.Vd(0, 0, 68.2, "竖板 68.2", off=-78, left=True)
+    v.Vd(0, -25.5, 0, "坑深 25.5", off=-40, left=True)
+    v.Vd(0, -25.5, 68.2, "端板 K2 总高 93.7", off=-116, left=True)
+    v.Vd(149, 0, 35, "凳 35", off=22)
+    v.Vd(149, 35, 68.2, "上柜门 33", off=22)
+    v.Vd(149, 70, 120, "隔墙露出 50", off=22)
+    v.Vd(149, 0, 120, "隔墙 P1 高 120", off=64)
+    v.Vd(149, 0, 125, "车顶（边）125", off=106, col="#555")
+    v.Vd(100, 78, 112, "34", off=10)
+    v.H(56, 100, 112, "44", off=-8)
+    v.Vd(56, 70, 78, "8", off=-12, left=True)
+    v.H(8, 42, 54, "34", off=14, up=False)
+    v.text(74.5, 127, "车顶（中）130", 11, fill="#555", dy=-4)
+
+    # ---- plan
+    p = V(o, 1330, 150, 6.2, -50, 256)
+    o.append(t(p.A(60), 122, "② 俯视", 19, bold=True))
+    p.box(0, 164, 149, 256, "#f6f4ef", stroke="#6b6b6b", sw=2.5)
+    p.box(0, 250, 149, 256, GREY, ["铁台"], 11, extra='fill-opacity="0.45"')
+    p.box(0, 171, 16, 235, "#cfcfcf", stroke="#6b6b6b")
+    p.box(133, 171, 149, 235, "#cfcfcf", stroke="#6b6b6b")
+    p.box(0, 164, 149, 170, MAT, extra='fill-opacity="0.4"')
+    p.text(52, 166, "床脚（座位箱）前沿 y = 170", 11)
+    p.box(0, 248.8, 149, 250, PLY12, stroke="#7a5a2c", sw=2)
+    p.box(4.5, 209.8, 144.5, 248.8, BEN, extra='fill-opacity="0.5"')
+    for a in (4.5, 142.7):
+        p.box(a, 210.8, a + 1.8, 248.8, PLY18)
+    for a in (49.1, 104.1):
+        p.box(a, 210.8, a + 1.8, 248.8, PLY18)
+    o.append(f'<rect x="{p.A(8):.1f}" y="{p.B(246):.1f}" width="{34*p.S:.1f}" height="{30*p.S:.1f}" rx="7" fill="#b8c0c6" stroke="#3a3a3a"/>')
+    p.note(25, 231, ["水槽", "34 × 30"], 12)
+    p.note(77.5, 231, ["台面 K1（18）", "140 × 39"], 13)
+    # stool
+    p.box(105, 170, 149, 210, "#c9a572", extra='fill-opacity="0.55"', sw=2)
+    p.box(105, 170, 149, 171.2, PLY12)
+    p.box(105, 171.2, 106.2, 209.8, PLY12)
+    p.box(146.3, 171.2, 147.5, 209.8, PLY12, extra='stroke-dasharray="4 3"')
+    p.box(107, 172.5, 145.8, 209, "#f4f4f1", ["马桶 36.5 × 41.5", "← 人面朝左"], 12, extra='stroke-dasharray="5 4"')
+    p.box(-40.5, 210.8, 4.5, 248.8, BEN, ["翻板桌 K4", "45 × 38", "（合页装在端板上）"], 11, extra='stroke-dasharray="6 4" fill-opacity="0.45"')
+    for a in (0, 149):
+        p.line(a, 164, a, 250, "#2e7d32", 7)
+    p.text(0, 160, "左门", 13, fill="#2e7d32", bold=True, dy=4)
+    p.text(149, 160, "右门", 13, fill="#2e7d32", bold=True, dy=4)
+    p.Vd(149, 248.8, 250, "隔墙 1.2", off=24)
+    p.Vd(149, 209.8, 248.8, "台面深 39", off=24)
+    p.Vd(149, 170, 210, "马桶凳 40", off=24)
+    p.Vd(149, 210.8, 248.8, "竖板深 38", off=66)
+    p.Vd(149, 171, 235, "台阶坑 64", off=66, col="#555")
+    p.Vd(-50, 170, 209.8, "过道（进出口）40", off=30, left=True)
+    p.Vd(-50, 170, 250, "床架前沿到铁台 80", off=-8, left=True)
+    p.H(105, 149, 164, "马桶凳宽 44", off=22, up=False)
+    p.H(0, 105, 164, "过道宽 105", off=22, up=False)
+    p.H(0, 16, 164, "坑宽 16", off=50, up=False, col="#555")
+    p.H(4.5, 144.5, 256, "140", off=-10)
+
+    # ---- side sections
+    s = V(o, 150, 1500, 5.4, 164, 132)
+    o.append(t(s.A(215), 1468, "③ 侧面剖开：水槽柜（从左门外看）", 19, bold=True))
+    s.line(164, 0, 171, 0, sw=3)
+    s.line(235, 0, 277, 0, sw=3)
+    s.box(171, -25.5, 235, 0, "#cfcfcf", ["左台阶坑 64 × 16 × 深 25.5"], 11, stroke="#6b6b6b")
+    s.box(250, 0, 277, 30, GREY, ["铁台", "高 30"], 11, extra='fill-opacity="0.45"')
+    s.box(248.8, 0, 250, 120, PLY12, stroke="#7a5a2c")
+    o.append(poly([(s.A(210.8), s.B(-25.5)), (s.A(235), s.B(-25.5)), (s.A(235), s.B(0)), (s.A(248.8), s.B(0)),
+                   (s.A(248.8), s.B(68.2)), (s.A(210.8), s.B(68.2))], PLY18, extra='fill-opacity="0.8"'))
+    s.box(209.8, 68.2, 248.8, 70, BEN)
+    s.note(228, 38, ["端板 K2（18）", "左右各一块", "下面一截站在坑底"], 12)
+    s.box(164, 0, 170, 32.8, "#c9a572", extra='fill-opacity="0.5"')
+    s.text(167, 16, "座位箱", 11, rot=-90)
+    s.Vd(210.8, 0, 68.2, "68.2", off=-12, left=True)
+    s.Vd(210.8, -25.5, 0, "25.5", off=-12, left=True)
+    s.H(210.8, 248.8, -25.5, "38", off=20, up=False)
+    s.H(210.8, 235, -25.5, "站在坑里 24.2", off=48, up=False)
+    s.H(235, 248.8, -25.5, "缺口 13.8", off=76, up=False)
+    s.H(209.8, 248.8, 70, "台面 39（前面伸出 1）", off=-10)
+    s.Vd(250, 0, 120, "隔墙 120", off=160)
+    s.H(170, 209.8, 34, "过道 40", off=0)
+
+    s2 = V(o, 1000, 1500, 5.4, 164, 132)
+    o.append(t(s2.A(215), 1468, "④ 侧面剖开：马桶凳和上柜（从右门外看过去的镜像）", 19, bold=True))
+    s2.line(164, 0, 171, 0, sw=3)
+    s2.line(235, 0, 277, 0, sw=3)
+    s2.box(171, -25.5, 235, 0, "#cfcfcf", stroke="#6b6b6b")
+    s2.box(250, 0, 277, 30, GREY, ["铁台"], 11, extra='fill-opacity="0.45"')
+    s2.box(248.8, 0, 250, 120, PLY12, stroke="#7a5a2c")
+    o.append(poly([(s2.A(210.8), s2.B(-25.5)), (s2.A(235), s2.B(-25.5)), (s2.A(235), s2.B(0)), (s2.A(248.8), s2.B(0)),
+                   (s2.A(248.8), s2.B(68.2)), (s2.A(210.8), s2.B(68.2))], PLY18, extra='fill-opacity="0.45"'))
+    s2.box(209.8, 68.2, 248.8, 70, BEN)
+    s2.box(210.8, 34.4, 248.8, 35.6, PLY12)
+    s2.text(230, 40, "隔板 K6（12）", 11)
+    s2.note(230, 54, ["上柜"], 12)
+    s2.note(230, 14, ["下半截", "从右门外拿"], 11)
+    # stool
+    s2.box(171.2, 0, 210, 1.8, PLY18)
+    s2.box(170, 0, 171.2, 60, PLY12)
+    s2.box(170, 33.2, 210, 35, PLY18)
+    s2.box(172.5, 1.8, 209, 32.2, "#f4f4f1", ["马桶", "带支架高 30.4"], 12, extra='stroke-dasharray="5 4"')
+    s2.box(176, -25.5, 177.8, 0, PLY18)
+    s2.box(203, -25.5, 204.8, 0, PLY18)
+    s2.text(190, -13, "T6 两条腿托住底板", 11)
+    s2.box(164, 0, 170, 32.8, "#c9a572", extra='fill-opacity="0.5"')
+    s2.box(152, 42, 177, 54, MAT, extra='fill-opacity="0.5" stroke-dasharray="4 3"')
+    s2.text(160, 58, "床垫被挡板顶回去", 11, dy=-4)
+    s2.Vd(170, 0, 60, "挡板 T4 高 60", off=-14, left=True)
+    s2.Vd(210, 0, 35, "凳面 35", off=14)
+    s2.Vd(196, 1.8, 33.2, "内高 31.4", off=0)
+    s2.H(171.2, 210, 0, "底板 T2 深 38.8", off=18, up=False)
+    s2.H(170, 210, 35, "盖 T1 深 40", off=-36)
+    s2.Vd(250, 35.6, 68.2, "32.6", off=160)
+    s2.Vd(250, 0, 34.4, "34.4", off=160)
+
+    # ---- parts
+    rows = [["编号", "名称", "板厚", "尺寸（厘米）", "块数", "说明"],
+            ["K1", "台面", "18", "140 × 39", "1", "水槽开孔按买到的水槽现场画"],
+            ["K2", "端板（左、右）", "18", "38 × 93.7", "2", "后下角锯掉 13.8 × 25.5；下截站在台阶坑底"],
+            ["K3", "中间竖板", "18", "38 × 68.2", "2", "站在地板上，角码固定"],
+            ["K4", "翻板桌", "18", "45 × 38", "1", "装在左端板外面，配折叠支架"],
+            ["K5a", "水槽柜门", "12", "22.4 × 67.6", "2", ""],
+            ["K5b", "中间柜门", "12", "27.2 × 67.6", "2", ""],
+            ["K5c", "上柜门", "12", "19.5 × 32.6", "2", ""],
+            ["K6", "隔板", "12", "36.8 × 38", "1", "右格，离地 35；中间格想加也是 53.2 × 38"],
+            ["P1", "隔墙", "12", "149 × 120", "1", "!两边和上边按车身现场修；开口 44 × 34"],
+            ["T1", "马桶凳盖", "18", "44 × 40", "1", "合页装在挡板 T4 上，往床那边掀"],
+            ["T2", "马桶凳底板", "18", "44 × 38.8", "1", "右边 16 悬在坑上，T6 托住；马桶支架拧在它上面"],
+            ["T3", "凳左侧板", "12", "38.8 × 31.4", "1", "朝过道那一面"],
+            ["T4", "凳挡板（靠床）", "12", "44 × 60", "1", "高出凳面 25，把床垫顶回去"],
+            ["T5", "凳右侧板", "12", "38.8 × 31.4", "1", "!位置按右门内侧现场定"],
+            ["T6", "坑里的腿", "18", "15 × 25.5", "2", "用边角料"]]
+    table(o, 1840, 1480, "板件清单（橱柜、隔墙、马桶凳）", rows, [58, 150, 54, 140, 54, 430])
+    o.append(t(1840, 1980, "· 台面只有 140 宽：因为车身在 70 高的地方只有约 140 宽，两边各缩 4.5。", 14, "start"))
+    o.append(t(1840, 2008, "· 柜子没有底板，直接站在车的木地板上；背面就是隔墙。全部用角码固定在木地板和隔墙上，不钻车身铁皮。", 14, "start"))
+    o.append(t(1840, 2036, "· 柜门先做对开门。以后想要抽屉，在门里面加抽屉盒，门不用拆。", 14, "start"))
+    o.append(t(1840, 2064, "· 马桶我按 Camec / Kiwi Self Contained 10 升画的（宽 36.5、深 41.5、带支架高 30.4）。", 14, "start"))
+    o.append("</svg>")
+    return "\n".join(o)
+
+
+# ---------------------------------------------------------------- bed
+def bed():
+    W, H = 2650, 2080
+    o = head(W, H, "图 2 / 3 · 床：固定段（已装好）+ 座位箱 + 翻板 · 单位厘米",
+             "米色 = 已经装好、不动。深色 = 这次新做（把现在的床脚段 60 拆掉，改成 50 深的座位箱）。")
+    # ---- long section night
+    v = V(o, 190, 170, 5.6, -30, 132)
+    o.append(t(v.A(80), 140, "① 侧面（从左门往里看）· 晚上放平", 19, bold=True))
+    v.line(-30, 0, 215, 0, sw=3)
+    v.box(0, 0, 120, 40, EXIST, ["D 板 ×3（120 × 40）已装好", "床下：箱子巷道"], 12, stroke="#a08a63", extra='fill-opacity="0.7"')
+    v.box(0, 40, 120, 41.8, EXIST, stroke="#a08a63")
+    v.text(60, 35, "上面：A 板 ×2（150 × 60）已装好", 11)
+    # seat box
+    v.box(168.2, 0, 170, 31, PLY18)
+    v.box(120, 0, 168.2, 31, PLY18, ["座位箱", "储物"], 12, extra='fill-opacity="0.35"')
+    v.box(120, 31, 170, 32.8, PLY18)
+    v.box(120, 32.8, 170, 36.8, CUSH)
+    v.box(120, 36.8, 163, 40.8, CUSH2)
+    v.box(163, 39, 170, 40.8, PLY18)
+    v.box(120, 40.8, 170, 42, "#5a3d1e")
+    o.append(f'<circle cx="{v.A(120):.1f}" cy="{v.B(42):.1f}" r="6" fill="#fff" stroke="{RED}" stroke-width="2.5"/>')
+    # mattress with head wrap
+    o.append(poly([(v.A(-8), v.B(54)), (v.A(177), v.B(54)), (v.A(177), v.B(42)), (v.A(-8), v.B(42))], MAT, extra='fill-opacity="0.65"'))
+    o.append(poly([(v.A(-20), v.B(54)), (v.A(-8), v.B(54)), (v.A(-8), v.B(27)), (v.A(-20), v.B(27))], MAT, extra='fill-opacity="0.4" stroke-dasharray="5 4"'))
+    v.box(-8, 40.2, 0, 42, PLY18, extra='stroke-dasharray="4 3"')
+    v.note(-22, 78, ["床垫头那端绕过板边", "垂下约 15，弹力绳勒住"], 11)
+    v.line(-18, 70, -14, 50, sw=1)
+    v.note(-10, 16, ["头托板 150 × 8", "等量了尾门间隙再定"], 11, RED)
+    v.line(-6, 24, -4, 40, RED, 1)
+    v.text(85, 48, "床垫（不剪）长 200、厚 12", 13, dy=5)
+    v.text(145, 34.8, "坐垫 4", 10, dy=4)
+    v.text(141, 38.8, "靠垫 4", 10, dy=4)
+    v.Vd(120, 0, 40, "40", off=-200, left=True)
+    v.Vd(-30, 0, 42, "床板面 42", off=28, left=True)
+    v.Vd(-30, 0, 54, "床垫面 54", off=-8, left=True)
+    v.Vd(177, 0, 31, "前板 S1 高 31", off=20)
+    v.Vd(177, 0, 32.8, "箱面 32.8", off=62)
+    v.Vd(177, 32.8, 42, "4 + 4 + 1.2", off=62)
+    v.Vd(177, 0, 130, "车顶（中）130", off=104, col="#555")
+    v.H(0, 120, 0, "固定段 120（不动）", off=22, up=False, size=14)
+    v.H(120, 170, 0, "座位箱 50", off=22, up=False, size=14)
+    v.H(170, 177, 0, "7", off=22, up=False)
+    v.H(-8, 0, 0, "8", off=22, up=False)
+    v.H(0, 170, 0, "床架 170", off=54, up=False, size=14)
+    v.H(-8, 177, 0, "睡的长度 185", off=86, up=False, size=14)
+    v.H(120, 170, 54, "翻板 F1 50", off=-30)
+    v.H(163, 170, 54, "加强条 7", off=-8)
+    v.text(120, 60, "合页", 12, fill=RED, bold=True, dy=-22, dx=-18)
+
+    # ---- day section
+    d = V(o, 1560, 170, 5.6, 60, 132)
+    o.append(t(d.A(135), 140, "② 侧面 · 白天掀起（后仰 120 度）", 19, bold=True))
+    d.line(60, 0, 215, 0, sw=3)
+    d.box(60, 0, 120, 40, EXIST, stroke="#a08a63", extra='fill-opacity="0.7"')
+    d.box(60, 40, 120, 41.8, EXIST, stroke="#a08a63")
+    d.box(60, 42, 120, 54, MAT, extra='fill-opacity="0.65"')
+    d.box(168.2, 0, 170, 31, PLY18)
+    d.box(120, 0, 168.2, 31, PLY18, ["座位箱"], 12, extra='fill-opacity="0.35"')
+    d.box(120, 31, 170, 32.8, PLY18)
+    d.box(120, 32.8, 170, 36.8, CUSH)
+    a = math.radians(120)
+    dd, nn = (math.cos(a), math.sin(a)), (-math.sin(a), math.cos(a))
+    P = lambda s_, k=0: (d.A(120 + dd[0] * s_ + nn[0] * k), d.B(42 + dd[1] * s_ + nn[1] * k))
+    o.append(poly([P(0, 1.2), P(57, 1.2), P(57, 13.2), P(0, 13.2)], MAT, extra='fill-opacity="0.55"'))
+    o.append(poly([P(0, 0), P(50, 0), P(50, 1.2), P(0, 1.2)], "#5a3d1e"))
+    o.append(poly([P(0, -0.1), P(43, -0.1), P(43, -4.1), P(0, -4.1)], CUSH2))
+    o.append(poly([P(43, -0.1), P(50, -0.1), P(50, -1.9), P(43, -1.9)], PLY18))
+    o.append(f'<circle cx="{d.A(120):.1f}" cy="{d.B(42):.1f}" r="6" fill="#fff" stroke="{RED}" stroke-width="2.5"/>')
+    d.box(109.3, 83.8, 113.7, 88.2, "#f3d6d6", stroke=RED, sw=2)
+    ex, ez = P(46.5, -1.9)
+    o.append(ln(d.A(111.5), d.B(86), ex, ez, RED, 5))
+    d.note(150, 100, ["风钩 150 毫米", "木方在侧墙车身肋上"], 12, RED)
+    d.text(146, 66, "120°", 20, fill=RED, bold=True)
+    d.Vd(177, 0, 36.8, "坐面 36.8", off=20)
+    d.Vd(177, 36.8, 125, "头顶净高 88（边）", off=20, col="#555")
+    d.Vd(60, 42, 85.3, "板上边高出床板 43.3", off=30, left=True)
+    d.H(95, 120, 85.3, "往后 25", off=-70)
+    d.H(125, 170, 36.8, "座深约 45", off=-30)
+    d.H(120, 170, 0, "50", off=22, up=False)
+    d.note(88, 110, ["床垫脚头跟着板折过去", "（用两条绑带绑在板上）"], 12)
+
+    # ---- plan of seat box
+    p = V(o, 190, 1150, 5.6, -30, 180)
+    o.append(t(p.A(60), 1090, "③ 座位箱俯视（盖子拿掉）", 19, bold=True))
+    p.box(0, 108, 149, 120, EXIST, ["固定段前沿（A 板）"], 11, stroke="#a08a63")
+    p.box(0, 120, 149, 170, "#f6f4ef", stroke="#6b6b6b", sw=2)
+    p.box(0, 168.2, 149, 170, PLY18)
+    p.box(0, 120, 149, 121.8, PLY18)
+    for a0 in (0.5, 51.1, 103.1, 146.7):
+        p.box(a0, 121.8, a0 + 1.8, 168.2, PLY18)
+    p.note(27, 145, ["储物", "净 48.8 宽"], 12)
+    p.note(78, 145, ["储物", "净 50.2 宽"], 12)
+    p.note(126, 145, ["电池格", "净 41.8 宽"], 12)
+    p.box(105, 170, 149, 176, "#c9a572", ["马桶凳"], 10, extra='fill-opacity="0.5"')
+    p.line(149, 142, 149, 176, "#2e7d32", 7)
+    p.line(0, 142, 0, 176, "#2e7d32", 7)
+    p.H(0, 149, 108, "前板 S1、后条 S3：149（右前角车身内收处现场修）", off=26, up=False, size=13)
+    p.H(0, 52, 176, "52", off=-12)
+    p.H(52, 104, 176, "52", off=-12)
+    p.H(104, 149, 176, "45", off=-12)
+    p.Vd(-30, 120, 170, "50", off=20, left=True)
+    p.Vd(149, 121.8, 168.2, "隔板 S2 46.4", off=24)
+    # front elevation of the seat box
+    e = V(o, 1350, 1150, 5.6, 0, 60)
+    o.append(t(e.A(74.5), 1090, "④ 座位箱正面（从过道看）· 白天", 19, bold=True))
+    e.line(-4, 0, 153, 0, sw=3)
+    e.box(0, 0, 149, 31, PLY18, extra='fill-opacity="0.7"')
+    e.box(0, 31, 104, 32.8, PLY18)
+    e.box(104.3, 31, 149, 32.8, PLY18)
+    e.box(0, 32.8, 104, 36.8, CUSH, ["坐垫 104 × 50 × 4（固定在盖 S4a 上）"], 11)
+    e.box(104.3, 32.8, 149, 36.8, CUSH, ["坐垫 45 × 50 × 4"], 10)
+    e.box(105, 0, 149, 35, "#c9a572", ["马桶凳在它前面"], 11, extra='fill-opacity="0.45" stroke-dasharray="5 4"')
+    e.note(52, 16, ["前板 S1（18）149 × 31", "不开门：东西从上面掀盖拿"], 12)
+    e.H(0, 104, 36.8, "盖 S4a 104", off=-12)
+    e.H(104, 149, 36.8, "盖 S4b 45", off=-12)
+    e.Vd(0, 0, 31, "31", off=-14, left=True)
+    e.Vd(0, 31, 32.8, "1.8", off=-52, left=True)
+    e.Vd(149, 0, 36.8, "36.8", off=18)
+
+    rows = [["编号", "名称", "板厚", "尺寸（厘米）", "块数", "说明"],
+            ["S1", "座位箱前板", "18", "149 × 31", "1", "站在地板上"],
+            ["S2", "座位箱隔板", "18", "46.4 × 31", "4", "两头各一块 + 中间两块"],
+            ["S3", "后条（托盖子）", "18", "149 × 8", "1", "拧在三块 D 板的前端，上边离地 31"],
+            ["S4a", "座位盖（左）", "18", "104 × 50", "1", "合页装在后条上，往后掀"],
+            ["S4b", "座位盖（右，电池格）", "18", "45 × 50", "1", "同上"],
+            ["F1", "翻板", "12", "150 × 50", "1", "!上边两角安装时按车身自己锯"],
+            ["F2", "翻板加强条", "18", "150 × 7", "1", "拧在翻板朝下那面的前边；风钩的环拧在它上面"],
+            ["—", "坐垫", "海绵 4", "104 × 50 和 45 × 50", "各 1", "固定在两块座位盖上"],
+            ["—", "靠垫", "海绵 4", "150 × 43", "1", "固定在翻板朝下那面"],
+            ["—", "头托板", "18", "150 × 8", "1", "!等量了床架后沿到尾门的距离再定"]]
+    table(o, 190, 1680, "板件清单（床脚座位箱和翻板）", rows, [58, 190, 70, 190, 60, 430])
+    nx = 1350
+    o.append(t(nx, 1680, "说明", 18, "start", bold=True))
+    notes = ["· 现在的床脚段（B1 板 90 × 60 和 E、F 腿）拆掉，板子锯了当 S2、T6 等小件用。",
+             "· 翻板改用 12 毫米：7 毫米的板 150 宽、只靠两头的风钩，两个人一靠会弯。再加一条 F2 更稳。",
+             "· 高度：箱面 32.8 + 坐垫 4 + 靠垫 4 + 翻板 1.2 = 42，放下正好跟床板平。",
+             "· 合页：翻板和固定床的 A 板上面平齐，合页直接铺在两块板的上面。",
+             "· 座位盖带着坐垫一起往后掀，下面拿东西。电池格从右门外也够得到（门口 28 宽）。",
+             "· 我没有的数：三块 D 板现在的左右位置、右前角车身内收多少。这两处的板到车里比着修。",
+             "· 床架后沿到尾门的距离还没量，所以头托板和床垫头端怎么绕先不做。"]
+    for i, s_ in enumerate(notes):
+        o.append(t(nx, 1712 + i * 28, s_, 14, "start", RED if i >= 5 else "#1d1d1d"))
+    o.append("</svg>")
+    return "\n".join(o)
+
+
+# ---------------------------------------------------------------- overall
+def overall():
+    W, H = 3350, 1830
+    o = head(W, H, "图 3 / 3 · 整体：俯视 + 侧面 · 单位厘米",
+             "y = 从木地板后边缘往车头量的距离。晚上状态（床放平）。")
+    S = 5.0
+    p = V(o, 330, 150, S, -60, 285)
+    o.append(t(p.A(74.5), 125, "① 俯视", 19, bold=True))
+    p.box(0, -10, 149, 277, "#f6f4ef", stroke="#6b6b6b", sw=2.5)
+    p.box(0, 250, 149, 277, GREY, ["铁台（上面不做东西）", "中间是发动机盖，左边下面是电瓶"], 11, extra='fill-opacity="0.45"')
+    p.box(0, 277, 149, 285, "#bdbdbd", ["前排座椅靠背"], 11, extra='fill-opacity="0.5"')
+    for a0 in (0, 133):
+        p.box(a0, 171, a0 + 16, 235, "#cfcfcf", stroke="#6b6b6b")
+    p.box(0, 0, 149, 120, EXIST, stroke="#a08a63", extra='fill-opacity="0.6"')
+    p.box(0, 120, 149, 170, PLY18, extra='fill-opacity="0.55"')
+    p.box(0, -8, 149, 177, MAT, extra='fill-opacity="0.35" stroke-dasharray="6 4"')
+    p.note(74.5, 62, ["固定床 150 × 120（已装好）", "床下：三块 D 板之间是箱子巷道"], 13)
+    p.note(52, 145, ["座位箱 / 床脚翻板", "盖 104 × 50"], 12)
+    p.note(126.5, 145, ["电池格", "45 × 50"], 12)
+    p.text(40, 173.5, "床垫伸出 7", 11, dy=4)
+    p.box(0, 248.8, 149, 250, PLY12, stroke="#7a5a2c", sw=2)
+    p.box(4.5, 209.8, 144.5, 248.8, BEN, extra='fill-opacity="0.6"')
+    p.line(50, 209.8, 50, 248.8)
+    p.line(105, 209.8, 105, 248.8)
+    o.append(f'<rect x="{p.A(8):.1f}" y="{p.B(246):.1f}" width="{34*S:.1f}" height="{30*S:.1f}" rx="7" fill="#b8c0c6" stroke="#3a3a3a"/>')
+    p.note(25, 231, ["水槽"], 12)
+    p.note(77.5, 231, ["中间柜"], 12)
+    p.note(125, 231, ["上柜"], 12)
+    p.box(105, 170, 149, 210, "#c9a572", ["马桶凳", "44 × 40", "← 面朝左"], 12, sw=2, extra='fill-opacity="0.85"')
+    o.append(f'<ellipse cx="{p.A(80):.1f}" cy="{p.B(192):.1f}" rx="{15*S:.1f}" ry="{9*S:.1f}" fill="#fff3c4" stroke="#b08a2a" stroke-dasharray="5 4"/>')
+    p.note(80, 192, ["脚放这里"], 11)
+    p.box(-40.5, 210.8, 4.5, 248.8, BEN, ["翻板桌", "45 × 38", "放炉子"], 12, extra='stroke-dasharray="6 4" fill-opacity="0.45"')
+    for a in (0, 149):
+        p.line(a, 142, a, 250, "#2e7d32", 7)
+    p.text(-8, 150, "左门（进出）", 13, "end", "#2e7d32", True)
+    p.text(157, 150, "右门（倒马桶、拿电池）", 13, "start", "#2e7d32", True)
+    p.text(74.5, -5, "尾门这边", 12, fill="#555", bold=True)
+    xr = 149
+    p.Vd(xr, 250, 277, "铁台 27", off=150)
+    p.Vd(xr, 248.8, 250, "1.2", off=110)
+    p.Vd(xr, 209.8, 248.8, "橱柜 39", off=150)
+    p.Vd(xr, 170, 209.8, "过道 40", off=150)
+    p.Vd(xr, 120, 170, "座位箱 50", off=150)
+    p.Vd(xr, 0, 120, "固定床 120", off=150)
+    p.Vd(xr, 0, 170, "床架 170", off=192)
+    p.Vd(xr, 170, 250, "床架到铁台 80", off=192)
+    p.Vd(xr, 0, 250, "木地板 250", off=234)
+    p.Vd(0, 142, 250, "侧门开口 108", off=-150, left=True)
+    p.Vd(0, 171, 235, "台阶坑 64", off=-108, left=True, col="#555")
+    p.Vd(0, 177, 209.8, "晚上进出口 33", off=-66, left=True)
+    p.Vd(0, -8, 177, "床垫睡的长度 185", off=-192, left=True)
+    p.H(0, 149, -10, "车内宽 149", off=40, up=False, size=14)
+    p.H(0, 105, -10, "过道宽 105", off=72, up=False)
+    p.H(105, 149, -10, "44", off=72, up=False)
+    p.H(0, 16, 171, "16", off=14, up=False, col="#555")
+
+    # long section
+    s = V(o, 1800, 330, 4.4, -25, 135)
+    o.append(t(s.A(130), 290, "② 侧面（从左门外往里看，左墙拿掉）", 19, bold=True))
+    s.line(-25, 0, 171, 0, sw=3)
+    s.line(235, 0, 290, 0, sw=3)
+    pts = " ".join(f"{s.A(x):.1f},{s.B(z):.1f}" for x, z in ((-12, 0), (-12, 118), (10, 130), (280, 130), (290, 110)))
+    o.append(f'<polyline points="{pts}" fill="none" stroke="#6b6b6b" stroke-width="2.5"/>')
+    s.box(171, -25.5, 235, 0, "#cfcfcf", ["台阶坑"], 10, stroke="#6b6b6b")
+    s.box(0, 0, 120, 40, EXIST, ["床下储物（已装好）", "高 40"], 12, stroke="#a08a63", extra='fill-opacity="0.7"')
+    s.box(0, 40, 120, 41.8, EXIST, stroke="#a08a63")
+    s.box(120, 0, 170, 32.8, PLY18, ["座位箱"], 11, extra='fill-opacity="0.6"')
+    s.box(120, 32.8, 170, 40.8, CUSH)
+    s.box(120, 40.8, 170, 42, "#5a3d1e")
+    s.box(-8, 42, 177, 54, MAT, ["床垫 12"], 11, extra='fill-opacity="0.65"')
+    s.box(170, 0, 171.2, 60, PLY12)
+    s.box(171.2, 0, 210, 35, "#c9a572", ["马桶凳", "（右边）"], 11, extra='fill-opacity="0.5" stroke-dasharray="5 4"')
+    s.box(210.8, 0, 248.8, 68.2, PLY18, ["橱柜"], 12, extra='fill-opacity="0.6"')
+    s.box(209.8, 68.2, 248.8, 70, BEN)
+    s.box(248.8, 0, 250, 120, PLY12, stroke="#7a5a2c")
+    s.box(250, 0, 277, 30, GREY, ["铁台"], 10, extra='fill-opacity="0.45"')
+    s.box(277, 30, 285, 110, "#bdbdbd", extra='fill-opacity="0.5"')
+    s.text(281, 70, "座椅", 10, rot=-90)
+    s.text(-18, 60, "尾门", 12, fill="#555", bold=True, rot=-90)
+    s.Vd(-25, 0, 42, "床板 42", off=-4, left=True)
+    s.Vd(-25, 0, 54, "床垫面 54", off=-40, left=True)
+    s.Vd(60, 54, 130, "床上净高 76", off=0)
+    s.Vd(190, 0, 130, "车内高 130（中）", off=0, col="#555")
+    s.Vd(290, 0, 70, "台面 70", off=14)
+    s.Vd(290, 0, 120, "隔墙 120", off=52)
+    s.Vd(171.2, 0, 60, "挡板 60", off=-6, left=True)
+    s.H(0, 120, 0, "120", off=20, up=False)
+    s.H(120, 170, 0, "50", off=20, up=False)
+    s.H(170, 209.8, -25.5, "40", off=20, up=False)
+    s.H(209.8, 248.8, -25.5, "39", off=20, up=False)
+    s.H(250, 277, 0, "27", off=20, up=False)
+    s.H(0, 250, -25.5, "木地板 250", off=54, up=False, size=14)
+    s.H(-8, 0, 0, "8", off=20, up=False)
+    s.text(-4, -14, "待量", 11, fill=RED)
+
+    # summary tables
+    rows = [["位置", "东西", "尺寸（宽 × 深 × 高）", "用途"],
+            ["贴隔墙一整排", "橱柜", "140 × 39 × 70", "水槽（左）、锅碗电器（中）、调料干货（右上）"],
+            ["橱柜左端外面", "翻板桌", "45 × 38", "从左门翻出去放炉子，旁边就是水槽"],
+            ["右门口贴床脚", "马桶凳", "44 × 40 × 35", "马桶固定在里面；白天是凳子"],
+            ["床脚", "座位箱 + 翻板", "149 × 50 × 32.8", "白天坐（靠背 120 度），晚上放平是床；下面储物 + 电池格"],
+            ["车尾到座位箱", "固定床", "150 × 120 × 42", "已装好；床下放箱子"],
+            ["铁台后面", "隔墙", "149 × 120，厚 1.2", "橱柜的背板；铁台上方不做东西，检修只掀座椅"]]
+    yy = table(o, 1800, 1250, "各部分一览", rows, [150, 130, 200, 640])
+    left = ["过道（进出口）：白天 40 × 105，晚上 33（床垫伸出 7）。",
+            "右门不进人：用来倒马桶、拿电池格和上柜下半截的东西。",
+            "还没量的：床架后沿到尾门内侧；三块 D 板的左右位置；右前角车身内收多少；离地 35 处右门内侧的位置。",
+            "这三张图里所有新做的板都没碰车身铁皮：只拧在木地板、隔墙和已有的床板上。风钩的木方要拧在车身肋上，是唯一的例外。"]
+    for i, s_ in enumerate(left):
+        o.append(t(1800, yy + 40 + i * 28, "· " + s_, 14, "start", RED if i == 2 else "#1d1d1d"))
+    o.append("</svg>")
+    return "\n".join(o)
+
+
+if __name__ == "__main__":
+    for name, fn in (("build-1-cabinets-cn", cabinets), ("build-2-bed-cn", bed), ("build-3-overall-cn", overall)):
+        with open(os.path.join(OUT, name + ".svg"), "w", encoding="utf-8") as f:
+            f.write(fn())
+        print("wrote", name)
