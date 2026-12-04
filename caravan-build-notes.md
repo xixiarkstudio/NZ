@@ -234,3 +234,14 @@
 - 翻板改 12 毫米 150 × 50，加一条 18 × 7 的加强条（7 毫米太软）。上边两角 QQ 安装时自己锯。
 - QQ 定：五金和板一起在 Cromwell 买；现在只先买马桶（有现货的话）。水桶不要 20 升，一大一小，25 升可以。
 - 水量（PGDB 指导数，Kiwi Self Contained 规定页）：清水每人 12 升、废水不少于清水、马桶每人 3 升。两个桶能否合计没有明文，待检查员确认。
+
+### 基督城房车用品店（2026-12-04 查，地址来自各店官网）
+- RV Super Centre：46 Ron Guthrey Road, Avonhead，0800 52 00 55 转 4，每天 8:00–16:30。
+- Christchurch RV Centre（CRV，Camec 配件）：15 Manion Road, Rolleston，03 343 3643，周一至四 8:30–17、周五到 16:30、周六 10–14。
+- Affordable Caravans：512 Blenheim Road，03 348 6614，平日 9–17、周六 10–15；做绿证。
+- Jayco Canterbury：545 Wairakei Road, Burnside，03 349 7963，平日 8–17、周六 9–15。
+- Design Coach & Body：21 Islington Avenue, Islington，03 344 2442，平日 8–16:30；做绿证检查。
+- UCC Motorhomes：7 Foremans Road, Islington，03 349 7747（柜台卖不卖配件没确认）。
+- Burnsco：75 Blenheim Road, Riccarton（03 343 6485）；Radcliffe Road, Belfast（03 339 3141）。
+- 查到的货（网页价，门店库存都没确认）：Burnsco 10 升马桶 $149.99（旧信息）、25 升水桶 $42.99（44.8 高 × 28.5 × 29）、Whale 脚踏泵 $49.99；RV Super Centre Challenger 10 升 $179.99（网上卖完）、Fix-A-Potty 支架 $114.99、Whale 脚踏泵 $55.99；Affordable Caravans 23 升废水桶 $70。
+- 问题：两个 25 升桶并排要 57 宽，水槽柜净宽只有 42.8，放不下两大两小；第二组桶要放中间柜，或换扁桶。待定。
