@@ -1,0 +1,33 @@
+#!/usr/bin/env python3
+"""Cut the three build drawings into single-view images with a title bar (for phone viewing)."""
+import os
+from PIL import Image, ImageDraw, ImageFont
+Image.MAX_IMAGE_PIXELS = None
+FONT = "/usr/share/fonts/truetype/wqy/wqy-zenhei.ttc"
+HERE = os.path.dirname(os.path.abspath(__file__))
+JOBS = {
+ 'build-1-cabinets-cn.png': [('1-1-橱柜正面', (0,90,1260,1290), '图 1-1 橱柜正面（坐在床上往车头看）'), ('1-2-橱柜俯视', (1280,90,2790,800), '图 1-2 橱柜俯视（从上往下看）'),
+                             ('1-3-水槽柜侧面', (90,1440,925,2530), '图 1-3 水槽柜侧面（从左门外看）'), ('1-4-马桶凳侧面', (930,1440,1800,2530), '图 1-4 马桶凳和电池格侧面（从右门外看）'),
+                             ('1-5-橱柜板件清单', (1820,1440,2790,2140), '图 1-5 橱柜、隔墙、马桶凳 板件清单')],
+ 'build-2-bed-cn.png': [('2-1-床侧面晚上', (150,110,1500,1030), '图 2-1 床侧面：晚上放平'), ('2-2-床侧面白天', (1520,110,2600,1030), '图 2-2 床侧面：白天掀起'),
+                        ('2-3-座位箱俯视', (150,1060,1300,1640), '图 2-3 座位段俯视（盖子拿掉）'), ('2-4-座位箱正面', (1300,1060,2400,1560), '图 2-4 座位段正面（从过道看）'),
+                        ('2-5-床板件清单', (170,1650,1320,2040), '图 2-5 座位段和翻板 板件清单'), ('2-6-床说明', (1330,1650,2620,1930), '图 2-6 床的说明')],
+ 'build-3-overall-cn.png': [('3-1-整体俯视', (380,90,1690,1780), '图 3-1 整车俯视（从上往下看）'), ('3-2-整体侧面', (1700,250,3330,1180), '图 3-2 整车侧面（从右边看）'),
+                            ('3-3-各部分一览', (1780,1220,3330,1520), '图 3-3 各部分一览表')],
+}
+os.makedirs(os.path.join(HERE, 'parts'), exist_ok=True)
+for f, lst in JOBS.items():
+    im = Image.open(os.path.join(HERE, f)).convert('RGB')
+    for name, (a, b, c, d), ttl in lst:
+        cr = im.crop((a * 2, b * 2, c * 2, d * 2))
+        bar = 150
+        out = Image.new('RGB', (cr.width, cr.height + bar), '#ffffff')
+        dr = ImageDraw.Draw(out)
+        dr.rectangle([0, 0, cr.width, bar], fill='#1f3b57')
+        fnt = ImageFont.truetype(FONT, 84)
+        while dr.textlength(ttl, font=fnt) > cr.width - 60:
+            fnt = ImageFont.truetype(FONT, fnt.size - 6)
+        dr.text((30, (bar - fnt.size) / 2 - 6), ttl, font=fnt, fill='#ffffff')
+        out.paste(cr, (0, bar))
+        out.save(os.path.join(HERE, 'parts', name + '.png'))
+print('ok')

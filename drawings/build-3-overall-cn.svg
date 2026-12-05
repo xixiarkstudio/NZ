@@ -12,8 +12,8 @@
 <rect x="630.0" y="725.0" width="745.0" height="250.0" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.55"/>
 <rect x="630.0" y="690.0" width="745.0" height="925.0" fill="#8fa6b8" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.35" stroke-dasharray="6 4"/>
 <text x="1002.5" y="1261.5" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">固定床 150 × 120（已装好）</text><text x="1002.5" y="1277.7" font-size="13" text-anchor="middle" fill="#1d1d1d">床下：三块 D 板之间是箱子巷道</text>
-<text x="890.0" y="846.8" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">座位箱 / 床脚翻板</text><text x="890.0" y="861.8" font-size="12" text-anchor="middle" fill="#1d1d1d">盖 104 × 50</text>
-<text x="1262.5" y="846.8" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">电池格</text><text x="1262.5" y="861.8" font-size="12" text-anchor="middle" fill="#1d1d1d">45 × 50</text>
+<text x="890.0" y="846.8" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">座位 / 床脚翻板</text><text x="890.0" y="861.8" font-size="12" text-anchor="middle" fill="#1d1d1d">下面放收纳箱</text>
+<text x="1262.5" y="846.8" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">储物</text><text x="1262.5" y="861.8" font-size="12" text-anchor="middle" fill="#1d1d1d">45 × 50</text>
 <text x="830.0" y="711.5" font-size="11" text-anchor="middle" fill="#1d1d1d">床垫伸出 7</text>
 <rect x="630.0" y="325.0" width="745.0" height="6.0" fill="#efe0c4" stroke="#7a5a2c" stroke-width="2" />
 <rect x="652.5" y="331.0" width="700.0" height="195.0" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.6"/>
@@ -22,7 +22,7 @@
 <rect x="670.0" y="345.0" width="170.0" height="150.0" rx="7" fill="#b8c0c6" stroke="#3a3a3a"/>
 <text x="755.0" y="424.2" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">水槽</text>
 <text x="1017.5" y="424.2" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">中间柜</text>
-<text x="1255.0" y="424.2" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">上柜</text>
+<text x="1255.0" y="416.8" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">上柜</text><text x="1255.0" y="431.8" font-size="12" text-anchor="middle" fill="#1d1d1d">下面：电池</text>
 <rect x="1155.0" y="525.0" width="220.0" height="200.0" fill="#c9a572" stroke="#3a3a3a" stroke-width="2" fill-opacity="0.85"/><text x="1265.0" y="614.3" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">马桶凳</text><text x="1265.0" y="629.3" font-size="12" text-anchor="middle" fill="#1d1d1d">44 × 40</text><text x="1265.0" y="644.3" font-size="12" text-anchor="middle" fill="#1d1d1d">← 面朝左</text>
 <ellipse cx="1030.0" cy="615.0" rx="75.0" ry="45.0" fill="#fff3c4" stroke="#b08a2a" stroke-dasharray="5 4"/>
 <text x="1030.0" y="618.9" font-size="11" text-anchor="middle" fill="#1d1d1d" font-weight="bold">脚放这里</text>
@@ -30,13 +30,13 @@
 <line x1="630.0" y1="865.0" x2="630.0" y2="325.0" stroke="#2e7d32" stroke-width="7"/>
 <line x1="1375.0" y1="865.0" x2="1375.0" y2="325.0" stroke="#2e7d32" stroke-width="7"/>
 <text x="590.0" y="825.0" font-size="13" text-anchor="end" fill="#2e7d32" font-weight="bold">左门（进出）</text>
-<text x="1415.0" y="825.0" font-size="13" text-anchor="start" fill="#2e7d32" font-weight="bold">右门（倒马桶、拿电池）</text>
+<text x="1415.0" y="895.0" font-size="13" text-anchor="start" fill="#2e7d32" font-weight="bold">右门（倒马桶）</text>
 <text x="1002.5" y="1600.0" font-size="12" text-anchor="middle" fill="#555" font-weight="bold">尾门这边</text>
 <line x1="1525.0" y1="190.0" x2="1525.0" y2="325.0" stroke="#b02a2a" stroke-width="1"/><line x1="1520.0" y1="190.0" x2="1530.0" y2="190.0" stroke="#b02a2a" stroke-width="1"/><line x1="1520.0" y1="325.0" x2="1530.0" y2="325.0" stroke="#b02a2a" stroke-width="1"/><text x="1541.0" y="257.5" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1541.0 257.5)">铁台 27</text>
 <line x1="1485.0" y1="325.0" x2="1485.0" y2="331.0" stroke="#b02a2a" stroke-width="1"/><line x1="1480.0" y1="325.0" x2="1490.0" y2="325.0" stroke="#b02a2a" stroke-width="1"/><line x1="1480.0" y1="331.0" x2="1490.0" y2="331.0" stroke="#b02a2a" stroke-width="1"/><text x="1501.0" y="328.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1501.0 328.0)">1.2</text>
 <line x1="1525.0" y1="331.0" x2="1525.0" y2="526.0" stroke="#b02a2a" stroke-width="1"/><line x1="1520.0" y1="331.0" x2="1530.0" y2="331.0" stroke="#b02a2a" stroke-width="1"/><line x1="1520.0" y1="526.0" x2="1530.0" y2="526.0" stroke="#b02a2a" stroke-width="1"/><text x="1541.0" y="428.5" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1541.0 428.5)">橱柜 39</text>
 <line x1="1525.0" y1="526.0" x2="1525.0" y2="725.0" stroke="#b02a2a" stroke-width="1"/><line x1="1520.0" y1="526.0" x2="1530.0" y2="526.0" stroke="#b02a2a" stroke-width="1"/><line x1="1520.0" y1="725.0" x2="1530.0" y2="725.0" stroke="#b02a2a" stroke-width="1"/><text x="1541.0" y="625.5" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1541.0 625.5)">过道 40</text>
-<line x1="1525.0" y1="725.0" x2="1525.0" y2="975.0" stroke="#b02a2a" stroke-width="1"/><line x1="1520.0" y1="725.0" x2="1530.0" y2="725.0" stroke="#b02a2a" stroke-width="1"/><line x1="1520.0" y1="975.0" x2="1530.0" y2="975.0" stroke="#b02a2a" stroke-width="1"/><text x="1541.0" y="850.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1541.0 850.0)">座位箱 50</text>
+<line x1="1525.0" y1="725.0" x2="1525.0" y2="975.0" stroke="#b02a2a" stroke-width="1"/><line x1="1520.0" y1="725.0" x2="1530.0" y2="725.0" stroke="#b02a2a" stroke-width="1"/><line x1="1520.0" y1="975.0" x2="1530.0" y2="975.0" stroke="#b02a2a" stroke-width="1"/><text x="1541.0" y="850.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1541.0 850.0)">座位段 50</text>
 <line x1="1525.0" y1="975.0" x2="1525.0" y2="1575.0" stroke="#b02a2a" stroke-width="1"/><line x1="1520.0" y1="975.0" x2="1530.0" y2="975.0" stroke="#b02a2a" stroke-width="1"/><line x1="1520.0" y1="1575.0" x2="1530.0" y2="1575.0" stroke="#b02a2a" stroke-width="1"/><text x="1541.0" y="1275.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1541.0 1275.0)">固定床 120</text>
 <line x1="1567.0" y1="725.0" x2="1567.0" y2="1575.0" stroke="#b02a2a" stroke-width="1"/><line x1="1562.0" y1="725.0" x2="1572.0" y2="725.0" stroke="#b02a2a" stroke-width="1"/><line x1="1562.0" y1="1575.0" x2="1572.0" y2="1575.0" stroke="#b02a2a" stroke-width="1"/><text x="1583.0" y="1150.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1583.0 1150.0)">床架 170</text>
 <line x1="1567.0" y1="325.0" x2="1567.0" y2="725.0" stroke="#b02a2a" stroke-width="1"/><line x1="1562.0" y1="325.0" x2="1572.0" y2="325.0" stroke="#b02a2a" stroke-width="1"/><line x1="1562.0" y1="725.0" x2="1572.0" y2="725.0" stroke="#b02a2a" stroke-width="1"/><text x="1583.0" y="525.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1583.0 525.0)">床架到铁台 80</text>
@@ -49,15 +49,16 @@
 <line x1="630.0" y1="1697.0" x2="1155.0" y2="1697.0" stroke="#b02a2a" stroke-width="1"/><line x1="630.0" y1="1692.0" x2="630.0" y2="1702.0" stroke="#b02a2a" stroke-width="1"/><line x1="1155.0" y1="1692.0" x2="1155.0" y2="1702.0" stroke="#b02a2a" stroke-width="1"/><text x="892.5" y="1713.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">过道宽 105</text>
 <line x1="1155.0" y1="1697.0" x2="1375.0" y2="1697.0" stroke="#b02a2a" stroke-width="1"/><line x1="1155.0" y1="1692.0" x2="1155.0" y2="1702.0" stroke="#b02a2a" stroke-width="1"/><line x1="1375.0" y1="1692.0" x2="1375.0" y2="1702.0" stroke="#b02a2a" stroke-width="1"/><text x="1265.0" y="1713.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">44</text>
 <line x1="630.0" y1="734.0" x2="710.0" y2="734.0" stroke="#555" stroke-width="1"/><line x1="630.0" y1="729.0" x2="630.0" y2="739.0" stroke="#555" stroke-width="1"/><line x1="710.0" y1="729.0" x2="710.0" y2="739.0" stroke="#555" stroke-width="1"/><text x="670.0" y="750.0" font-size="13" text-anchor="middle" fill="#555" font-weight="bold">16</text>
-<text x="2482.0" y="290.0" font-size="19" text-anchor="middle" fill="#1d1d1d" font-weight="bold">② 侧面（从左门外往里看，左墙拿掉）</text>
+<text x="2482.0" y="290.0" font-size="19" text-anchor="middle" fill="#1d1d1d" font-weight="bold">② 侧面（从右边看：车尾在左，车头在右）</text>
 <line x1="1800.0" y1="924.0" x2="2662.4" y2="924.0" stroke="#3a3a3a" stroke-width="3"/>
 <line x1="2944.0" y1="924.0" x2="3186.0" y2="924.0" stroke="#3a3a3a" stroke-width="3"/>
 <polyline points="1857.2,924.0 1857.2,404.8 1954.0,352.0 3142.0,352.0 3186.0,440.0" fill="none" stroke="#6b6b6b" stroke-width="2.5"/>
 <rect x="2662.4" y="924.0" width="281.6" height="112.2" fill="#cfcfcf" stroke="#6b6b6b" stroke-width="1.3" /><text x="2803.2" y="983.6" font-size="10" text-anchor="middle" fill="#1d1d1d" font-weight="bold">台阶坑</text>
 <rect x="1910.0" y="748.0" width="528.0" height="176.0" fill="#e9dcc3" stroke="#a08a63" stroke-width="1.3" fill-opacity="0.7"/><text x="2174.0" y="832.8" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">床下储物（已装好）</text><text x="2174.0" y="847.8" font-size="12" text-anchor="middle" fill="#1d1d1d">高 40</text>
 <rect x="1910.0" y="740.1" width="528.0" height="7.9" fill="#e9dcc3" stroke="#a08a63" stroke-width="1.3" />
-<rect x="2438.0" y="779.7" width="220.0" height="144.3" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.6"/><text x="2548.0" y="855.7" font-size="11" text-anchor="middle" fill="#1d1d1d" font-weight="bold">座位箱</text>
-<rect x="2438.0" y="744.5" width="220.0" height="35.2" fill="#d98f6c" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="2438.0" y="781.0" width="220.0" height="143.0" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.25"/><text x="2548.0" y="856.4" font-size="11" text-anchor="middle" fill="#1d1d1d" font-weight="bold">收纳箱</text>
+<rect x="2438.0" y="773.1" width="220.0" height="7.9" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="2438.0" y="744.5" width="220.0" height="28.6" fill="#d98f6c" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="2438.0" y="739.2" width="220.0" height="5.3" fill="#5a3d1e" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="1874.8" y="686.4" width="814.0" height="52.8" fill="#8fa6b8" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.65"/><text x="2281.8" y="716.6" font-size="11" text-anchor="middle" fill="#1d1d1d" font-weight="bold">床垫 12</text>
 <rect x="2658.0" y="660.0" width="5.3" height="264.0" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
@@ -94,7 +95,7 @@
 <text x="1807.0" y="1309.4" font-size="14" text-anchor="start" fill="#1d1d1d">贴隔墙一整排</text>
 <text x="1957.0" y="1309.4" font-size="14" text-anchor="start" fill="#1d1d1d">橱柜</text>
 <text x="2087.0" y="1309.4" font-size="14" text-anchor="start" fill="#1d1d1d">140 × 39 × 70</text>
-<text x="2287.0" y="1309.4" font-size="14" text-anchor="start" fill="#1d1d1d">水槽（左）、锅碗电器（中）、调料干货（右上）</text>
+<text x="2287.0" y="1309.4" font-size="14" text-anchor="start" fill="#1d1d1d">水槽（左）、锅碗电器（中）、调料干货（右上）、电池（右下）</text>
 <rect x="1800.0" y="1318.0" width="1120.0" height="27.0" fill="#faf8f3" stroke="#bbb" stroke-width="0.8" />
 <text x="1807.0" y="1336.4" font-size="14" text-anchor="start" fill="#1d1d1d">橱柜左端外面</text>
 <text x="1957.0" y="1336.4" font-size="14" text-anchor="start" fill="#1d1d1d">翻板桌</text>
@@ -107,9 +108,9 @@
 <text x="2287.0" y="1363.4" font-size="14" text-anchor="start" fill="#1d1d1d">马桶固定在里面；白天是凳子</text>
 <rect x="1800.0" y="1372.0" width="1120.0" height="27.0" fill="#faf8f3" stroke="#bbb" stroke-width="0.8" />
 <text x="1807.0" y="1390.4" font-size="14" text-anchor="start" fill="#1d1d1d">床脚</text>
-<text x="1957.0" y="1390.4" font-size="14" text-anchor="start" fill="#1d1d1d">座位箱 + 翻板</text>
-<text x="2087.0" y="1390.4" font-size="14" text-anchor="start" fill="#1d1d1d">149 × 50 × 32.8</text>
-<text x="2287.0" y="1390.4" font-size="14" text-anchor="start" fill="#1d1d1d">白天坐（靠背 120 度），晚上放平是床；下面储物 + 电池格</text>
+<text x="1957.0" y="1390.4" font-size="14" text-anchor="start" fill="#1d1d1d">座位 + 翻板</text>
+<text x="2087.0" y="1390.4" font-size="14" text-anchor="start" fill="#1d1d1d">149 × 50 × 34.3</text>
+<text x="2287.0" y="1390.4" font-size="14" text-anchor="start" fill="#1d1d1d">白天坐（靠背 120 度），晚上放平是床；下面敞开放收纳箱</text>
 <rect x="1800.0" y="1399.0" width="1120.0" height="27.0" fill="#fff" stroke="#bbb" stroke-width="0.8" />
 <text x="1807.0" y="1417.4" font-size="14" text-anchor="start" fill="#1d1d1d">车尾到座位箱</text>
 <text x="1957.0" y="1417.4" font-size="14" text-anchor="start" fill="#1d1d1d">固定床</text>
@@ -121,7 +122,7 @@
 <text x="2087.0" y="1444.4" font-size="14" text-anchor="start" fill="#1d1d1d">149 × 120，厚 1.2</text>
 <text x="2287.0" y="1444.4" font-size="14" text-anchor="start" fill="#1d1d1d">橱柜的背板；铁台上方不做东西，检修只掀座椅</text>
 <text x="1800.0" y="1493.0" font-size="14" text-anchor="start" fill="#1d1d1d">· 过道（进出口）：白天 40 × 105，晚上 33（床垫伸出 7）。</text>
-<text x="1800.0" y="1521.0" font-size="14" text-anchor="start" fill="#1d1d1d">· 右门不进人：用来倒马桶、拿电池格和上柜下半截的东西。</text>
+<text x="1800.0" y="1521.0" font-size="14" text-anchor="start" fill="#1d1d1d">· 右门不进人：用来倒马桶、拿座位右格的东西。</text>
 <text x="1800.0" y="1549.0" font-size="14" text-anchor="start" fill="#b02a2a">· 还没量的：床架后沿到尾门内侧；三块 D 板的左右位置；右前角车身内收多少；离地 35 处右门内侧的位置。</text>
 <text x="1800.0" y="1577.0" font-size="14" text-anchor="start" fill="#1d1d1d">· 这三张图里所有新做的板都没碰车身铁皮：只拧在木地板、隔墙和已有的床板上。风钩的木方要拧在车身肋上，是唯一的例外。</text>
 </svg>
