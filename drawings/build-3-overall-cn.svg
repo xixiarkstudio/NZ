@@ -21,11 +21,13 @@
 <line x1="1155.0" y1="526.0" x2="1155.0" y2="331.0" stroke="#3a3a3a" stroke-width="1.5"/>
 <rect x="670.0" y="345.0" width="170.0" height="150.0" rx="7" fill="#b8c0c6" stroke="#3a3a3a"/>
 <text x="755.0" y="424.2" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">水槽</text>
-<text x="1017.5" y="424.2" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">中间柜</text>
+<rect x="887.0" y="356.0" width="190.0" height="265.0" fill="#dfe6ea" stroke="#3a3a3a" stroke-width="2" fill-opacity="0.85"/><text x="982.0" y="485.3" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">冰箱</text><text x="982.0" y="500.3" font-size="12" text-anchor="middle" fill="#1d1d1d">UCF44</text>
+<line x1="1082.5" y1="526.0" x2="1082.5" y2="331.0" stroke="#3a3a3a" stroke-width="1.5"/>
+<text x="1118.0" y="417.0" font-size="11" text-anchor="middle" fill="#1d1d1d" font-weight="bold">窄</text><text x="1118.0" y="430.8" font-size="11" text-anchor="middle" fill="#1d1d1d">柜</text>
 <text x="1255.0" y="416.8" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">上柜</text><text x="1255.0" y="431.8" font-size="12" text-anchor="middle" fill="#1d1d1d">下面：电池</text>
 <rect x="1155.0" y="525.0" width="220.0" height="200.0" fill="#c9a572" stroke="#3a3a3a" stroke-width="2" fill-opacity="0.85"/><text x="1265.0" y="614.3" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">马桶凳</text><text x="1265.0" y="629.3" font-size="12" text-anchor="middle" fill="#1d1d1d">44 × 40</text><text x="1265.0" y="644.3" font-size="12" text-anchor="middle" fill="#1d1d1d">← 面朝左</text>
-<ellipse cx="1030.0" cy="615.0" rx="75.0" ry="45.0" fill="#fff3c4" stroke="#b08a2a" stroke-dasharray="5 4"/>
-<text x="1030.0" y="618.9" font-size="11" text-anchor="middle" fill="#1d1d1d" font-weight="bold">脚放这里</text>
+<ellipse cx="1115.0" cy="645.0" rx="35.0" ry="60.0" fill="#fff3c4" stroke="#b08a2a" stroke-dasharray="5 4"/>
+<text x="1115.0" y="648.9" font-size="11" text-anchor="middle" fill="#1d1d1d" font-weight="bold">脚</text>
 <rect x="427.5" y="331.0" width="225.0" height="190.0" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="6 4" fill-opacity="0.45"/><text x="540.0" y="415.3" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">翻板桌</text><text x="540.0" y="430.3" font-size="12" text-anchor="middle" fill="#1d1d1d">45 × 38</text><text x="540.0" y="445.3" font-size="12" text-anchor="middle" fill="#1d1d1d">放炉子</text>
 <line x1="630.0" y1="865.0" x2="630.0" y2="325.0" stroke="#2e7d32" stroke-width="7"/>
 <line x1="1375.0" y1="865.0" x2="1375.0" y2="325.0" stroke="#2e7d32" stroke-width="7"/>
@@ -95,7 +97,7 @@
 <text x="1807.0" y="1309.4" font-size="14" text-anchor="start" fill="#1d1d1d">贴隔墙一整排</text>
 <text x="1957.0" y="1309.4" font-size="14" text-anchor="start" fill="#1d1d1d">橱柜</text>
 <text x="2087.0" y="1309.4" font-size="14" text-anchor="start" fill="#1d1d1d">140 × 39 × 70</text>
-<text x="2287.0" y="1309.4" font-size="14" text-anchor="start" fill="#1d1d1d">水槽（左）、锅碗电器（中）、调料干货（右上）、电池（右下）</text>
+<text x="2287.0" y="1309.4" font-size="14" text-anchor="start" fill="#1d1d1d">水槽（左）、冰箱 + 窄柜（中）、调料干货（右上）、电池（右下）</text>
 <rect x="1800.0" y="1318.0" width="1120.0" height="27.0" fill="#faf8f3" stroke="#bbb" stroke-width="0.8" />
 <text x="1807.0" y="1336.4" font-size="14" text-anchor="start" fill="#1d1d1d">橱柜左端外面</text>
 <text x="1957.0" y="1336.4" font-size="14" text-anchor="start" fill="#1d1d1d">翻板桌</text>
