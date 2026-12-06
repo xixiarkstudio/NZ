@@ -5,18 +5,21 @@
 <text x="596.0" y="128.0" font-size="20" text-anchor="middle" fill="#1d1d1d" font-weight="bold">① 水槽柜左前角（俯视放大）</text>
 <line x1="21.0" y1="1070.0" x2="21.0" y2="150.0" stroke="#2e7d32" stroke-width="6"/>
 <text x="39.4" y="1033.2" font-size="13" text-anchor="start" fill="#2e7d32" font-weight="bold">左门</text>
-<polygon points="310.8,508.8 591.4,789.4 816.8,789.4 816.8,283.4 310.8,283.4" fill="#c9a572" stroke="#3a3a3a" stroke-width="1.6" fill-opacity="0.55" stroke-dasharray="7 4"/>
-<text x="628.2" y="455.8" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">角板 C2（18 mm，平放）</text><text x="628.2" y="472.1" font-size="13" text-anchor="middle" fill="#1d1d1d">11 × 11，锯掉一个角</text><text x="628.2" y="488.3" font-size="13" text-anchor="middle" fill="#1d1d1d">斜板钉在它的斜边上</text>
 <rect x="228.0" y="150.0" width="82.8" height="354.2" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
 <text x="269.4" y="237.4" font-size="12" text-anchor="middle" fill="#1d1d1d" transform="rotate(-90 269.4 237.4)">K2a</text>
 <rect x="596.0" y="789.4" width="460.0" height="82.8" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" /><text x="826.0" y="835.0" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">门柱 K13（18 mm，直边）</text>
 <text x="200.4" y="237.4" font-size="12" text-anchor="middle" fill="#1d1d1d" transform="rotate(-90 200.4 237.4)">左端板 K2a（18 mm，直边）</text>
 <polygon points="228.0,504.2 596.0,872.2 596.0,794.0 306.2,504.2" fill="#efe0c4" stroke="#3a3a3a" stroke-width="2.2" />
 <text x="389.0" y="715.8" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold" transform="rotate(45 389.0 715.8)">斜板 C1（12 mm）</text>
+<polyline points="316.3,402.1 316.3,501.0 387.6,572.3" fill="none" stroke="#444" stroke-width="7"/>
+<circle cx="316.3" cy="501.0" r="8" fill="#444"/>
+<polyline points="532.5,717.2 599.2,783.9 698.1,783.9" fill="none" stroke="#444" stroke-width="7"/>
+<circle cx="599.2" cy="783.9" r="8" fill="#444"/>
+<text x="642.0" y="501.8" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">灰色 = 合页，装在里面</text><text x="642.0" y="518.1" font-size="13" text-anchor="middle" fill="#1d1d1d">一片拧在斜板上，一片拧在旁边的板上</text><text x="642.0" y="534.3" font-size="13" text-anchor="middle" fill="#1d1d1d">每条缝 3 个（上、中、下）</text>
 <line x1="228.0" y1="504.2" x2="306.2" y2="504.2" stroke="#c0392b" stroke-width="5"/>
 <line x1="596.0" y1="872.2" x2="596.0" y2="794.0" stroke="#c0392b" stroke-width="5"/>
-<text x="444.2" y="384.6" font-size="13" text-anchor="start" fill="#c0392b">← 红线 = 锯成 45° 的斜边</text>
-<text x="444.2" y="421.4" font-size="13" text-anchor="start" fill="#c0392b">    平贴在 K2a 的端头上（涂胶）</text>
+<text x="444.2" y="338.6" font-size="13" text-anchor="start" fill="#c0392b">← 红线 = 锯成 45° 的斜边</text>
+<text x="444.2" y="375.4" font-size="13" text-anchor="start" fill="#c0392b">    平贴在 K2a 的端头上（涂胶）</text>
 <text x="619.0" y="913.6" font-size="13" text-anchor="start" fill="#c0392b">↑ 这条斜边平贴在 K13 的端头上</text>
 <circle cx="228.0" cy="504.2" r="13" fill="none" stroke="#1f5fa8" stroke-width="3"/>
 <circle cx="596.0" cy="872.2" r="13" fill="none" stroke="#1f5fa8" stroke-width="3"/>
@@ -32,8 +35,9 @@
 <text x="352.2" y="771.0" font-size="13" text-anchor="middle" fill="#b02a2a" transform="rotate(45 352.2 771.0)">外面宽 11.3</text>
 <line x1="228.0" y1="494.2" x2="306.2" y2="494.2" stroke="#b02a2a" stroke-width="1"/><line x1="228.0" y1="489.2" x2="228.0" y2="499.2" stroke="#b02a2a" stroke-width="1"/><line x1="306.2" y1="489.2" x2="306.2" y2="499.2" stroke="#b02a2a" stroke-width="1"/><text x="267.1" y="488.2" font-size="12" text-anchor="middle" fill="#b02a2a" font-weight="bold">1.7</text>
 <text x="1744.0" y="128.0" font-size="20" text-anchor="middle" fill="#1d1d1d" font-weight="bold">② 衣柜左前角（俯视放大，站在台面上）</text>
-<polygon points="1499.2,304.8 1927.6,733.2 2140.0,733.2 2140.0,150.0 1499.2,150.0" fill="#c9a572" stroke="#3a3a3a" stroke-width="1.6" fill-opacity="0.45" stroke-dasharray="7 4"/>
-<text x="1870.0" y="372.4" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">角板 C4（18 mm，平放）</text><text x="1870.0" y="388.7" font-size="13" text-anchor="middle" fill="#1d1d1d">上下各一块</text><text x="1870.0" y="404.9" font-size="13" text-anchor="middle" fill="#1d1d1d">13 × 13 的角锯掉</text>
+<polyline points="1504.6,202.2 1504.6,297.6 1573.0,366.0" fill="none" stroke="#444" stroke-width="7"/>
+<circle cx="1504.6" cy="297.6" r="8" fill="#444"/>
+<text x="1834.0" y="328.4" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">合页 2 个：斜板连左侧板 W1a</text><text x="1834.0" y="344.6" font-size="13" text-anchor="middle" fill="#1d1d1d">门这一边没有板可连：</text><text x="1834.0" y="360.9" font-size="13" text-anchor="middle" fill="#1d1d1d">斜板上头用 1 个合页连顶板 W2，</text><text x="1834.0" y="377.1" font-size="13" text-anchor="middle" fill="#1d1d1d">下头用 1 个合页连台面（都装在里面）</text>
 <rect x="1456.0" y="150.0" width="43.2" height="151.2" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
 <text x="1438.0" y="211.2" font-size="12" text-anchor="middle" fill="#1d1d1d" transform="rotate(-90 1438.0 211.2)">左侧板 W1a（12 mm，直边）</text>
 <polygon points="1456.0,301.2 1924.0,769.2 1924.0,708.0 1517.2,301.2" fill="#efe0c4" stroke="#3a3a3a" stroke-width="2.2" />
@@ -57,12 +61,15 @@
 <rect x="1598.4" y="1002.2" width="72.3" height="594.6" fill="#efe0c4" stroke="#3a3a3a" stroke-width="2" /><text x="1634.6" y="1288.0" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">斜板 C1</text><text x="1634.6" y="1304.2" font-size="13" text-anchor="middle" fill="#1d1d1d">11.3 × 92.9</text><text x="1634.6" y="1320.5" font-size="13" text-anchor="middle" fill="#1d1d1d">两条长边 45°</text>
 <rect x="1579.2" y="985.6" width="160.0" height="16.6" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" />
 <text x="1566.4" y="976.0" font-size="12" text-anchor="start" fill="#1d1d1d">台面（26）</text>
-<rect x="1595.2" y="1585.3" width="78.7" height="11.5" fill="#c9a572" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.85"/>
-<text x="1688.0" y="1595.5" font-size="12" text-anchor="start" fill="#1d1d1d">← 角板 C2：坑底</text>
-<rect x="1595.2" y="1140.5" width="78.7" height="11.5" fill="#c9a572" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.85"/>
-<text x="1688.0" y="1150.7" font-size="12" text-anchor="start" fill="#1d1d1d">← 角板 C2：离地 44（桶上面）</text>
-<rect x="1595.2" y="1002.2" width="78.7" height="11.5" fill="#c9a572" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.85"/>
-<text x="1688.0" y="1012.5" font-size="12" text-anchor="start" fill="#1d1d1d">← 角板 C2：贴着台面（这块只做 8 × 8，让开水槽）</text>
+<rect x="1599.7" y="1516.8" width="12.8" height="32.0" fill="#666" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="1656.6" y="1516.8" width="12.8" height="32.0" fill="#666" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="1688.0" y="1539.2" font-size="12" text-anchor="start" fill="#1d1d1d">← 合页（坑里）：左右各 1 个，装在里面</text>
+<rect x="1599.7" y="1260.8" width="12.8" height="32.0" fill="#666" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="1656.6" y="1260.8" width="12.8" height="32.0" fill="#666" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="1688.0" y="1283.2" font-size="12" text-anchor="start" fill="#1d1d1d">← 合页（中间）：左右各 1 个，装在里面</text>
+<rect x="1599.7" y="1030.4" width="12.8" height="32.0" fill="#666" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="1656.6" y="1030.4" width="12.8" height="32.0" fill="#666" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="1688.0" y="1052.8" font-size="12" text-anchor="start" fill="#1d1d1d">← 合页（上面）：左右各 1 个，装在里面</text>
 <line x1="1576.4" y1="1002.2" x2="1576.4" y2="1596.8" stroke="#b02a2a" stroke-width="1"/><line x1="1571.4" y1="1002.2" x2="1581.4" y2="1002.2" stroke="#b02a2a" stroke-width="1"/><line x1="1571.4" y1="1596.8" x2="1581.4" y2="1596.8" stroke="#b02a2a" stroke-width="1"/><text x="1569.4" y="1299.5" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1569.4 1299.5)">斜板高 92.9</text>
 <line x1="1536.4" y1="1433.6" x2="1536.4" y2="1596.8" stroke="#b02a2a" stroke-width="1"/><line x1="1531.4" y1="1433.6" x2="1541.4" y2="1433.6" stroke="#b02a2a" stroke-width="1"/><line x1="1531.4" y1="1596.8" x2="1541.4" y2="1596.8" stroke="#b02a2a" stroke-width="1"/><text x="1529.4" y="1515.2" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1529.4 1515.2)">坑里 25.5</text>
 <line x1="1536.4" y1="1002.2" x2="1536.4" y2="1433.6" stroke="#b02a2a" stroke-width="1"/><line x1="1531.4" y1="1002.2" x2="1541.4" y2="1002.2" stroke="#b02a2a" stroke-width="1"/><line x1="1531.4" y1="1433.6" x2="1541.4" y2="1433.6" stroke="#b02a2a" stroke-width="1"/><text x="1529.4" y="1217.9" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1529.4 1217.9)">地板上 67.4</text>
@@ -72,7 +79,7 @@
 <text x="90.0" y="1224.0" font-size="16" text-anchor="start" fill="#1d1d1d">2. 曲线锯底板拧到 45°（Black+Decker BDCJS18 说明书：底板有 22.5° 和 45° 两个卡位）。</text>
 <text x="90.0" y="1258.0" font-size="16" text-anchor="start" fill="#1d1d1d">3. 夹一根直木条当靠尺，沿两条长边各锯一刀 45°：外面（好看的那面）宽度不变，里面变窄。先在废料上试一刀。</text>
 <text x="90.0" y="1292.0" font-size="16" text-anchor="start" fill="#1d1d1d">4. 锯条用细齿的，摆动档拨到 0，慢慢推。锯完用砂纸包木块把斜边磨平。</text>
-<text x="90.0" y="1326.0" font-size="16" text-anchor="start" fill="#1d1d1d">5. 先把角板 C2 / C4 装好，再把斜板涂胶贴上去，从外面钉小钉或拧细螺丝到角板的斜边上，绑带勒一晚。</text>
-<text x="90.0" y="1360.0" font-size="16" text-anchor="start" fill="#1d1d1d">6. 外面两条缝如果有小缝，用木粉腻子填平；最后把两条棱用砂纸磨成小圆角，看起来就顺了，也不刮手。</text>
+<text x="90.0" y="1326.0" font-size="16" text-anchor="start" fill="#1d1d1d">5. 斜边涂胶，贴到旁边板的端头上；里面用合页把斜板和旁边的板连起来（不用木块）。两边都连上以后斜板就动不了了。</text>
+<text x="90.0" y="1360.0" font-size="16" text-anchor="start" fill="#1d1d1d">6. 合页螺丝不能长过 10 mm，不然会从 12 mm 板的外面穿出来。外面两条缝如果有小缝，用木粉腻子填平；最后把两条棱用砂纸磨成小圆角，看起来就顺了，也不刮手。</text>
 <text x="90.0" y="1394.0" font-size="16" text-anchor="start" fill="#b02a2a">锯歪了也不怕：斜边在里面，外面只看到一条缝；缝大了用腻子补，再磨圆。</text>
 </svg>
