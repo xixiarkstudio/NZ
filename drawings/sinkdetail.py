@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Figure 4: water containers. Sink cabinet (R13 curve) holds two 20L cans on dollies;
+"""Figure 4: water containers. Sink cabinet (45-degree corner panel) holds two 20L cans on dollies;
 for the inspection, one more grey in the middle cabinet and one more fresh in the right cell."""
 import os, math
 from final1 import V, head, table, poly, t, mt, r, ln, RED, BLUE, PLY18, PLY12, BEN, GREY, OUT
 
 WATER, GREYW, TRAY, CURVE = "#cfe3f3", "#c9c4b8", "#e9d6ae", "#e3c9a0"
 K3A, K3B = 55.0, 56.8
-R, CX, CY = 13.0, 17.5, 223.8          # curve: outer R13, centre
+R, CX, CY = 8.0, 12.5, 218.8            # 45-degree corner panel: leg 8
 CW, CD, CH = 23.6, 29.6, 38.1          # Rotaform 20L: W x L x H
 CAST = 4.4                             # dolly top (castor 3.2 est + 12 ply)
 YB = 248.5                             # can back face (0.3 off the partition)
@@ -26,7 +26,7 @@ def mpoly(v, pts, fill, stroke="#3a3a3a", sw=1.3, extra=""):
 def sink():
     W, H = 1900, 3000
     o = head(W, H, "图 4 · 水桶：水槽柜两个 + 验车时再加两个 · 单位厘米",
-             "桶都是 Rotaform 20L（23.6 宽 × 29.6 深 × 38.1 高）。水槽柜左前角弧形 R13。轮子高度、存水弯高度是估的，买到实物再改。")
+             "桶都是 Rotaform 20L（23.6 宽 × 29.6 深 × 38.1 高）。水槽柜左前角 45° 斜板。轮子高度、存水弯高度是估的，买到实物再改。")
     o.append('<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker></defs>')
     # ================= plan
     p = V(o, 110, 200, 11.0, -8, 253)
@@ -37,14 +37,14 @@ def sink():
     p.text(-1, 199, "左台阶坑", 10, "end", "#555")
     p.line(0, 196, 0, 250, "#2e7d32", 4)
     # pit cover K14 (inside the curve, x 6.3-16)
-    pc = [(6.3, 235), (16, 235)] + [pt for pt in arc(CX, CY, R - 1, 263, 201) if pt[0] <= 16.01 and pt[0] >= 6.29]
+    pc = [(6.3, 235), (16, 235), (16, 212.6), (12.4, 212.6), (6.3, 218.7)]
     o.append(mpoly(p, pc, "#d8c7a4", extra='fill-opacity="0.8" stroke-dasharray="4 3"'))
     p.text(11, 233, "K14 坑盖", 9)
     # panels
     p.box(4.5, CY, 6.3, 248.8, PLY18)
-    o.append(mpoly(p, arc(CX, CY, R, 180, 270) + arc(CX, CY, R - 1, 270, 180), "#7a5a2c"))
-    p.text(-2, 214, "C1 弧形 R13", 11, "end", "#7a5a2c")
-    p.box(17.5, 210.8, 22.5, 212.6, PLY18)
+    o.append(mpoly(p, [(4.5, 218.8), (12.5, 210.8), (14.2, 210.8), (4.5, 220.5)], "#7a5a2c"))
+    p.text(-2, 214, "C1 斜板 45°", 11, "end", "#7a5a2c")
+    p.box(12.5, 210.8, 22.5, 212.6, PLY18)
     p.text(20, 207.0, "K13", 9)
     p.box(K3A, 210.8, K3B, 248.8, PLY18)
     p.box(104.1, 210.8, 105.9, 248.8, PLY18)
@@ -100,7 +100,7 @@ def sink():
     p.H(22.5, K3A, 196, "门洞 32.5", off=0, up=False)
     p.H(K3B, 92.4, 196, "门洞 35.6", off=0, up=False)
     p.Vd(LX[1] + CW, YF, YB, "29.6", off=-6, left=True)
-    p.H(4.5, CX, CY, "R13", off=-4, col="#7a5a2c", size=11)
+    p.H(4.5, CX, CY, "斜 8", off=-4, col="#7a5a2c", size=11)
 
     # ================= front section
     s = V(o, 110, 1360, 11.0, -8, 74)
