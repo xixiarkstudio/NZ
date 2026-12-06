@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2500" height="2740" viewBox="0 0 2500 2740" font-family="WenQuanYi Zen Hei, Arial, sans-serif">
+<rect width="2500" height="2740" fill="#fff"/>
+<text x="1250.0" y="42.0" font-size="26" text-anchor="middle" fill="#1d1d1d" font-weight="bold">图 6 · 裁板图：店里裁哪几刀，自己锯哪几处 · 单位厘米</text>
+<text x="1250.0" y="72.0" font-size="15" text-anchor="middle" fill="#444">板 2400 × 1200。锯缝按 0.4 估。每块上写的是 长 × 宽（长 = 顺着板的长边）。给店员看的英文裁板单在采购清单 PDF 里。</text>
+<text x="110.0" y="174.0" font-size="18" text-anchor="start" fill="#1d1d1d" font-weight="bold">18 mm 第 1 张（Tigerply 18）</text>
+<rect x="110.0" y="190.0" width="1032.0" height="516.0" fill="#f1f1ee" stroke="#6b6b6b" stroke-width="2" />
+<text x="1133.4" y="693.1" font-size="11" text-anchor="end" fill="#777">灰色 = 余料</text>
+<rect x="110.0" y="190.0" width="421.0" height="163.4" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="320.5" y="268.2" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">K2</text><text x="320.5" y="284.4" font-size="13" text-anchor="middle" fill="#1d1d1d">97.9 × 38</text>
+<rect x="110.0" y="355.1" width="421.0" height="163.4" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="320.5" y="433.3" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">K2</text><text x="320.5" y="449.6" font-size="13" text-anchor="middle" fill="#1d1d1d">97.9 × 38</text>
+<rect x="110.0" y="520.2" width="109.6" height="64.5" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="164.8" y="549.8" font-size="10" text-anchor="middle" fill="#1d1d1d" font-weight="bold">R3</text><text x="164.8" y="562.3" font-size="10" text-anchor="middle" fill="#1d1d1d">25.5×15</text>
+<rect x="221.4" y="520.2" width="109.6" height="64.5" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="276.2" y="549.8" font-size="10" text-anchor="middle" fill="#1d1d1d" font-weight="bold">R3</text><text x="276.2" y="562.3" font-size="10" text-anchor="middle" fill="#1d1d1d">25.5×15</text>
+<rect x="332.7" y="520.2" width="104.1" height="41.7" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="384.8" y="538.4" font-size="10" text-anchor="middle" fill="#1d1d1d" font-weight="bold">K14</text><text x="384.8" y="550.9" font-size="10" text-anchor="middle" fill="#1d1d1d">24.2×9.7</text>
+<rect x="532.7" y="190.0" width="311.3" height="163.4" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="688.4" y="268.2" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">K3</text><text x="688.4" y="284.4" font-size="13" text-anchor="middle" fill="#1d1d1d">72.4 × 38</text>
+<rect x="532.7" y="355.1" width="311.3" height="163.4" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="688.4" y="433.3" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">K3</text><text x="688.4" y="449.6" font-size="13" text-anchor="middle" fill="#1d1d1d">72.4 × 38</text>
+<rect x="532.7" y="520.2" width="311.3" height="69.7" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="688.4" y="551.6" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">K13</text><text x="688.4" y="567.8" font-size="13" text-anchor="middle" fill="#1d1d1d">72.4 × 16.2</text>
+<rect x="532.7" y="591.6" width="311.3" height="21.5" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="688.4" y="606.4" font-size="11" text-anchor="middle" fill="#1d1d1d">K12  72.4 × 5</text>
+<rect x="845.7" y="190.0" width="215.0" height="139.8" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="953.2" y="256.4" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">S2</text><text x="953.2" y="272.6" font-size="13" text-anchor="middle" fill="#1d1d1d">50 × 32.5</text>
+<rect x="845.7" y="331.5" width="215.0" height="139.8" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="953.2" y="397.8" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">S2</text><text x="953.2" y="414.1" font-size="13" text-anchor="middle" fill="#1d1d1d">50 × 32.5</text>
+<rect x="845.7" y="472.9" width="215.0" height="139.8" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="953.2" y="539.3" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">S2</text><text x="953.2" y="555.6" font-size="13" text-anchor="middle" fill="#1d1d1d">50 × 32.5</text>
+<line x1="110.0" y1="728.0" x2="1142.0" y2="728.0" stroke="#b02a2a" stroke-width="1"/><line x1="110.0" y1="723.0" x2="110.0" y2="733.0" stroke="#b02a2a" stroke-width="1"/><line x1="1142.0" y1="723.0" x2="1142.0" y2="733.0" stroke="#b02a2a" stroke-width="1"/><text x="626.0" y="744.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">240</text>
+<line x1="98.0" y1="190.0" x2="98.0" y2="706.0" stroke="#b02a2a" stroke-width="1"/><line x1="93.0" y1="190.0" x2="103.0" y2="190.0" stroke="#b02a2a" stroke-width="1"/><line x1="93.0" y1="706.0" x2="103.0" y2="706.0" stroke="#b02a2a" stroke-width="1"/><text x="91.0" y="448.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 91.0 448.0)">120</text>
+<text x="110.0" y="768.0" font-size="14" text-anchor="start" fill="#1d1d1d">① 横裁 3 刀：97.9、72.4、50（得到三块大板 + 一条余料）</text>
+<text x="110.0" y="792.0" font-size="14" text-anchor="start" fill="#1d1d1d">② 97.9 那块：顺裁 38、38 → 两块 K2。剩下那条裁 R3 两块 15 × 25.5、K14 9.7 × 24.2</text>
+<text x="110.0" y="816.0" font-size="14" text-anchor="start" fill="#1d1d1d">③ 72.4 那块：顺裁 38、38、16.2、5 → K3 两块、K13、K12</text>
+<text x="110.0" y="840.0" font-size="14" text-anchor="start" fill="#1d1d1d">④ 50 那块：顺裁 32.5 三次 → S2 三块</text>
+<text x="1290.0" y="174.0" font-size="18" text-anchor="start" fill="#1d1d1d" font-weight="bold">18 mm 第 2 张（Tigerply 18）</text>
+<rect x="1290.0" y="190.0" width="1032.0" height="516.0" fill="#f1f1ee" stroke="#6b6b6b" stroke-width="2" />
+<text x="2313.4" y="693.1" font-size="11" text-anchor="end" fill="#777">灰色 = 余料</text>
+<rect x="1290.0" y="190.0" width="406.8" height="189.2" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="1493.4" y="281.1" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">S4a</text><text x="1493.4" y="297.3" font-size="13" text-anchor="middle" fill="#1d1d1d">94.6 × 44</text>
+<rect x="1698.5" y="190.0" width="233.9" height="189.2" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="1815.5" y="281.1" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">S4b</text><text x="1815.5" y="297.3" font-size="13" text-anchor="middle" fill="#1d1d1d">54.4 × 44</text>
+<rect x="1290.0" y="380.9" width="232.2" height="163.4" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="1406.1" y="459.1" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">R2</text><text x="1406.1" y="475.4" font-size="13" text-anchor="middle" fill="#1d1d1d">54 × 38</text>
+<rect x="1523.9" y="380.9" width="158.2" height="163.4" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="1603.0" y="459.1" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">K7</text><text x="1603.0" y="475.4" font-size="13" text-anchor="middle" fill="#1d1d1d">36.8 × 38</text>
+<rect x="1683.9" y="380.9" width="215.0" height="139.8" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="1791.4" y="447.3" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">S2</text><text x="1791.4" y="463.5" font-size="13" text-anchor="middle" fill="#1d1d1d">50 × 32.5</text>
+<rect x="1290.0" y="546.0" width="1032.0" height="34.4" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="1806.0" y="567.2" font-size="11" text-anchor="middle" fill="#1d1d1d">头托板（长度以后定）  240 × 8</text>
+<rect x="1290.0" y="582.2" width="645.0" height="30.1" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="1612.5" y="601.2" font-size="11" text-anchor="middle" fill="#1d1d1d">F2  150 × 7</text>
+<rect x="1290.0" y="614.0" width="640.7" height="25.8" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="1610.3" y="630.9" font-size="11" text-anchor="middle" fill="#1d1d1d">S3  149 × 6</text>
+<rect x="1932.4" y="614.0" width="202.1" height="25.8" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="2033.5" y="630.9" font-size="11" text-anchor="middle" fill="#1d1d1d">K16  47 × 6</text>
+<line x1="1290.0" y1="728.0" x2="2322.0" y2="728.0" stroke="#b02a2a" stroke-width="1"/><line x1="1290.0" y1="723.0" x2="1290.0" y2="733.0" stroke="#b02a2a" stroke-width="1"/><line x1="2322.0" y1="723.0" x2="2322.0" y2="733.0" stroke="#b02a2a" stroke-width="1"/><text x="1806.0" y="744.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">240</text>
+<line x1="1278.0" y1="190.0" x2="1278.0" y2="706.0" stroke="#b02a2a" stroke-width="1"/><line x1="1273.0" y1="190.0" x2="1283.0" y2="190.0" stroke="#b02a2a" stroke-width="1"/><line x1="1273.0" y1="706.0" x2="1283.0" y2="706.0" stroke="#b02a2a" stroke-width="1"/><text x="1271.0" y="448.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1271.0 448.0)">120</text>
+<text x="1290.0" y="768.0" font-size="14" text-anchor="start" fill="#1d1d1d">① 顺着长边裁 5 条：宽 44、38、8、7、6</text>
+<text x="1290.0" y="792.0" font-size="14" text-anchor="start" fill="#1d1d1d">② 44 那条：截 94.6、54.4 → S4a、S4b</text>
+<text x="1290.0" y="816.0" font-size="14" text-anchor="start" fill="#1d1d1d">③ 38 那条：截 54、36.8、50 → R2、K7、S2（S2 再裁窄到 32.5）</text>
+<text x="1290.0" y="840.0" font-size="14" text-anchor="start" fill="#1d1d1d">④ 7 那条截 150 → F2；6 那条截 149、47 → S3、K16；8 那条整条留着</text>
+<text x="110.0" y="994.0" font-size="18" text-anchor="start" fill="#1d1d1d" font-weight="bold">12 mm 第 1 张（Tigerply 12）</text>
+<rect x="110.0" y="1010.0" width="1032.0" height="516.0" fill="#f1f1ee" stroke="#6b6b6b" stroke-width="2" />
+<text x="1133.4" y="1513.1" font-size="11" text-anchor="end" fill="#777">灰色 = 余料</text>
+<rect x="110.0" y="1010.0" width="640.7" height="516.0" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="430.3" y="1264.5" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">P1 隔墙</text><text x="430.3" y="1280.7" font-size="13" text-anchor="middle" fill="#1d1d1d">149 × 120</text>
+<rect x="752.4" y="1010.0" width="306.6" height="81.7" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="905.7" y="1047.3" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">K5a</text><text x="905.7" y="1063.6" font-size="13" text-anchor="middle" fill="#1d1d1d">71.3 × 19</text>
+<rect x="752.4" y="1093.4" width="306.6" height="81.7" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="905.7" y="1130.8" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">K5a</text><text x="905.7" y="1147.0" font-size="13" text-anchor="middle" fill="#1d1d1d">71.3 × 19</text>
+<rect x="752.4" y="1176.8" width="306.6" height="79.5" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="905.7" y="1213.1" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">K5b</text><text x="905.7" y="1229.4" font-size="13" text-anchor="middle" fill="#1d1d1d">71.3 × 18.5</text>
+<rect x="752.4" y="1258.1" width="306.6" height="79.5" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="905.7" y="1294.4" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">K5b</text><text x="905.7" y="1310.6" font-size="13" text-anchor="middle" fill="#1d1d1d">71.3 × 18.5</text>
+<rect x="752.4" y="1339.4" width="196.9" height="163.4" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="850.9" y="1417.6" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">W1</text><text x="850.9" y="1433.8" font-size="13" text-anchor="middle" fill="#1d1d1d">45.8 × 38</text>
+<rect x="951.1" y="1339.4" width="172.0" height="163.4" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="1037.1" y="1417.6" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">W2</text><text x="1037.1" y="1433.8" font-size="13" text-anchor="middle" fill="#1d1d1d">40 × 38</text>
+<line x1="110.0" y1="1548.0" x2="1142.0" y2="1548.0" stroke="#b02a2a" stroke-width="1"/><line x1="110.0" y1="1543.0" x2="110.0" y2="1553.0" stroke="#b02a2a" stroke-width="1"/><line x1="1142.0" y1="1543.0" x2="1142.0" y2="1553.0" stroke="#b02a2a" stroke-width="1"/><text x="626.0" y="1564.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">240</text>
+<line x1="98.0" y1="1010.0" x2="98.0" y2="1526.0" stroke="#b02a2a" stroke-width="1"/><line x1="93.0" y1="1010.0" x2="103.0" y2="1010.0" stroke="#b02a2a" stroke-width="1"/><line x1="93.0" y1="1526.0" x2="103.0" y2="1526.0" stroke="#b02a2a" stroke-width="1"/><text x="91.0" y="1268.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 91.0 1268.0)">120</text>
+<text x="110.0" y="1588.0" font-size="14" text-anchor="start" fill="#1d1d1d">① 横裁 1 刀在 149 → 隔墙 P1 整块 149 × 120（不要再裁）</text>
+<text x="110.0" y="1612.0" font-size="14" text-anchor="start" fill="#1d1d1d">② 剩下的 90.6 × 120：顺裁 19、19、18.5、18.5 四条，每条截到 71.3 → 四片折叠门</text>
+<text x="110.0" y="1636.0" font-size="14" text-anchor="start" fill="#1d1d1d">③ 再剩的那块（约 90.6 × 43）：截 45.8、40，两块都裁窄到 38 → W1、W2</text>
+<text x="1290.0" y="994.0" font-size="18" text-anchor="start" fill="#1d1d1d" font-weight="bold">12 mm 第 2 张（Tigerply 12）</text>
+<rect x="1290.0" y="1010.0" width="1032.0" height="516.0" fill="#f1f1ee" stroke="#6b6b6b" stroke-width="2" />
+<text x="2313.4" y="1513.1" font-size="11" text-anchor="end" fill="#777">灰色 = 余料</text>
+<rect x="1290.0" y="1010.0" width="645.0" height="215.0" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="1612.5" y="1114.0" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">F1</text><text x="1612.5" y="1130.2" font-size="13" text-anchor="middle" fill="#1d1d1d">150 × 50</text>
+<rect x="1936.7" y="1010.0" width="154.8" height="186.6" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="2014.1" y="1099.8" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">M1</text><text x="2014.1" y="1116.0" font-size="13" text-anchor="middle" fill="#1d1d1d">36 × 43.4</text>
+<rect x="2093.2" y="1010.0" width="196.9" height="163.4" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="2191.7" y="1088.2" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">W1</text><text x="2191.7" y="1104.4" font-size="13" text-anchor="middle" fill="#1d1d1d">45.8 × 38</text>
+<rect x="1290.0" y="1226.7" width="308.7" height="169.0" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="1444.4" y="1307.7" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">K9</text><text x="1444.4" y="1324.0" font-size="13" text-anchor="middle" fill="#1d1d1d">71.8 × 39.3</text>
+<rect x="1290.0" y="1397.4" width="98.9" height="124.7" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="1339.5" y="1457.1" font-size="10" text-anchor="middle" fill="#1d1d1d" font-weight="bold">K15</text><text x="1339.5" y="1469.6" font-size="10" text-anchor="middle" fill="#1d1d1d">23×29</text>
+<rect x="1390.6" y="1397.4" width="98.9" height="124.7" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="1440.1" y="1457.1" font-size="10" text-anchor="middle" fill="#1d1d1d" font-weight="bold">K15</text><text x="1440.1" y="1469.6" font-size="10" text-anchor="middle" fill="#1d1d1d">23×29</text>
+<rect x="1600.5" y="1226.7" width="154.8" height="283.8" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="1677.9" y="1365.1" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">K10</text><text x="1677.9" y="1381.4" font-size="13" text-anchor="middle" fill="#1d1d1d">36 × 66</text>
+<rect x="1757.0" y="1226.7" width="194.8" height="170.3" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="1854.4" y="1308.4" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">W5</text><text x="1854.4" y="1324.6" font-size="13" text-anchor="middle" fill="#1d1d1d">45.3 × 39.6</text>
+<rect x="1757.0" y="1398.7" width="165.1" height="73.5" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="1839.5" y="1432.0" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">R4</text><text x="1839.5" y="1448.2" font-size="13" text-anchor="middle" fill="#1d1d1d">38.4 × 17.1</text>
+<rect x="1953.5" y="1226.7" width="158.2" height="163.4" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="2032.6" y="1304.9" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">K6</text><text x="2032.6" y="1321.2" font-size="13" text-anchor="middle" fill="#1d1d1d">36.8 × 38</text>
+<rect x="2113.4" y="1226.7" width="159.1" height="160.8" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="2193.0" y="1303.6" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">W3</text><text x="2193.0" y="1319.9" font-size="13" text-anchor="middle" fill="#1d1d1d">37 × 37.4</text>
+<line x1="1290.0" y1="1548.0" x2="2322.0" y2="1548.0" stroke="#b02a2a" stroke-width="1"/><line x1="1290.0" y1="1543.0" x2="1290.0" y2="1553.0" stroke="#b02a2a" stroke-width="1"/><line x1="2322.0" y1="1543.0" x2="2322.0" y2="1553.0" stroke="#b02a2a" stroke-width="1"/><text x="1806.0" y="1564.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">240</text>
+<line x1="1278.0" y1="1010.0" x2="1278.0" y2="1526.0" stroke="#b02a2a" stroke-width="1"/><line x1="1273.0" y1="1010.0" x2="1283.0" y2="1010.0" stroke="#b02a2a" stroke-width="1"/><line x1="1273.0" y1="1526.0" x2="1283.0" y2="1526.0" stroke="#b02a2a" stroke-width="1"/><text x="1271.0" y="1268.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1271.0 1268.0)">120</text>
+<text x="1290.0" y="1588.0" font-size="14" text-anchor="start" fill="#1d1d1d">① 顺着长边裁 1 条宽 50：截 150、36、45.8 → F1、M1（裁窄到 43.4）、W1（裁窄到 38）</text>
+<text x="1290.0" y="1612.0" font-size="14" text-anchor="start" fill="#1d1d1d">② 剩下的 69.6 宽：横裁 71.8、36、45.3、36.8、37 五块</text>
+<text x="1290.0" y="1636.0" font-size="14" text-anchor="start" fill="#1d1d1d">③ 71.8 那块裁 39.3 → K9，余下截两块 23 → K15；36 那块截到 66 → K10</text>
+<text x="1290.0" y="1660.0" font-size="14" text-anchor="start" fill="#1d1d1d">④ 45.3 那块裁 39.6 → W5，余下裁 R4 38.4 × 17.1；36.8 那块截到 38 → K6；37 那块截到 37.4 → W3</text>
+<text x="110.0" y="1814.0" font-size="18" text-anchor="start" fill="#1d1d1d" font-weight="bold">相思木 2200 × 600 × 26</text>
+<rect x="110.0" y="1830.0" width="946.0" height="258.0" fill="#f1f1ee" stroke="#6b6b6b" stroke-width="2" />
+<text x="1047.4" y="2075.1" font-size="11" text-anchor="end" fill="#777">灰色 = 余料</text>
+<rect x="110.0" y="1830.0" width="602.0" height="167.7" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="411.0" y="1910.3" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">K1 台面长段</text><text x="411.0" y="1926.6" font-size="13" text-anchor="middle" fill="#1d1d1d">140 × 39</text>
+<rect x="110.0" y="1999.4" width="602.0" height="30.1" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="411.0" y="2018.5" font-size="11" text-anchor="middle" fill="#1d1d1d">S1 底板条  140 × 7</text>
+<rect x="110.0" y="2031.2" width="602.0" height="28.4" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="411.0" y="2049.4" font-size="11" text-anchor="middle" fill="#1d1d1d">S1 挡条  140 × 6.6</text>
+<rect x="713.7" y="1830.0" width="227.9" height="166.0" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="827.7" y="1909.5" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">K1 转角段</text><text x="827.7" y="1925.7" font-size="13" text-anchor="middle" fill="#1d1d1d">53 × 38.6</text>
+<line x1="110.0" y1="2110.0" x2="1056.0" y2="2110.0" stroke="#b02a2a" stroke-width="1"/><line x1="110.0" y1="2105.0" x2="110.0" y2="2115.0" stroke="#b02a2a" stroke-width="1"/><line x1="1056.0" y1="2105.0" x2="1056.0" y2="2115.0" stroke="#b02a2a" stroke-width="1"/><text x="583.0" y="2126.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">220</text>
+<line x1="98.0" y1="1830.0" x2="98.0" y2="2088.0" stroke="#b02a2a" stroke-width="1"/><line x1="93.0" y1="1830.0" x2="103.0" y2="1830.0" stroke="#b02a2a" stroke-width="1"/><line x1="93.0" y1="2088.0" x2="103.0" y2="2088.0" stroke="#b02a2a" stroke-width="1"/><text x="91.0" y="1959.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 91.0 1959.0)">60</text>
+<text x="110.0" y="2150.0" font-size="14" text-anchor="start" fill="#1d1d1d">① 横裁 140 → 顺裁 39 → K1 台面长段 140 × 39</text>
+<text x="110.0" y="2174.0" font-size="14" text-anchor="start" fill="#1d1d1d">② 140 那块剩下的窄条：顺裁 7、6.6 两条（做调料架 S1）</text>
+<text x="110.0" y="2198.0" font-size="14" text-anchor="start" fill="#1d1d1d">③ 剩下的 80 长那块：横裁 53 → 顺裁 38.6 → K1 转角段</text>
+<text x="1290.0" y="1814.0" font-size="18" text-anchor="start" fill="#1d1d1d" font-weight="bold">相思木 1200 × 600 × 18</text>
+<rect x="1290.0" y="1830.0" width="516.0" height="258.0" fill="#f1f1ee" stroke="#6b6b6b" stroke-width="2" />
+<text x="1797.4" y="2075.1" font-size="11" text-anchor="end" fill="#777">灰色 = 余料</text>
+<rect x="1290.0" y="1830.0" width="356.9" height="227.9" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="1468.5" y="1940.4" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">R1</text><text x="1468.5" y="1956.7" font-size="13" text-anchor="middle" fill="#1d1d1d">83 × 53</text>
+<rect x="1648.6" y="1830.0" width="156.9" height="193.5" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="1727.1" y="1923.2" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">K4（自己锯到 45）</text><text x="1727.1" y="1939.5" font-size="13" text-anchor="middle" fill="#1d1d1d">36.5 × 45</text>
+<line x1="1290.0" y1="2110.0" x2="1806.0" y2="2110.0" stroke="#b02a2a" stroke-width="1"/><line x1="1290.0" y1="2105.0" x2="1290.0" y2="2115.0" stroke="#b02a2a" stroke-width="1"/><line x1="1806.0" y1="2105.0" x2="1806.0" y2="2115.0" stroke="#b02a2a" stroke-width="1"/><text x="1548.0" y="2126.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">120</text>
+<line x1="1278.0" y1="1830.0" x2="1278.0" y2="2088.0" stroke="#b02a2a" stroke-width="1"/><line x1="1273.0" y1="1830.0" x2="1283.0" y2="1830.0" stroke="#b02a2a" stroke-width="1"/><line x1="1273.0" y1="2088.0" x2="1283.0" y2="2088.0" stroke="#b02a2a" stroke-width="1"/><text x="1271.0" y="1959.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1271.0 1959.0)">60</text>
+<text x="1290.0" y="2150.0" font-size="14" text-anchor="start" fill="#1d1d1d">① 横裁 83 → 顺裁 53 → R1</text>
+<text x="1290.0" y="2174.0" font-size="14" text-anchor="start" fill="#1d1d1d">② 剩下那块约 36.6 × 60：店里肯的话裁成 36.5 × 45 → 翻板桌 K4</text>
+<text x="110.0" y="2290.0" font-size="18" text-anchor="start" fill="#1d1d1d" font-weight="bold">自己要锯的（曲线锯）：店里只裁直线，下面这些要自己来</text>
+<rect x="110.0" y="2304.0" width="1220.0" height="27.0" fill="#f1ede4" stroke="#bbb" stroke-width="0.8" />
+<text x="117.0" y="2322.4" font-size="14" text-anchor="start" fill="#1d1d1d" font-weight="bold">#</text>
+<text x="167.0" y="2322.4" font-size="14" text-anchor="start" fill="#1d1d1d" font-weight="bold">哪块板</text>
+<text x="317.0" y="2322.4" font-size="14" text-anchor="start" fill="#1d1d1d" font-weight="bold">锯什么</text>
+<text x="577.0" y="2322.4" font-size="14" text-anchor="start" fill="#1d1d1d" font-weight="bold">怎么锯</text>
+<rect x="110.0" y="2331.0" width="1220.0" height="27.0" fill="#fff" stroke="#bbb" stroke-width="0.8" />
+<text x="117.0" y="2349.4" font-size="14" text-anchor="start" fill="#1d1d1d">1</text>
+<text x="167.0" y="2349.4" font-size="14" text-anchor="start" fill="#1d1d1d">P1 隔墙</text>
+<text x="317.0" y="2349.4" font-size="14" text-anchor="start" fill="#1d1d1d">两条侧边 + 上边</text>
+<text x="577.0" y="2349.4" font-size="14" text-anchor="start" fill="#b02a2a">搬到车里立起来比着车身画线；每边一刀直线（越往上越窄），上边按车顶修</text>
+<rect x="110.0" y="2358.0" width="1220.0" height="27.0" fill="#faf8f3" stroke="#bbb" stroke-width="0.8" />
+<text x="117.0" y="2376.4" font-size="14" text-anchor="start" fill="#1d1d1d">2</text>
+<text x="167.0" y="2376.4" font-size="14" text-anchor="start" fill="#1d1d1d">P1 隔墙</text>
+<text x="317.0" y="2376.4" font-size="14" text-anchor="start" fill="#1d1d1d">椭圆开口 44 × 26</text>
+<text x="577.0" y="2376.4" font-size="14" text-anchor="start" fill="#b02a2a">先钻一个能伸进锯条的孔（Ø10），再沿线锯一圈；开口下沿离地 78</text>
+<rect x="110.0" y="2385.0" width="1220.0" height="27.0" fill="#fff" stroke="#bbb" stroke-width="0.8" />
+<text x="117.0" y="2403.4" font-size="14" text-anchor="start" fill="#1d1d1d">3</text>
+<text x="167.0" y="2403.4" font-size="14" text-anchor="start" fill="#1d1d1d">K2 两块</text>
+<text x="317.0" y="2403.4" font-size="14" text-anchor="start" fill="#1d1d1d">后下角缺口 13.8 × 25.5</text>
+<text x="577.0" y="2403.4" font-size="14" text-anchor="start" fill="#1d1d1d">每块两刀直线</text>
+<rect x="110.0" y="2412.0" width="1220.0" height="27.0" fill="#faf8f3" stroke="#bbb" stroke-width="0.8" />
+<text x="117.0" y="2430.4" font-size="14" text-anchor="start" fill="#1d1d1d">4</text>
+<text x="167.0" y="2430.4" font-size="14" text-anchor="start" fill="#1d1d1d">K2 右边那块</text>
+<text x="317.0" y="2430.4" font-size="14" text-anchor="start" fill="#1d1d1d">中间开口 34 × 64</text>
+<text x="577.0" y="2430.4" font-size="14" text-anchor="start" fill="#1d1d1d">先在角上钻孔，再锯四条直线；四边各留 2</text>
+<rect x="110.0" y="2439.0" width="1220.0" height="27.0" fill="#fff" stroke="#bbb" stroke-width="0.8" />
+<text x="117.0" y="2457.4" font-size="14" text-anchor="start" fill="#1d1d1d">5</text>
+<text x="167.0" y="2457.4" font-size="14" text-anchor="start" fill="#1d1d1d">K1 台面</text>
+<text x="317.0" y="2457.4" font-size="14" text-anchor="start" fill="#1d1d1d">内角 R6</text>
+<text x="577.0" y="2457.4" font-size="14" text-anchor="start" fill="#1d1d1d">两块台面胶拼好以后锯</text>
+<rect x="110.0" y="2466.0" width="1220.0" height="27.0" fill="#faf8f3" stroke="#bbb" stroke-width="0.8" />
+<text x="117.0" y="2484.4" font-size="14" text-anchor="start" fill="#1d1d1d">6</text>
+<text x="167.0" y="2484.4" font-size="14" text-anchor="start" fill="#1d1d1d">K1 台面</text>
+<text x="317.0" y="2484.4" font-size="14" text-anchor="start" fill="#1d1d1d">水槽孔</text>
+<text x="577.0" y="2484.4" font-size="14" text-anchor="start" fill="#b02a2a">按水槽实物画线（比水槽外沿小一圈）；先钻孔再锯</text>
+<rect x="110.0" y="2493.0" width="1220.0" height="27.0" fill="#fff" stroke="#bbb" stroke-width="0.8" />
+<text x="117.0" y="2511.4" font-size="14" text-anchor="start" fill="#1d1d1d">7</text>
+<text x="167.0" y="2511.4" font-size="14" text-anchor="start" fill="#1d1d1d">R1</text>
+<text x="317.0" y="2511.4" font-size="14" text-anchor="start" fill="#1d1d1d">上边波浪（80–83）</text>
+<text x="577.0" y="2511.4" font-size="14" text-anchor="start" fill="#1d1d1d">画好波浪线再锯；锯完砂纸磨顺</text>
+<rect x="110.0" y="2520.0" width="1220.0" height="27.0" fill="#faf8f3" stroke="#bbb" stroke-width="0.8" />
+<text x="117.0" y="2538.4" font-size="14" text-anchor="start" fill="#1d1d1d">8</text>
+<text x="167.0" y="2538.4" font-size="14" text-anchor="start" fill="#1d1d1d">F1 翻板</text>
+<text x="317.0" y="2538.4" font-size="14" text-anchor="start" fill="#1d1d1d">上边两个角</text>
+<text x="577.0" y="2538.4" font-size="14" text-anchor="start" fill="#b02a2a">装的时候按车身比着锯</text>
+<rect x="110.0" y="2547.0" width="1220.0" height="27.0" fill="#fff" stroke="#bbb" stroke-width="0.8" />
+<text x="117.0" y="2565.4" font-size="14" text-anchor="start" fill="#1d1d1d">9</text>
+<text x="167.0" y="2565.4" font-size="14" text-anchor="start" fill="#1d1d1d">S1 调料架</text>
+<text x="317.0" y="2565.4" font-size="14" text-anchor="start" fill="#1d1d1d">把两根细条截短</text>
+<text x="577.0" y="2565.4" font-size="14" text-anchor="start" fill="#1d1d1d">底板条截 16.5、51、26；挡条截 93.5、26（26 那段再锯窄到 5.6）</text>
+<rect x="110.0" y="2574.0" width="1220.0" height="27.0" fill="#faf8f3" stroke="#bbb" stroke-width="0.8" />
+<text x="117.0" y="2592.4" font-size="14" text-anchor="start" fill="#1d1d1d">钻</text>
+<text x="167.0" y="2592.4" font-size="14" text-anchor="start" fill="#1d1d1d">K1、K3、R4</text>
+<text x="317.0" y="2592.4" font-size="14" text-anchor="start" fill="#1d1d1d">只钻孔，不用锯</text>
+<text x="577.0" y="2592.4" font-size="14" text-anchor="start" fill="#1d1d1d">水龙头孔 Ø3.5（估）；K3（x 104.1）清水管孔；R4 一排通风孔</text>
+<text x="110.0" y="2627.0" font-size="14" text-anchor="start" fill="#1d1d1d">· 两种胶合板各买 2 张就够排下所有板件（原来清单写 12 mm 买 3 张）。12 mm 第 2 张排得满，没有备料。</text>
+<text x="110.0" y="2653.0" font-size="14" text-anchor="start" fill="#1d1d1d">· 木纹：端板、竖板、折叠门、K9、衣柜门都是木纹竖着；隔墙木纹横着（149 比板宽 120 长，只能这样）。</text>
+<text x="110.0" y="2679.0" font-size="14" text-anchor="start" fill="#1d1d1d">· 店里裁的尺寸可能差几毫米。成对的板（K2、K3、W1、折叠门）请店员一次定位连着裁，这样两块一样大。</text>
+<text x="110.0" y="2705.0" font-size="14" text-anchor="start" fill="#1d1d1d">· 头托板长度没定，8 宽那条先整条留着。K15 桶滑板以后才用，可以先不裁。</text>
+</svg>
