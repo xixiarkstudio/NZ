@@ -52,11 +52,9 @@ def sink():
     p.box(92.4, 210.8, 94.2, 212.8, PLY18)
     p.box(93.5, 196, 146.5, 209.2, "#dfe3e6", ["冰箱"], 11, stroke="#555")
     # sink cabinet doors
-    for (a0, a1, hx, sgn) in ((17.7, 36.7, 17.7, 1), (36.9, 55.9, 55.9, -1)):
-        p.box(a0, 209.6, a1, 210.8, PLY12)
-        w = a1 - a0
-        o.append(f'<path d="M {p.A(hx + sgn * w):.1f} {p.B(210.2):.1f} A {w*p.S:.1f} {w*p.S:.1f} 0 0 {1 if sgn > 0 else 0} {p.A(hx):.1f} {p.B(210.2 - w):.1f}" fill="none" stroke="{BLUE}" stroke-width="1.3" stroke-dasharray="6 4"/>')
-    p.text(36.8, 199.5, "两扇门各 19", 11, fill=BLUE)
+    p.box(17.7, 209.6, 36.7, 210.8, PLY12)
+    p.box(36.9, 209.6, 55.9, 210.8, PLY12)
+    p.text(36.8, 199.5, "折叠门 2 × 19（合页在 K13，往左折；右片按钮锁扣 K3）", 11, fill=BLUE)
     p.box(56.1, 209.6, 74.6, 210.8, PLY12)
     p.box(74.8, 209.6, 93.3, 210.8, PLY12)
     p.text(74.6, 205.5, "折叠门 2 × 18.5", 11, fill=BLUE)
