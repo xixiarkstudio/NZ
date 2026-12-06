@@ -219,7 +219,7 @@ def cabinets():
     p.box(4.5, 223.8, 6.3, 248.8, PLY18)
     p.box(17.5, 210.8, 22.5, 212.6, PLY18)
     p.box(142.7, 210.8, 144.5, 248.8, PLY18)
-    o.append(f'<path d="M {p.A(4.5):.1f} {p.B(223.8):.1f} A {13*p.S:.1f} {13*p.S:.1f} 0 0 1 {p.A(17.5):.1f} {p.B(210.8):.1f}" fill="none" stroke="#7a5a2c" stroke-width="{1.0*p.S:.1f}"/>')
+    o.append(f'<path d="M {p.A(4.5):.1f} {p.B(223.8):.1f} A {13*p.S:.1f} {13*p.S:.1f} 0 0 0 {p.A(17.5):.1f} {p.B(210.8):.1f}" fill="none" stroke="#7a5a2c" stroke-width="{1.0*p.S:.1f}"/>')
     p.text(-2, 205, "弧形板 C1 R13 →", 10, "end", fill="#7a5a2c")
     p.box(17.7, 209.6, 36.7, 210.8, PLY12)
     p.box(36.9, 209.6, 55.9, 210.8, PLY12)
