@@ -1,131 +1,143 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="3160" viewBox="0 0 1900 3160" font-family="WenQuanYi Zen Hei, Arial, sans-serif">
-<rect width="1900" height="3160" fill="#fff"/>
-<text x="950.0" y="42.0" font-size="26" text-anchor="middle" fill="#1d1d1d" font-weight="bold">图 4 · 橱柜下面放 4 个水桶（方案）· 单位厘米</text>
-<text x="950.0" y="72.0" font-size="15" text-anchor="middle" fill="#444">清水 25 + 11，灰水 25 + 11。水槽柜不做弧形。轮子高度、存水弯高度是估的，买到实物再改。</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="3000" viewBox="0 0 1900 3000" font-family="WenQuanYi Zen Hei, Arial, sans-serif">
+<rect width="1900" height="3000" fill="#fff"/>
+<text x="950.0" y="42.0" font-size="26" text-anchor="middle" fill="#1d1d1d" font-weight="bold">图 4 · 水桶：水槽柜两个 + 验车时再加两个 · 单位厘米</text>
+<text x="950.0" y="72.0" font-size="15" text-anchor="middle" fill="#444">桶都是 Rotaform 20L（23.6 宽 × 29.6 深 × 38.1 高）。水槽柜左前角弧形 R13。轮子高度、存水弯高度是估的，买到实物再改。</text>
 <defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker></defs>
-<text x="952.0" y="150.0" font-size="19" text-anchor="middle" fill="#1d1d1d" font-weight="bold">① 俯视（台面拿掉，看柜子里面）</text>
-<rect x="140.0" y="232.0" width="1652.0" height="16.8" fill="#efe0c4" stroke="#7a5a2c" stroke-width="1.3" />
-<text x="952.0" y="215.2" font-size="11" text-anchor="middle" fill="#1d1d1d">隔墙 P1</text>
-<rect x="252.0" y="442.0" width="224.0" height="546.0" fill="#cfcfcf" stroke="#6b6b6b" stroke-width="1.3" stroke-dasharray="6 4"/>
-<text x="364.0" y="960.0" font-size="10" text-anchor="middle" fill="#555">台阶坑</text>
-<line x1="252.0" y1="988.0" x2="252.0" y2="232.0" stroke="#2e7d32" stroke-width="4"/>
-<text x="196.0" y="624.0" font-size="12" text-anchor="middle" fill="#2e7d32" transform="rotate(-90 196.0 624.0)">左门</text>
-<rect x="315.0" y="248.8" width="25.2" height="532.0" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="1022.0" y="248.8" width="25.2" height="532.0" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="1709.4" y="248.8" width="25.2" height="532.0" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="1545.6" y="752.8" width="25.2" height="28.0" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="1561.0" y="803.2" width="231.0" height="184.8" fill="#dfe3e6" stroke="#555" stroke-width="1.3" /><text x="1676.5" y="899.5" font-size="11" text-anchor="middle" fill="#1d1d1d" font-weight="bold">冰箱</text>
-<rect x="319.2" y="780.8" width="350.0" height="16.8" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
-<path d="M 669.2 789.2 A 350.0 350.0 0 0 1 319.2 1139.2" fill="none" stroke="#1f5fa8" stroke-width="1.3" stroke-dasharray="6 4"/>
-<rect x="672.0" y="780.8" width="362.6" height="16.8" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
-<path d="M 672.0 789.2 A 362.6 362.6 0 0 0 1034.6 1151.8" fill="none" stroke="#1f5fa8" stroke-width="1.3" stroke-dasharray="6 4"/>
-<text x="672.0" y="904.0" font-size="11" text-anchor="middle" fill="#1f5fa8">水槽柜两扇门，各 25</text>
-<rect x="1036.0" y="780.8" width="260.4" height="16.8" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="1299.2" y="780.8" width="259.0" height="16.8" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
-<text x="1296.4" y="831.2" font-size="11" text-anchor="middle" fill="#1f5fa8">中间柜折叠门 2 × 18.6</text>
-<rect x="340.2" y="267.0" width="18.2" height="441.0" fill="#777" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="1003.8" y="267.0" width="18.2" height="441.0" fill="#777" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="358.4" y="269.8" width="645.4" height="431.2" fill="#e9d6ae" stroke="#7a5a2c" stroke-width="1.6" />
-<rect x="367.5" y="282.4" width="627.2" height="406.0" fill="#c9c4b8" stroke="#3a3a3a" stroke-width="1.3" />
-<text x="819.0" y="396.2" font-size="14" text-anchor="middle" fill="#1d1d1d" font-weight="bold">灰水 25（躺着放）</text><text x="819.0" y="413.7" font-size="14" text-anchor="middle" fill="#1d1d1d">44.8 × 29 × 高 28.5</text>
-<text x="679.0" y="731.8" font-size="12" text-anchor="middle" fill="#7a5a2c">抽拉托板 + 两条锁定滑轨（拉出来悬在台阶坑上，不碰地）</text>
-<rect x="1050.0" y="330.0" width="413.0" height="420.0" fill="#e9d6ae" stroke="#7a5a2c" stroke-width="1.6" />
-<rect x="1057.0" y="337.0" width="399.0" height="406.0" fill="#cfe3f3" stroke="#3a3a3a" stroke-width="1.3" /><text x="1256.5" y="527.5" font-size="14" text-anchor="middle" fill="#1d1d1d" font-weight="bold">清水 25</text><text x="1256.5" y="545.0" font-size="14" text-anchor="middle" fill="#1d1d1d">28.5 × 29 × 高 44.8</text><text x="1256.5" y="562.5" font-size="14" text-anchor="middle" fill="#1d1d1d">直着拉出</text>
-<rect x="1470.0" y="255.8" width="238.0" height="490.0" fill="#e9d6ae" stroke="#7a5a2c" stroke-width="1.6" />
-<rect x="1477.0" y="262.8" width="224.0" height="476.0" fill="#c9c4b8" stroke="#3a3a3a" stroke-width="1.3" /><text x="1589.0" y="481.2" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">灰水 11</text><text x="1589.0" y="497.4" font-size="13" text-anchor="middle" fill="#1d1d1d">16 × 34</text><text x="1589.0" y="513.7" font-size="13" text-anchor="middle" fill="#1d1d1d">上面隔板放</text><text x="1589.0" y="529.9" font-size="13" text-anchor="middle" fill="#1d1d1d">清水 11</text>
-<rect x="1047.2" y="752.8" width="498.4" height="25.2" fill="#8b5a2b" stroke="#3a3a3a" stroke-width="1.3" />
-<text x="1232.0" y="768.4" font-size="9" text-anchor="middle" fill="#fff">挡条 + 两头搭扣</text>
-<line x1="639.8" y1="281.0" x2="1582.0" y2="281.0" stroke="#6d4c41" stroke-width="3" stroke-dasharray="8 4"/>
-<text x="1232.0" y="267.0" font-size="9" text-anchor="middle" fill="#6d4c41">灰水管（走清水桶后面）</text>
-<circle cx="639.8" cy="521.8" r="210.0" fill="none" stroke="#666" stroke-width="1.2" stroke-dasharray="5 4"/>
-<circle cx="639.8" cy="521.8" r="28.0" fill="#777"/>
-<circle cx="399.0" cy="323.0" r="24.5" fill="#1f5fa8"/>
-<path d="M 679.0 582.0 L 679.0 1044.0" fill="none" stroke="#2e7d32" stroke-width="3" marker-end="url(#ah)"/>
-<path d="M 1255.8 582.0 L 1255.8 1044.0" fill="none" stroke="#2e7d32" stroke-width="3" marker-end="url(#ah)"/>
-<path d="M 1589.0 624.0 L 1372.0 624.0 L 1372.0 1044.0" fill="none" stroke="#2e7d32" stroke-width="3" marker-end="url(#ah)"/>
-<text x="1680.0" y="1065.0" font-size="10" text-anchor="end" fill="#2e7d32">灰水 11：先拉走清水 25，再往左推、拉出</text>
-<line x1="340.2" y1="218.8" x2="1022.0" y2="218.8" stroke="#b02a2a" stroke-width="1"/><line x1="340.2" y1="213.8" x2="340.2" y2="223.8" stroke="#b02a2a" stroke-width="1"/><line x1="1022.0" y1="213.8" x2="1022.0" y2="223.8" stroke="#b02a2a" stroke-width="1"/><text x="681.1" y="212.8" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">水槽柜内净宽 48.7</text>
-<line x1="1047.2" y1="218.8" x2="1709.4" y2="218.8" stroke="#b02a2a" stroke-width="1"/><line x1="1047.2" y1="213.8" x2="1047.2" y2="223.8" stroke="#b02a2a" stroke-width="1"/><line x1="1709.4" y1="213.8" x2="1709.4" y2="223.8" stroke="#b02a2a" stroke-width="1"/><text x="1378.3" y="212.8" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">中间柜内净宽 47.3</text>
-<line x1="315.0" y1="190.8" x2="1047.2" y2="190.8" stroke="#b02a2a" stroke-width="1"/><line x1="315.0" y1="185.8" x2="315.0" y2="195.8" stroke="#b02a2a" stroke-width="1"/><line x1="1047.2" y1="185.8" x2="1047.2" y2="195.8" stroke="#b02a2a" stroke-width="1"/><text x="681.1" y="184.8" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold"></text>
-<text x="680.4" y="181.6" font-size="11" text-anchor="middle" fill="#b02a2a">K3 从 49.1 挪到 55（水槽柜加宽 5.9）</text>
-<line x1="1047.2" y1="988.0" x2="1545.6" y2="988.0" stroke="#b02a2a" stroke-width="1"/><line x1="1047.2" y1="983.0" x2="1047.2" y2="993.0" stroke="#b02a2a" stroke-width="1"/><line x1="1545.6" y1="983.0" x2="1545.6" y2="993.0" stroke="#b02a2a" stroke-width="1"/><text x="1296.4" y="1004.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">门洞净宽 35.6</text>
-<line x1="1774.6" y1="248.8" x2="1774.6" y2="780.8" stroke="#b02a2a" stroke-width="1"/><line x1="1769.6" y1="248.8" x2="1779.6" y2="248.8" stroke="#b02a2a" stroke-width="1"/><line x1="1769.6" y1="780.8" x2="1779.6" y2="780.8" stroke="#b02a2a" stroke-width="1"/><text x="1790.6" y="514.8" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1790.6 514.8)">柜深 38</text>
-<text x="952.0" y="1262.0" font-size="19" text-anchor="middle" fill="#1d1d1d" font-weight="bold">② 正面剖开（坐在床上往车头看，门拿掉）</text>
-<rect x="252.0" y="2336.0" width="224.0" height="357.0" fill="#cfcfcf" stroke="#6b6b6b" stroke-width="1.3" />
-<line x1="476.0" y1="2336.0" x2="1792.0" y2="2336.0" stroke="#3a3a3a" stroke-width="3"/>
-<rect x="315.0" y="1381.2" width="25.2" height="1311.8" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="1022.0" y="1381.2" width="25.2" height="954.8" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="1709.4" y="1381.2" width="25.2" height="954.8" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="315.0" y="1356.0" width="1477.0" height="25.2" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="429.8" y="1356.0" width="420.0" height="210.0" fill="#b8c0c6" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.8"/><text x="639.8" y="1464.8" font-size="11" text-anchor="middle" fill="#1d1d1d" font-weight="bold">水槽 Ø30 深 15</text>
-<rect x="618.8" y="1566.0" width="42.0" height="70.0" fill="#999" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="590.8" y="1636.0" width="98.0" height="182.0" fill="#9e9e9e" stroke="#3a3a3a" stroke-width="1.3" /><text x="639.8" y="1724.6" font-size="9" text-anchor="middle" fill="#1d1d1d" font-weight="bold">存水弯</text><text x="639.8" y="1735.8" font-size="9" text-anchor="middle" fill="#1d1d1d">约 13（估）</text>
-<line x1="688.8" y1="1776.0" x2="756.0" y2="1776.0" stroke="#6d4c41" stroke-width="4"/>
-<rect x="756.0" y="1755.0" width="42.0" height="42.0" fill="#455a64" stroke="#3a3a3a" stroke-width="1.3" />
-<text x="805.0" y="1734.0" font-size="10" text-anchor="start" fill="#455a64">Y 三通 + 2 个阀</text>
-<line x1="777.0" y1="1797.0" x2="777.0" y2="1890.8" stroke="#6d4c41" stroke-width="4"/>
-<line x1="798.0" y1="1776.0" x2="1022.0" y2="1818.0" stroke="#6d4c41" stroke-width="4"/>
-<line x1="1047.2" y1="1818.0" x2="1470.0" y2="1902.0" stroke="#6d4c41" stroke-width="4" stroke-dasharray="8 4"/>
-<rect x="358.4" y="2291.2" width="645.4" height="16.8" fill="#e9d6ae" stroke="#7a5a2c" stroke-width="1.3" />
-<rect x="367.5" y="1892.2" width="627.2" height="399.0" fill="#c9c4b8" stroke="#3a3a3a" stroke-width="1.3" /><text x="681.1" y="2087.9" font-size="14" text-anchor="middle" fill="#1d1d1d" font-weight="bold">灰水 25（躺着）</text><text x="681.1" y="2105.4" font-size="14" text-anchor="middle" fill="#1d1d1d">高 28.5</text>
-<rect x="340.2" y="2274.4" width="18.2" height="42.0" fill="#777" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="1003.8" y="2274.4" width="18.2" height="42.0" fill="#777" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="1050.0" y="2274.4" width="413.0" height="61.6" fill="#e9d6ae" stroke="#7a5a2c" stroke-width="1.3" />
-<rect x="1057.0" y="1647.2" width="399.0" height="627.2" fill="#cfe3f3" stroke="#3a3a3a" stroke-width="1.3" /><text x="1256.5" y="1957.0" font-size="14" text-anchor="middle" fill="#1d1d1d" font-weight="bold">清水 25</text><text x="1256.5" y="1974.5" font-size="14" text-anchor="middle" fill="#1d1d1d">高 44.8</text>
-<rect x="1047.2" y="1610.8" width="417.2" height="16.8" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
-<text x="1255.8" y="1510.0" font-size="11" text-anchor="middle" fill="#1d1d1d">上面放锅（高 16.4）</text>
-<rect x="1470.0" y="2274.4" width="238.0" height="61.6" fill="#e9d6ae" stroke="#7a5a2c" stroke-width="1.3" />
-<rect x="1477.0" y="1938.4" width="224.0" height="336.0" fill="#c9c4b8" stroke="#3a3a3a" stroke-width="1.3" /><text x="1589.0" y="2103.4" font-size="11" text-anchor="middle" fill="#1d1d1d" font-weight="bold">灰水 11</text><text x="1589.0" y="2117.2" font-size="11" text-anchor="middle" fill="#1d1d1d">高 24</text>
-<rect x="1464.4" y="1860.0" width="245.0" height="16.8" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="1477.0" y="1524.0" width="224.0" height="336.0" fill="#cfe3f3" stroke="#3a3a3a" stroke-width="1.3" /><text x="1589.0" y="1689.0" font-size="11" text-anchor="middle" fill="#1d1d1d" font-weight="bold">清水 11</text><text x="1589.0" y="1702.8" font-size="11" text-anchor="middle" fill="#1d1d1d">高 24</text>
-<circle cx="1085.0" cy="2313.6" r="22.4" fill="#555"/>
-<circle cx="1428.0" cy="2313.6" r="22.4" fill="#555"/>
-<circle cx="1505.0" cy="2313.6" r="22.4" fill="#555"/>
-<circle cx="1673.0" cy="2313.6" r="22.4" fill="#555"/>
-<text x="1255.8" y="1776.0" font-size="13" text-anchor="middle" fill="#6d4c41">灰水管在清水桶后面穿过去（虚线）</text>
-<line x1="978.0" y1="1892.2" x2="978.0" y2="2336.0" stroke="#b02a2a" stroke-width="1"/><line x1="973.0" y1="1892.2" x2="983.0" y2="1892.2" stroke="#b02a2a" stroke-width="1"/><line x1="973.0" y1="2336.0" x2="983.0" y2="2336.0" stroke="#b02a2a" stroke-width="1"/><text x="971.0" y="2114.1" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 971.0 2114.1)">31.7</text>
-<line x1="849.8" y1="1381.2" x2="849.8" y2="1566.0" stroke="#b02a2a" stroke-width="1"/><line x1="844.8" y1="1381.2" x2="854.8" y2="1381.2" stroke="#b02a2a" stroke-width="1"/><line x1="844.8" y1="1566.0" x2="854.8" y2="1566.0" stroke="#b02a2a" stroke-width="1"/><text x="865.8" y="1473.6" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 865.8 1473.6)"></text>
-<line x1="369.8" y1="1356.0" x2="369.8" y2="1566.0" stroke="#b02a2a" stroke-width="1"/><line x1="364.8" y1="1356.0" x2="374.8" y2="1356.0" stroke="#b02a2a" stroke-width="1"/><line x1="364.8" y1="1566.0" x2="374.8" y2="1566.0" stroke="#b02a2a" stroke-width="1"/><text x="362.8" y="1461.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 362.8 1461.0)">水槽底 55</text>
-<line x1="1455.0" y1="1647.2" x2="1455.0" y2="2336.0" stroke="#b02a2a" stroke-width="1"/><line x1="1450.0" y1="1647.2" x2="1460.0" y2="1647.2" stroke="#b02a2a" stroke-width="1"/><line x1="1450.0" y1="2336.0" x2="1460.0" y2="2336.0" stroke="#b02a2a" stroke-width="1"/><text x="1448.0" y="1991.6" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1448.0 1991.6)">49.2</text>
-<line x1="1709.4" y1="1876.8" x2="1709.4" y2="1938.4" stroke="#b02a2a" stroke-width="1"/><line x1="1704.4" y1="1876.8" x2="1714.4" y2="1876.8" stroke="#b02a2a" stroke-width="1"/><line x1="1704.4" y1="1938.4" x2="1714.4" y2="1938.4" stroke="#b02a2a" stroke-width="1"/><text x="1725.4" y="1907.6" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1725.4 1907.6)">管从这里进</text>
-<line x1="1774.6" y1="1381.2" x2="1774.6" y2="2336.0" stroke="#b02a2a" stroke-width="1"/><line x1="1769.6" y1="1381.2" x2="1779.6" y2="1381.2" stroke="#b02a2a" stroke-width="1"/><line x1="1769.6" y1="2336.0" x2="1779.6" y2="2336.0" stroke="#b02a2a" stroke-width="1"/><text x="1790.6" y="1858.6" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1790.6 1858.6)">台面下 68.2</text>
-<text x="1589.0" y="1482.0" font-size="12" text-anchor="middle" fill="#1d1d1d">顶 58</text>
-<text x="777.0" y="1853.0" font-size="10" text-anchor="start" fill="#6d4c41">管口约 34</text>
-<text x="60.0" y="2780.0" font-size="18" text-anchor="start" fill="#1d1d1d" font-weight="bold">四个桶（尺寸、价格都是商品网页写的）</text>
-<rect x="60.0" y="2794.0" width="1330.0" height="34.0" fill="#f1ede4" stroke="#bbb" stroke-width="0.8" />
-<text x="67.0" y="2817.1" font-size="16" text-anchor="start" fill="#1d1d1d" font-weight="bold">桶</text>
-<text x="167.0" y="2817.1" font-size="16" text-anchor="start" fill="#1d1d1d" font-weight="bold">买哪个</text>
-<text x="727.0" y="2817.1" font-size="16" text-anchor="start" fill="#1d1d1d" font-weight="bold">尺寸（宽 × 深 × 高）</text>
-<text x="987.0" y="2817.1" font-size="16" text-anchor="start" fill="#1d1d1d" font-weight="bold">价格</text>
-<text x="1077.0" y="2817.1" font-size="16" text-anchor="start" fill="#1d1d1d" font-weight="bold">放哪</text>
-<rect x="60.0" y="2828.0" width="1330.0" height="34.0" fill="#fff" stroke="#bbb" stroke-width="0.8" />
-<text x="67.0" y="2851.1" font-size="16" text-anchor="start" fill="#1d1d1d">清水 25</text>
-<text x="167.0" y="2851.1" font-size="16" text-anchor="start" fill="#1d1d1d">Kiwi Self Contained 25L Campervan Water Tank</text>
-<text x="727.0" y="2851.1" font-size="16" text-anchor="start" fill="#1d1d1d">28.5 × 29 × 44.8（站着）</text>
-<text x="987.0" y="2851.1" font-size="16" text-anchor="start" fill="#1d1d1d">$42.99</text>
-<text x="1077.0" y="2851.1" font-size="16" text-anchor="start" fill="#1d1d1d">中间柜左，托板直着拉出</text>
-<rect x="60.0" y="2862.0" width="1330.0" height="34.0" fill="#faf8f3" stroke="#bbb" stroke-width="0.8" />
-<text x="67.0" y="2885.1" font-size="16" text-anchor="start" fill="#1d1d1d">灰水 25</text>
-<text x="167.0" y="2885.1" font-size="16" text-anchor="start" fill="#1d1d1d">同上，再买一个（店家写可做清水或灰水）</text>
-<text x="727.0" y="2885.1" font-size="16" text-anchor="start" fill="#1d1d1d">躺着：44.8 × 29 × 28.5</text>
-<text x="987.0" y="2885.1" font-size="16" text-anchor="start" fill="#1d1d1d">$42.99</text>
-<text x="1077.0" y="2885.1" font-size="16" text-anchor="start" fill="#1d1d1d">水槽柜，抽拉托板</text>
-<rect x="60.0" y="2896.0" width="1330.0" height="34.0" fill="#fff" stroke="#bbb" stroke-width="0.8" />
-<text x="67.0" y="2919.1" font-size="16" text-anchor="start" fill="#1d1d1d">清水 11</text>
-<text x="167.0" y="2919.1" font-size="16" text-anchor="start" fill="#1d1d1d">Camping Water Jug with Tap 11L（The Warehouse 网店）</text>
-<text x="727.0" y="2919.1" font-size="16" text-anchor="start" fill="#1d1d1d">16 × 34 × 24</text>
-<text x="987.0" y="2919.1" font-size="16" text-anchor="start" fill="#1d1d1d">$32.39</text>
-<text x="1077.0" y="2919.1" font-size="16" text-anchor="start" fill="#1d1d1d">中间柜右，隔板上</text>
-<rect x="60.0" y="2930.0" width="1330.0" height="34.0" fill="#faf8f3" stroke="#bbb" stroke-width="0.8" />
-<text x="67.0" y="2953.1" font-size="16" text-anchor="start" fill="#1d1d1d">灰水 11</text>
-<text x="167.0" y="2953.1" font-size="16" text-anchor="start" fill="#1d1d1d">同上，再买一个</text>
-<text x="727.0" y="2953.1" font-size="16" text-anchor="start" fill="#1d1d1d">16 × 34 × 24</text>
-<text x="987.0" y="2953.1" font-size="16" text-anchor="start" fill="#1d1d1d">$32.39</text>
-<text x="1077.0" y="2953.1" font-size="16" text-anchor="start" fill="#1d1d1d">中间柜右，地上托板</text>
-<text x="60.0" y="3004.0" font-size="16" text-anchor="start" fill="#b02a2a">· Kiwi Camping 没有 12 升的桶（它家只有 10、20、22 升），所以小桶用 11 升：清水 25 + 11 = 36，灰水 25 + 11 = 36，正好够 3 人。</text>
-<text x="60.0" y="3036.0" font-size="16" text-anchor="start" fill="#b02a2a">· 灰水 25 要躺着放才矮得下来；躺着以后盖子朝哪边、能不能接管子，买前要看实物（网页没写盖子位置）。</text>
-<text x="60.0" y="3068.0" font-size="16" text-anchor="start" fill="#1d1d1d">· 灰水桶顶必须比存水弯出口低，管子才往下流。存水弯高度是估的。</text>
-<text x="60.0" y="3100.0" font-size="16" text-anchor="start" fill="#1d1d1d">· 水槽柜的灰水桶用抽拉托板 + 锁定滑轨，不用轮子：柜子左边一截正对台阶坑，轮子会掉进去。</text>
-<text x="60.0" y="3132.0" font-size="16" text-anchor="start" fill="#1d1d1d">· 下水口下面接 Y 三通：一路进灰水 25，一路穿过 K3、走清水桶后面进灰水 11。先用灰水 25，满了关阀换另一路。</text>
-<text x="60.0" y="3164.0" font-size="16" text-anchor="start" fill="#1d1d1d">· 两个灰水桶都要有通气管穿地板通到车外（绿证要求）。</text>
+<text x="968.0" y="150.0" font-size="19" text-anchor="middle" fill="#1d1d1d" font-weight="bold">① 俯视（台面拿掉，看柜子里面）</text>
+<rect x="110.0" y="233.0" width="1760.0" height="13.2" fill="#efe0c4" stroke="#7a5a2c" stroke-width="1.3" />
+<text x="1078.0" y="219.8" font-size="11" text-anchor="middle" fill="#1d1d1d">隔墙 P1</text>
+<rect x="198.0" y="398.0" width="176.0" height="429.0" fill="#cfcfcf" stroke="#6b6b6b" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="187.0" y="794.0" font-size="10" text-anchor="end" fill="#555">左台阶坑</text>
+<line x1="198.0" y1="827.0" x2="198.0" y2="233.0" stroke="#2e7d32" stroke-width="4"/>
+<polygon points="267.3,398.0 374.0,398.0 368.5,651.4 362.7,650.2 356.9,648.9 351.2,647.2 345.5,645.3 340.0,643.2 334.5,640.8 329.2,638.1 324.0,635.2 318.9,632.1 314.0,628.8 309.2,625.2 304.6,621.4 300.2,617.5 295.9,613.3 291.9,609.0 288.0,604.4 284.4,599.7 281.0,594.9 277.8,589.8 274.8,584.7 272.0,579.4 269.5,574.0 267.3,568.5" fill="#d8c7a4" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.8" stroke-dasharray="4 3"/>
+<text x="319.0" y="420.0" font-size="9" text-anchor="middle" fill="#1d1d1d">K14 坑盖</text>
+<rect x="247.5" y="246.2" width="19.8" height="275.0" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<polygon points="247.5,521.2 247.8,530.6 248.7,539.9 250.2,549.1 252.4,558.2 255.1,567.2 258.4,575.9 262.2,584.4 266.7,592.7 271.6,600.6 277.1,608.3 283.0,615.5 289.4,622.3 296.2,628.7 303.4,634.6 311.1,640.1 319.0,645.0 327.3,649.5 335.8,653.3 344.5,656.6 353.5,659.3 362.6,661.5 371.8,663.0 381.1,663.9 390.5,664.2 390.5,653.2 381.9,652.9 373.3,652.1 364.7,650.7 356.3,648.7 348.1,646.2 340.0,643.2 332.1,639.6 324.5,635.5 317.2,631.0 310.1,625.9 303.5,620.4 297.2,614.5 291.3,608.2 285.8,601.6 280.7,594.5 276.2,587.2 272.1,579.6 268.5,571.7 265.5,563.6 263.0,555.4 261.0,547.0 259.6,538.4 258.8,529.8 258.5,521.2" fill="#7a5a2c" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="176.0" y="629.0" font-size="11" text-anchor="end" fill="#7a5a2c">C1 弧形 R13</text>
+<rect x="390.5" y="644.4" width="55.0" height="19.8" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="418.0" y="706.0" font-size="9" text-anchor="middle" fill="#1d1d1d">K13</text>
+<rect x="803.0" y="246.2" width="19.8" height="418.0" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="1343.1" y="246.2" width="19.8" height="418.0" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="1767.7" y="246.2" width="19.8" height="418.0" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="1214.4" y="642.2" width="19.8" height="22.0" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="1226.5" y="681.8" width="583.0" height="145.2" fill="#dfe3e6" stroke="#555" stroke-width="1.3" /><text x="1518.0" y="758.3" font-size="11" text-anchor="middle" fill="#1d1d1d" font-weight="bold">冰箱</text>
+<rect x="392.7" y="664.2" width="209.0" height="13.2" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
+<path d="M 601.7 670.8 A 209.0 209.0 0 0 1 392.7 879.8" fill="none" stroke="#1f5fa8" stroke-width="1.3" stroke-dasharray="6 4"/>
+<rect x="603.9" y="664.2" width="209.0" height="13.2" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
+<path d="M 603.9 670.8 A 209.0 209.0 0 0 0 812.9 879.8" fill="none" stroke="#1f5fa8" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="602.8" y="788.5" font-size="11" text-anchor="middle" fill="#1f5fa8">两扇门各 19</text>
+<rect x="815.1" y="664.2" width="203.5" height="13.2" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="1020.8" y="664.2" width="203.5" height="13.2" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="1018.6" y="722.5" font-size="11" text-anchor="middle" fill="#1f5fa8">折叠门 2 × 18.5</text>
+<rect x="278.3" y="255.0" width="248.6" height="314.6" fill="#e9d6ae" stroke="#7a5a2c" stroke-width="1.6" />
+<rect x="272.8" y="249.5" width="259.6" height="325.6" fill="#c9c4b8" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.85"/>
+<rect x="544.5" y="255.0" width="248.6" height="314.6" fill="#e9d6ae" stroke="#7a5a2c" stroke-width="1.6" />
+<rect x="539.0" y="249.5" width="259.6" height="325.6" fill="#cfe3f3" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.85"/>
+<text x="402.6" y="339.5" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">桶 A</text><text x="402.6" y="355.7" font-size="13" text-anchor="middle" fill="#1d1d1d">20L</text>
+<text x="668.8" y="339.5" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">桶 B</text><text x="668.8" y="355.7" font-size="13" text-anchor="middle" fill="#1d1d1d">20L</text>
+<text x="668.8" y="541.0" font-size="10" text-anchor="middle" fill="#1d1d1d">清 / 灰按接管定</text>
+<rect x="286.0" y="575.1" width="517.0" height="19.8" fill="#8b5a2b" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="539.0" y="612.5" font-size="10" text-anchor="middle" fill="#8b5a2b">挡条 K16（右头搭扣扣 K3，左头插销插进 K14）</text>
+<circle cx="502.7" cy="460.7" r="165.0" fill="none" stroke="#666" stroke-width="1.2" stroke-dasharray="5 4"/>
+<circle cx="502.7" cy="460.7" r="17.6" fill="#777"/>
+<text x="502.7" y="428.8" font-size="9" text-anchor="middle" fill="#1d1d1d">下水口</text>
+<circle cx="313.5" cy="304.5" r="19.2" fill="#1f5fa8"/>
+<rect x="828.3" y="249.5" width="259.6" height="325.6" fill="#c9c4b8" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="6 4" fill-opacity="0.7"/><text x="958.1" y="401.6" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">验车时</text><text x="958.1" y="416.6" font-size="12" text-anchor="middle" fill="#1d1d1d">灰水 20L</text><text x="958.1" y="431.6" font-size="12" text-anchor="middle" fill="#1d1d1d">直接放地上</text>
+<text x="1215.5" y="413.6" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">锅 碗</text>
+<rect x="1408.0" y="303.4" width="259.6" height="325.6" fill="#cfe3f3" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="6 4" fill-opacity="0.7"/><text x="1537.8" y="455.5" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">验车时</text><text x="1537.8" y="470.5" font-size="12" text-anchor="middle" fill="#1d1d1d">清水 20L</text><text x="1537.8" y="485.5" font-size="12" text-anchor="middle" fill="#1d1d1d">平时：电池</text>
+<rect x="1787.5" y="268.2" width="22.0" height="374.0" fill="#c0392b" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.6"/>
+<text x="1820.5" y="453.0" font-size="10" text-anchor="start" fill="#b02a2a">K10 侧门 →</text>
+<line x1="522.5" y1="282.5" x2="1408.0" y2="282.5" stroke="#1f5fa8" stroke-width="2.5" stroke-dasharray="8 4"/>
+<text x="1078.0" y="270.4" font-size="9" text-anchor="middle" fill="#1f5fa8">清水管：穿 104.1 隔板和 K3 的孔</text>
+<line x1="539.0" y1="387.0" x2="957.0" y2="387.0" stroke="#6d4c41" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="682.0" y="373.8" font-size="9" text-anchor="middle" fill="#6d4c41">灰水管（验车时，穿 K3）</text>
+<rect x="800.8" y="271.5" width="24.2" height="22.0" fill="#fff" stroke="#1f5fa8" stroke-width="1.5" />
+<rect x="1340.9" y="271.5" width="24.2" height="22.0" fill="#fff" stroke="#1f5fa8" stroke-width="1.5" />
+<path d="M 668.8 497.0 L 668.8 827.0" fill="none" stroke="#2e7d32" stroke-width="3" marker-end="url(#ah)"/>
+<path d="M 402.6 420.0 L 605.0 420.0" fill="none" stroke="#2e7d32" stroke-width="3" marker-end="url(#ah)"/>
+<text x="825.0" y="887.5" font-size="11" text-anchor="start" fill="#2e7d32">拿桶：先拆挡条，桶 B 直着拉出；再把桶 A 往右推，拉出</text>
+<line x1="267.3" y1="206.2" x2="803.0" y2="206.2" stroke="#b02a2a" stroke-width="1"/><line x1="267.3" y1="201.2" x2="267.3" y2="211.2" stroke="#b02a2a" stroke-width="1"/><line x1="803.0" y1="201.2" x2="803.0" y2="211.2" stroke="#b02a2a" stroke-width="1"/><text x="535.1" y="200.2" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">水槽柜内 48.7</text>
+<line x1="822.8" y1="206.2" x2="1343.1" y2="206.2" stroke="#b02a2a" stroke-width="1"/><line x1="822.8" y1="201.2" x2="822.8" y2="211.2" stroke="#b02a2a" stroke-width="1"/><line x1="1343.1" y1="201.2" x2="1343.1" y2="211.2" stroke="#b02a2a" stroke-width="1"/><text x="1082.9" y="200.2" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">中间柜内 47.3</text>
+<line x1="1362.9" y1="206.2" x2="1767.7" y2="206.2" stroke="#b02a2a" stroke-width="1"/><line x1="1362.9" y1="201.2" x2="1362.9" y2="211.2" stroke="#b02a2a" stroke-width="1"/><line x1="1767.7" y1="201.2" x2="1767.7" y2="211.2" stroke="#b02a2a" stroke-width="1"/><text x="1565.3" y="200.2" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">右格内 36.8</text>
+<line x1="272.8" y1="232.2" x2="798.6" y2="232.2" stroke="#b02a2a" stroke-width="1"/><line x1="272.8" y1="227.2" x2="272.8" y2="237.2" stroke="#b02a2a" stroke-width="1"/><line x1="798.6" y1="227.2" x2="798.6" y2="237.2" stroke="#b02a2a" stroke-width="1"/><text x="535.7" y="226.2" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">两桶 47.8</text>
+<line x1="445.5" y1="827.0" x2="803.0" y2="827.0" stroke="#b02a2a" stroke-width="1"/><line x1="445.5" y1="822.0" x2="445.5" y2="832.0" stroke="#b02a2a" stroke-width="1"/><line x1="803.0" y1="822.0" x2="803.0" y2="832.0" stroke="#b02a2a" stroke-width="1"/><text x="624.2" y="843.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">门洞 32.5</text>
+<line x1="822.8" y1="827.0" x2="1214.4" y2="827.0" stroke="#b02a2a" stroke-width="1"/><line x1="822.8" y1="822.0" x2="822.8" y2="832.0" stroke="#b02a2a" stroke-width="1"/><line x1="1214.4" y1="822.0" x2="1214.4" y2="832.0" stroke="#b02a2a" stroke-width="1"/><text x="1018.6" y="843.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">门洞 35.6</text>
+<line x1="792.6" y1="249.5" x2="792.6" y2="575.1" stroke="#b02a2a" stroke-width="1"/><line x1="787.6" y1="249.5" x2="797.6" y2="249.5" stroke="#b02a2a" stroke-width="1"/><line x1="787.6" y1="575.1" x2="797.6" y2="575.1" stroke="#b02a2a" stroke-width="1"/><text x="785.6" y="412.3" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 785.6 412.3)">29.6</text>
+<line x1="247.5" y1="517.2" x2="390.5" y2="517.2" stroke="#7a5a2c" stroke-width="1"/><line x1="247.5" y1="512.2" x2="247.5" y2="522.2" stroke="#7a5a2c" stroke-width="1"/><line x1="390.5" y1="512.2" x2="390.5" y2="522.2" stroke="#7a5a2c" stroke-width="1"/><text x="319.0" y="511.2" font-size="11" text-anchor="middle" fill="#7a5a2c" font-weight="bold">R13</text>
+<text x="968.0" y="1318.0" font-size="19" text-anchor="middle" fill="#1d1d1d" font-weight="bold">② 正面剖开（坐在床上往车头看，门和挡条拿掉）</text>
+<rect x="198.0" y="2174.0" width="176.0" height="280.5" fill="#cfcfcf" stroke="#6b6b6b" stroke-width="1.3" />
+<rect x="267.3" y="2174.0" width="106.7" height="19.8" fill="#d8c7a4" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="319.0" y="2262.0" font-size="9" text-anchor="middle" fill="#1d1d1d">K14</text>
+<rect x="1661.0" y="2174.0" width="176.0" height="280.5" fill="#cfcfcf" stroke="#6b6b6b" stroke-width="1.3" />
+<line x1="374.0" y1="2174.0" x2="1661.0" y2="2174.0" stroke="#3a3a3a" stroke-width="3"/>
+<rect x="247.5" y="1423.8" width="19.8" height="1030.7" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="803.0" y="1423.8" width="19.8" height="750.2" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="1343.1" y="1423.8" width="19.8" height="750.2" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="1767.7" y="1423.8" width="19.8" height="1030.7" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="247.5" y="1404.0" width="1540.0" height="19.8" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="1362.9" y="2154.2" width="404.8" height="19.8" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="337.7" y="1404.0" width="330.0" height="165.0" fill="#b8c0c6" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.8"/><text x="502.7" y="1490.3" font-size="11" text-anchor="middle" fill="#1d1d1d" font-weight="bold">水槽 Ø30 深 15</text>
+<rect x="480.7" y="1569.0" width="44.0" height="137.5" fill="none" stroke="#b02a2a" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="539.0" y="1624.0" font-size="11" text-anchor="start" fill="#b02a2a">存水弯 + 接管：只有 12.5（等实测）</text>
+<rect x="278.3" y="2125.6" width="248.6" height="13.2" fill="#e9d6ae" stroke="#7a5a2c" stroke-width="1.3" />
+<circle cx="300.3" cy="2156.4" r="17.6" fill="#555"/>
+<circle cx="504.9" cy="2156.4" r="17.6" fill="#555"/>
+<rect x="272.8" y="1706.5" width="259.6" height="419.1" fill="#c9c4b8" stroke="#3a3a3a" stroke-width="1.3" /><text x="402.6" y="1904.5" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">桶 A</text><text x="402.6" y="1920.7" font-size="13" text-anchor="middle" fill="#1d1d1d">20L</text><text x="402.6" y="1937.0" font-size="13" text-anchor="middle" fill="#1d1d1d">高 38.1</text>
+<rect x="544.5" y="2125.6" width="248.6" height="13.2" fill="#e9d6ae" stroke="#7a5a2c" stroke-width="1.3" />
+<circle cx="566.5" cy="2156.4" r="17.6" fill="#555"/>
+<circle cx="771.1" cy="2156.4" r="17.6" fill="#555"/>
+<rect x="539.0" y="1706.5" width="259.6" height="419.1" fill="#cfe3f3" stroke="#3a3a3a" stroke-width="1.3" /><text x="668.8" y="1904.5" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">桶 B</text><text x="668.8" y="1920.7" font-size="13" text-anchor="middle" fill="#1d1d1d">20L</text><text x="668.8" y="1937.0" font-size="13" text-anchor="middle" fill="#1d1d1d">高 38.1</text>
+<rect x="828.3" y="1754.9" width="259.6" height="419.1" fill="#c9c4b8" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="6 4" fill-opacity="0.7"/><text x="958.1" y="1953.8" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">验车时</text><text x="958.1" y="1968.8" font-size="12" text-anchor="middle" fill="#1d1d1d">灰水 20L</text><text x="958.1" y="1983.8" font-size="12" text-anchor="middle" fill="#1d1d1d">放地上</text>
+<rect x="1408.0" y="1735.1" width="259.6" height="419.1" fill="#cfe3f3" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="6 4" fill-opacity="0.7"/><text x="1537.8" y="1941.4" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">验车时</text><text x="1537.8" y="1956.4" font-size="12" text-anchor="middle" fill="#1d1d1d">清水 20L</text>
+<rect x="1362.9" y="1698.8" width="404.8" height="13.2" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="1565.3" y="1668.0" font-size="10" text-anchor="middle" fill="#1d1d1d">K6 隔板 离地 42（活动）</text>
+<text x="1565.3" y="1536.0" font-size="11" text-anchor="middle" fill="#1d1d1d">上格：调料</text>
+<text x="1215.5" y="1844.0" font-size="13" text-anchor="middle" fill="#1d1d1d">锅 碗</text>
+<circle cx="812.9" cy="1492.0" r="16.5" fill="#fff" stroke="#1f5fa8" stroke-width="2"/>
+<circle cx="1353.0" cy="1492.0" r="16.5" fill="#fff" stroke="#1f5fa8" stroke-width="2"/>
+<text x="1078.0" y="1475.5" font-size="10" text-anchor="middle" fill="#1f5fa8">清水管孔 Ø3（离地约 62）</text>
+<line x1="524.7" y1="1690.0" x2="957.0" y2="1739.5" stroke="#6d4c41" stroke-width="3" stroke-dasharray="3 3"/>
+<text x="880.0" y="1690.0" font-size="10" text-anchor="start" fill="#6d4c41">灰水管（验车时）</text>
+<line x1="786.6" y1="1706.5" x2="786.6" y2="2174.0" stroke="#b02a2a" stroke-width="1"/><line x1="781.6" y1="1706.5" x2="791.6" y2="1706.5" stroke="#b02a2a" stroke-width="1"/><line x1="781.6" y1="2174.0" x2="791.6" y2="2174.0" stroke="#b02a2a" stroke-width="1"/><text x="779.6" y="1940.2" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 779.6 1940.2)">42.5</text>
+<text x="668.8" y="2212.5" font-size="10" text-anchor="middle" fill="#1d1d1d">滑板 + 轮 共 4.4（估）</text>
+<line x1="307.3" y1="1569.0" x2="307.3" y2="2174.0" stroke="#b02a2a" stroke-width="1"/><line x1="302.3" y1="1569.0" x2="312.3" y2="1569.0" stroke="#b02a2a" stroke-width="1"/><line x1="302.3" y1="2174.0" x2="312.3" y2="2174.0" stroke="#b02a2a" stroke-width="1"/><text x="323.3" y="1871.5" font-size="11" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 323.3 1871.5)">水槽底离地 55</text>
+<line x1="536.7" y1="1569.0" x2="536.7" y2="1706.5" stroke="#b02a2a" stroke-width="1"/><line x1="531.7" y1="1569.0" x2="541.7" y2="1569.0" stroke="#b02a2a" stroke-width="1"/><line x1="531.7" y1="1706.5" x2="541.7" y2="1706.5" stroke="#b02a2a" stroke-width="1"/><text x="552.7" y="1637.8" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 552.7 1637.8)">12.5</text>
+<line x1="1099.9" y1="1754.9" x2="1099.9" y2="2174.0" stroke="#b02a2a" stroke-width="1"/><line x1="1094.9" y1="1754.9" x2="1104.9" y2="1754.9" stroke="#b02a2a" stroke-width="1"/><line x1="1094.9" y1="2174.0" x2="1104.9" y2="2174.0" stroke="#b02a2a" stroke-width="1"/><text x="1115.9" y="1964.5" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1115.9 1964.5)">38.1</text>
+<line x1="1801.5" y1="1423.8" x2="1801.5" y2="2174.0" stroke="#b02a2a" stroke-width="1"/><line x1="1796.5" y1="1423.8" x2="1806.5" y2="1423.8" stroke="#b02a2a" stroke-width="1"/><line x1="1796.5" y1="2174.0" x2="1806.5" y2="2174.0" stroke="#b02a2a" stroke-width="1"/><text x="1817.5" y="1798.9" font-size="11" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1817.5 1798.9)">台面下 68.2</text>
+<line x1="1755.7" y1="1712.0" x2="1755.7" y2="2154.2" stroke="#b02a2a" stroke-width="1"/><line x1="1750.7" y1="1712.0" x2="1760.7" y2="1712.0" stroke="#b02a2a" stroke-width="1"/><line x1="1750.7" y1="2154.2" x2="1760.7" y2="2154.2" stroke="#b02a2a" stroke-width="1"/><text x="1748.7" y="1933.1" font-size="11" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1748.7 1933.1)">40.2</text>
+<line x1="267.3" y1="2208.0" x2="803.0" y2="2208.0" stroke="#b02a2a" stroke-width="1"/><line x1="267.3" y1="2203.0" x2="267.3" y2="2213.0" stroke="#b02a2a" stroke-width="1"/><line x1="803.0" y1="2203.0" x2="803.0" y2="2213.0" stroke="#b02a2a" stroke-width="1"/><text x="535.1" y="2224.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">48.7</text>
+<line x1="822.8" y1="2208.0" x2="1343.1" y2="2208.0" stroke="#b02a2a" stroke-width="1"/><line x1="822.8" y1="2203.0" x2="822.8" y2="2213.0" stroke="#b02a2a" stroke-width="1"/><line x1="1343.1" y1="2203.0" x2="1343.1" y2="2213.0" stroke="#b02a2a" stroke-width="1"/><text x="1082.9" y="2224.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">47.3</text>
+<line x1="1362.9" y1="2208.0" x2="1767.7" y2="2208.0" stroke="#b02a2a" stroke-width="1"/><line x1="1362.9" y1="2203.0" x2="1362.9" y2="2213.0" stroke="#b02a2a" stroke-width="1"/><line x1="1767.7" y1="2203.0" x2="1767.7" y2="2213.0" stroke="#b02a2a" stroke-width="1"/><text x="1565.3" y="2224.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">36.8</text>
+<line x1="272.8" y1="2236.0" x2="532.4" y2="2236.0" stroke="#b02a2a" stroke-width="1"/><line x1="272.8" y1="2231.0" x2="272.8" y2="2241.0" stroke="#b02a2a" stroke-width="1"/><line x1="532.4" y1="2231.0" x2="532.4" y2="2241.0" stroke="#b02a2a" stroke-width="1"/><text x="402.6" y="2252.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">23.6</text>
+<line x1="539.0" y1="2236.0" x2="798.6" y2="2236.0" stroke="#b02a2a" stroke-width="1"/><line x1="539.0" y1="2231.0" x2="539.0" y2="2241.0" stroke="#b02a2a" stroke-width="1"/><line x1="798.6" y1="2231.0" x2="798.6" y2="2241.0" stroke="#b02a2a" stroke-width="1"/><text x="668.8" y="2252.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">23.6</text>
+<text x="60.0" y="2560.0" font-size="18" text-anchor="start" fill="#1d1d1d" font-weight="bold">四个桶：Rotaform Jerry Can 20L Industrial，官网 $25.69 一个（Natural 不打孔，12/6 查）</text>
+<rect x="60.0" y="2574.0" width="1080.0" height="34.0" fill="#f1ede4" stroke="#bbb" stroke-width="0.8" />
+<text x="67.0" y="2597.1" font-size="16" text-anchor="start" fill="#1d1d1d" font-weight="bold">桶</text>
+<text x="197.0" y="2597.1" font-size="16" text-anchor="start" fill="#1d1d1d" font-weight="bold">放哪</text>
+<text x="527.0" y="2597.1" font-size="16" text-anchor="start" fill="#1d1d1d" font-weight="bold">怎么放</text>
+<text x="947.0" y="2597.1" font-size="16" text-anchor="start" fill="#1d1d1d" font-weight="bold">什么时候用</text>
+<rect x="60.0" y="2608.0" width="1080.0" height="34.0" fill="#fff" stroke="#bbb" stroke-width="0.8" />
+<text x="67.0" y="2631.1" font-size="16" text-anchor="start" fill="#1d1d1d">桶 A 20L</text>
+<text x="197.0" y="2631.1" font-size="16" text-anchor="start" fill="#1d1d1d">水槽柜左（在下水口下面）</text>
+<text x="527.0" y="2631.1" font-size="16" text-anchor="start" fill="#1d1d1d">滑板 + 轮子，挡条挡住</text>
+<text x="947.0" y="2631.1" font-size="16" text-anchor="start" fill="#1d1d1d">平时</text>
+<rect x="60.0" y="2642.0" width="1080.0" height="34.0" fill="#faf8f3" stroke="#bbb" stroke-width="0.8" />
+<text x="67.0" y="2665.1" font-size="16" text-anchor="start" fill="#1d1d1d">桶 B 20L</text>
+<text x="197.0" y="2665.1" font-size="16" text-anchor="start" fill="#1d1d1d">水槽柜右</text>
+<text x="527.0" y="2665.1" font-size="16" text-anchor="start" fill="#1d1d1d">滑板 + 轮子，挡条挡住</text>
+<text x="947.0" y="2665.1" font-size="16" text-anchor="start" fill="#1d1d1d">平时</text>
+<rect x="60.0" y="2676.0" width="1080.0" height="34.0" fill="#fff" stroke="#bbb" stroke-width="0.8" />
+<text x="67.0" y="2699.1" font-size="16" text-anchor="start" fill="#1d1d1d">灰水 20L</text>
+<text x="197.0" y="2699.1" font-size="16" text-anchor="start" fill="#1d1d1d">中间柜左</text>
+<text x="527.0" y="2699.1" font-size="16" text-anchor="start" fill="#1d1d1d">直接放地上，不加滑板</text>
+<text x="947.0" y="2699.1" font-size="16" text-anchor="start" fill="#1d1d1d">验车 / 3 个人</text>
+<rect x="60.0" y="2710.0" width="1080.0" height="34.0" fill="#faf8f3" stroke="#bbb" stroke-width="0.8" />
+<text x="67.0" y="2733.1" font-size="16" text-anchor="start" fill="#1d1d1d">清水 20L</text>
+<text x="197.0" y="2733.1" font-size="16" text-anchor="start" fill="#1d1d1d">右格（电池格）</text>
+<text x="527.0" y="2733.1" font-size="16" text-anchor="start" fill="#1d1d1d">直接放 K7 上，从 K10 侧门进出</text>
+<text x="947.0" y="2733.1" font-size="16" text-anchor="start" fill="#1d1d1d">验车 / 3 个人</text>
+<text x="60.0" y="2782.0" font-size="16" text-anchor="start" fill="#b02a2a">· 盖子不含，要另买（价格没查）。官网标题写 58mm 盖、正文写 63mm 口，买前问清楚。</text>
+<text x="60.0" y="2814.0" font-size="16" text-anchor="start" fill="#b02a2a">· 桶 A、B 哪个装清水哪个装灰水，等存水弯量完、看怎么好接再定。灰水桶顶要比存水弯出口低。</text>
+<text x="60.0" y="2846.0" font-size="16" text-anchor="start" fill="#1d1d1d">· K3 的位置：做柜子时把两个桶放进去，比着定（图上按两桶 47.2 + 留 1.5 算）。</text>
+<text x="60.0" y="2878.0" font-size="16" text-anchor="start" fill="#1d1d1d">· 清水 20 + 20 = 40，灰水 20 + 20 = 40，3 个人够（各要 36）。灰水桶都要有通气管通到车外。</text>
 </svg>

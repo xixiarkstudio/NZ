@@ -18,7 +18,7 @@
 <text x="1002.5" y="945.0" font-size="12" text-anchor="middle" fill="#1d1d1d">座位 / 床脚翻板</text>
 <text x="830.0" y="711.5" font-size="11" text-anchor="middle" fill="#1d1d1d">床垫伸出 7</text>
 <rect x="630.0" y="325.0" width="745.0" height="6.0" fill="#efe0c4" stroke="#7a5a2c" stroke-width="2" />
-<path d="M 652.5 331.0 L 652.5 431.0 A 95.0 95.0 0 0 0 747.5 526.0 L 1057.5 526.0 A 30.0 30.0 0 0 1 1087.5 556.0 L 1087.5 685.0 A 50.0 50.0 0 0 0 1137.5 735.0 L 1352.5 735.0 L 1352.5 331.0 L 652.5 331.0 Z" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.6"/>
+<path d="M 652.5 331.0 L 652.5 456.0 A 70.0 70.0 0 0 0 722.5 526.0 L 1057.5 526.0 A 30.0 30.0 0 0 1 1087.5 556.0 L 1087.5 685.0 A 50.0 50.0 0 0 0 1137.5 735.0 L 1352.5 735.0 L 1352.5 331.0 L 652.5 331.0 Z" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.6"/>
 <line x1="880.0" y1="526.0" x2="880.0" y2="331.0" stroke="#3a3a3a" stroke-width="1.5"/>
 <line x1="1155.0" y1="526.0" x2="1155.0" y2="331.0" stroke="#3a3a3a" stroke-width="1.5"/>
 <circle cx="768.5" cy="428.5" r="75.0" fill="#b8c0c6" stroke="#3a3a3a"/>

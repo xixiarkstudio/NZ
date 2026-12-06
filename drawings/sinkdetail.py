@@ -1,135 +1,173 @@
 #!/usr/bin/env python3
-"""Figure 4: four water containers under the counter (sink cabinet + middle cabinet)."""
-import os
+"""Figure 4: water containers. Sink cabinet (R13 curve) holds two 20L cans on dollies;
+for the inspection, one more grey in the middle cabinet and one more fresh in the right cell."""
+import os, math
 from final1 import V, head, table, poly, t, mt, r, ln, RED, BLUE, PLY18, PLY12, BEN, GREY, OUT
 
-WATER, GREYW, TRAY = "#cfe3f3", "#c9c4b8", "#e9d6ae"
-K3A, K3B = 55.0, 56.8           # new middle upright
-CAST = 4.4                      # dolly top above floor (castor 3.2 est + 12 ply)
+WATER, GREYW, TRAY, CURVE = "#cfe3f3", "#c9c4b8", "#e9d6ae", "#e3c9a0"
+K3A, K3B = 55.0, 56.8
+R, CX, CY = 13.0, 17.5, 223.8          # curve: outer R13, centre
+CW, CD, CH = 23.6, 29.6, 38.1          # Rotaform 20L: W x L x H
+CAST = 4.4                             # dolly top (castor 3.2 est + 12 ply)
+YB = 248.5                             # can back face (0.3 off the partition)
+YF = YB - CD                           # can front face 218.9
+LX = (6.8, 31.0)                       # can left edges in the sink cabinet
+
+
+def arc(cx, cy, rr, a0, a1, n=24):
+    return [(cx + rr * math.cos(math.radians(a0 + (a1 - a0) * i / n)),
+             cy + rr * math.sin(math.radians(a0 + (a1 - a0) * i / n))) for i in range(n + 1)]
+
+
+def mpoly(v, pts, fill, stroke="#3a3a3a", sw=1.3, extra=""):
+    return poly([(v.A(x), v.B(y)) for x, y in pts], fill, stroke, sw, extra)
 
 
 def sink():
-    W, H = 1900, 3160
-    o = head(W, H, "图 4 · 橱柜下面放 4 个水桶（方案）· 单位厘米",
-             "清水 25 + 11，灰水 25 + 11。水槽柜不做弧形。轮子高度、存水弯高度是估的，买到实物再改。")
+    W, H = 1900, 3000
+    o = head(W, H, "图 4 · 水桶：水槽柜两个 + 验车时再加两个 · 单位厘米",
+             "桶都是 Rotaform 20L（23.6 宽 × 29.6 深 × 38.1 高）。水槽柜左前角弧形 R13。轮子高度、存水弯高度是估的，买到实物再改。")
     o.append('<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker></defs>')
     # ================= plan
-    p = V(o, 140, 190, 14.0, -8, 253)
-    o.append(t(p.A(50), 150, "① 俯视（台面拿掉，看柜子里面）", 19, bold=True))
-    p.box(-8, 248.8, 110, 250, PLY12, stroke="#7a5a2c")
-    p.text(50, 251.2, "隔墙 P1", 11)
+    p = V(o, 110, 200, 11.0, -8, 253)
+    o.append(t(p.A(70), 150, "① 俯视（台面拿掉，看柜子里面）", 19, bold=True))
+    p.box(-8, 248.8, 152, 250, PLY12, stroke="#7a5a2c")
+    p.text(80, 251.2, "隔墙 P1", 11)
     p.box(0, 196, 16, 235, "#cfcfcf", stroke="#6b6b6b", extra='stroke-dasharray="6 4"')
-    p.text(8, 198, "台阶坑", 10, fill="#555")
+    p.text(-1, 199, "左台阶坑", 10, "end", "#555")
     p.line(0, 196, 0, 250, "#2e7d32", 4)
-    p.text(-4, 222, "左门", 12, fill="#2e7d32", rot=-90)
-    p.box(4.5, 210.8, 6.3, 248.8, PLY18)
+    # pit cover K14 (inside the curve, x 6.3-16)
+    pc = [(6.3, 235), (16, 235)] + [pt for pt in arc(CX, CY, R - 1, 263, 201) if pt[0] <= 16.01 and pt[0] >= 6.29]
+    o.append(mpoly(p, pc, "#d8c7a4", extra='fill-opacity="0.8" stroke-dasharray="4 3"'))
+    p.text(11, 233, "K14 坑盖", 9)
+    # panels
+    p.box(4.5, CY, 6.3, 248.8, PLY18)
+    o.append(mpoly(p, arc(CX, CY, R, 180, 270) + arc(CX, CY, R - 1, 270, 180), "#7a5a2c"))
+    p.text(-2, 214, "C1 弧形 R13", 11, "end", "#7a5a2c")
+    p.box(17.5, 210.8, 22.5, 212.6, PLY18)
+    p.text(20, 207.0, "K13", 9)
     p.box(K3A, 210.8, K3B, 248.8, PLY18)
     p.box(104.1, 210.8, 105.9, 248.8, PLY18)
+    p.box(142.7, 210.8, 144.5, 248.8, PLY18)
     p.box(92.4, 210.8, 94.2, 212.8, PLY18)
-    p.box(93.5, 196, 110, 209.2, "#dfe3e6", ["冰箱"], 11, stroke="#555")
-    # sink cabinet doors (two, hinged at ends)
-    for (a0, a1, hx, sgn) in ((4.8, 29.8, 4.8, 1), (30.0, 55.9, 55.9, -1)):
+    p.box(93.5, 196, 146.5, 209.2, "#dfe3e6", ["冰箱"], 11, stroke="#555")
+    # sink cabinet doors
+    for (a0, a1, hx, sgn) in ((17.7, 36.7, 17.7, 1), (36.9, 55.9, 55.9, -1)):
         p.box(a0, 209.6, a1, 210.8, PLY12)
         w = a1 - a0
         o.append(f'<path d="M {p.A(hx + sgn * w):.1f} {p.B(210.2):.1f} A {w*p.S:.1f} {w*p.S:.1f} 0 0 {1 if sgn > 0 else 0} {p.A(hx):.1f} {p.B(210.2 - w):.1f}" fill="none" stroke="{BLUE}" stroke-width="1.3" stroke-dasharray="6 4"/>')
-    p.text(30, 202, "水槽柜两扇门，各 25", 11, fill=BLUE)
-    # bifold middle
-    p.box(56.0, 209.6, 74.6, 210.8, PLY12)
+    p.text(36.8, 199.5, "两扇门各 19", 11, fill=BLUE)
+    p.box(56.1, 209.6, 74.6, 210.8, PLY12)
     p.box(74.8, 209.6, 93.3, 210.8, PLY12)
-    p.text(74.6, 207.2, "中间柜折叠门 2 × 18.6", 11, fill=BLUE)
-    # grey 25 on slide-out tray (sink cabinet)
-    p.box(6.3, 216, 7.6, 247.5, "#777")
-    p.box(53.7, 216, K3A, 247.5, "#777")
-    p.box(7.6, 216.5, 53.7, 247.3, TRAY, stroke="#7a5a2c", sw=1.6)
-    p.box(8.25, 217.4, 53.05, 246.4, GREYW)
-    p.note(40.5, 238, ["灰水 25（躺着放）", "44.8 × 29 × 高 28.5"], 14)
-    p.text(30.5, 214.3, "抽拉托板 + 两条锁定滑轨（拉出来悬在台阶坑上，不碰地）", 12, fill="#7a5a2c")
-    # middle: fresh 25 dolly, grey11 dolly + shelf + fresh11
-    p.box(57.0, 213.0, 86.5, 243.0, TRAY, stroke="#7a5a2c", sw=1.6)
-    p.box(57.5, 213.5, 86.0, 242.5, WATER, ["清水 25", "28.5 × 29 × 高 44.8", "直着拉出"], 14)
-    p.box(87.0, 213.3, 104.0, 248.3, TRAY, stroke="#7a5a2c", sw=1.6)
-    p.box(87.5, 213.8, 103.5, 247.8, GREYW, ["灰水 11", "16 × 34", "上面隔板放", "清水 11"], 13)
-    p.box(56.8, 211.0, 92.4, 212.8, "#8b5a2b")
-    p.text(70, 211.9, "挡条 + 两头搭扣", 9, fill="#fff", dy=3)
-    # hose channel
-    p.line(27.7, 246.5, 95, 246.5, "#6d4c41", 3, dash="8 4")
-    p.text(70, 247.5, "灰水管（走清水桶后面）", 9, fill="#6d4c41")
+    p.text(74.6, 205.5, "折叠门 2 × 18.5", 11, fill=BLUE)
+    # two cans on dollies
+    for i, lx in enumerate(LX):
+        p.box(lx + 0.5, YF + 0.5, lx + CW - 0.5, YB - 0.5, TRAY, stroke="#7a5a2c", sw=1.6)
+        p.box(lx, YF, lx + CW, YB, GREYW if i == 0 else WATER, extra='fill-opacity="0.85"')
+    p.note(LX[0] + CW / 2, 240, ["桶 A", "20L"], 13)
+    p.note(LX[1] + CW / 2, 240, ["桶 B", "20L"], 13)
+    p.text(42.8, 222, "清 / 灰按接管定", 10)
+    # batten
+    p.box(8.0, 217.1, K3A, 218.9, "#8b5a2b")
+    p.text(31, 215.5, "挡条 K16（右头搭扣扣 K3，左头插销插进 K14）", 10, fill="#8b5a2b")
+    # sink + tap
     o.append(f'<circle cx="{p.A(27.7):.1f}" cy="{p.B(229.3):.1f}" r="{15*p.S:.1f}" fill="none" stroke="#666" stroke-width="1.2" stroke-dasharray="5 4"/>')
-    o.append(f'<circle cx="{p.A(27.7):.1f}" cy="{p.B(229.3):.1f}" r="{2*p.S:.1f}" fill="#777"/>')
+    o.append(f'<circle cx="{p.A(27.7):.1f}" cy="{p.B(229.3):.1f}" r="{1.6*p.S:.1f}" fill="#777"/>')
+    p.text(27.7, 232.2, "下水口", 9)
     o.append(f'<circle cx="{p.A(10.5):.1f}" cy="{p.B(243.5):.1f}" r="{1.75*p.S:.1f}" fill="{BLUE}"/>')
-    # arrows
-    for pts in (((30.5, 225), (30.5, 192)), ((71.7, 225), (71.7, 192)), ((95.5, 222), (80, 222), (80, 192))):
+    # middle: inspection grey can, on the floor
+    p.box(57.3, YF, 57.3 + CW, YB, GREYW, ["验车时", "灰水 20L", "直接放地上"], 12, extra='stroke-dasharray="6 4" fill-opacity="0.7"')
+    p.note(92.5, 234, ["锅 碗"], 13)
+    # right cell: inspection fresh can
+    p.box(110.0, 214.0, 110.0 + CW, 214.0 + CD, WATER, ["验车时", "清水 20L", "平时：电池"], 12, extra='stroke-dasharray="6 4" fill-opacity="0.7"')
+    p.box(144.5, 212.8, 146.5, 246.8, "#c0392b", extra='fill-opacity="0.6"')
+    p.text(147.5, 230, "K10 侧门 →", 10, "start", RED)
+    # hoses
+    p.line(29.5, 245.5, 110, 245.5, BLUE, 2.5, dash="8 4")
+    p.text(80, 246.6, "清水管：穿 104.1 隔板和 K3 的孔", 9, fill=BLUE)
+    p.line(31, 236, 69, 236, "#6d4c41", 2.5, dash="3 3")
+    p.text(44, 237.2, "灰水管（验车时，穿 K3）", 9, fill="#6d4c41")
+    for hx in (K3A, 104.1):
+        p.box(hx - 0.2, 244.5, hx + 2.0, 246.5, "#fff", stroke=BLUE, sw=1.5)
+    # moving-out arrows
+    for pts in (((LX[1] + CW / 2, 226), (LX[1] + CW / 2, 196)), ((LX[0] + CW / 2, 233), (LX[1] + 6, 233))):
         d = " ".join(f"{'M' if i == 0 else 'L'} {p.A(a):.1f} {p.B(b):.1f}" for i, (a, b) in enumerate(pts))
         o.append(f'<path d="{d}" fill="none" stroke="#2e7d32" stroke-width="3" marker-end="url(#ah)"/>')
-    p.text(102, 190.5, "灰水 11：先拉走清水 25，再往左推、拉出", 10, "end", "#2e7d32")
+    p.text(57, 190.5, "拿桶：先拆挡条，桶 B 直着拉出；再把桶 A 往右推，拉出", 11, "start", "#2e7d32")
     # dims
-    p.H(6.3, K3A, 248.8, "水槽柜内净宽 48.7", off=-30)
-    p.H(K3B, 104.1, 248.8, "中间柜内净宽 47.3", off=-30)
-    p.H(4.5, K3B, 248.8, "", off=-58)
-    p.text(30.6, 253.6, "K3 从 49.1 挪到 55（水槽柜加宽 5.9）", 11, fill=RED)
-    p.H(K3B, 92.4, 196, "门洞净宽 35.6", off=0, up=False)
-    p.Vd(105.9, 210.8, 248.8, "柜深 38", off=40)
+    p.H(6.3, K3A, 248.8, "水槽柜内 48.7", off=-40)
+    p.H(K3B, 104.1, 248.8, "中间柜内 47.3", off=-40)
+    p.H(105.9, 142.7, 248.8, "右格内 36.8", off=-40)
+    p.H(LX[0], LX[1] + CW, 248.8, "两桶 47.8", off=-14)
+    p.H(22.5, K3A, 196, "门洞 32.5", off=0, up=False)
+    p.H(K3B, 92.4, 196, "门洞 35.6", off=0, up=False)
+    p.Vd(LX[1] + CW, YF, YB, "29.6", off=-6, left=True)
+    p.H(4.5, CX, CY, "R13", off=-4, col="#7a5a2c", size=11)
+
     # ================= front section
-    s = V(o, 140, 1300, 14.0, -8, 74)
-    o.append(t(s.A(50), 1262, "② 正面剖开（坐在床上往车头看，门拿掉）", 19, bold=True))
+    s = V(o, 110, 1360, 11.0, -8, 74)
+    o.append(t(s.A(70), 1318, "② 正面剖开（坐在床上往车头看，门和挡条拿掉）", 19, bold=True))
     s.box(0, -25.5, 16, 0, "#cfcfcf", stroke="#6b6b6b")
-    s.line(16, 0, 110, 0, sw=3)
+    s.box(6.3, -1.8, 16, 0, "#d8c7a4")
+    s.text(11, -8, "K14", 9)
+    s.box(133, -25.5, 149, 0, "#cfcfcf", stroke="#6b6b6b")
+    s.line(16, 0, 133, 0, sw=3)
     s.box(4.5, -25.5, 6.3, 68.2, PLY18)
     s.box(K3A, 0, K3B, 68.2, PLY18)
     s.box(104.1, 0, 105.9, 68.2, PLY18)
-    s.box(4.5, 68.2, 110, 70, BEN)
+    s.box(142.7, -25.5, 144.5, 68.2, PLY18)
+    s.box(4.5, 68.2, 144.5, 70, BEN)
+    s.box(105.9, 0, 142.7, 1.8, PLY18)
     s.box(12.7, 55, 42.7, 70, "#b8c0c6", ["水槽 Ø30 深 15"], 11, extra='fill-opacity="0.8"')
-    # drain + trap (est)
-    s.box(26.2, 50, 29.2, 55, "#999")
-    s.box(24.2, 37, 31.2, 50, "#9e9e9e", ["存水弯", "约 13（估）"], 9)
-    s.line(31.2, 40, 36, 40, "#6d4c41", 4)
-    s.box(36, 38.5, 39, 41.5, "#455a64")
-    s.text(39.5, 43, "Y 三通 + 2 个阀", 10, "start", "#455a64")
-    s.line(37.5, 38.5, 37.5, 31.8, "#6d4c41", 4)
-    s.line(39, 40, K3A, 37, "#6d4c41", 4)
-    s.line(K3B, 37, 87, 31, "#6d4c41", 4, dash="8 4")
-    # grey 25 on tray
-    s.box(7.6, 2.0, 53.7, 3.2, TRAY, stroke="#7a5a2c")
-    s.box(8.25, 3.2, 53.05, 31.7, GREYW, ["灰水 25（躺着）", "高 28.5"], 14)
-    s.box(6.3, 1.4, 7.6, 4.4, "#777")
-    s.box(53.7, 1.4, K3A, 4.4, "#777")
-    # middle
-    s.box(57.0, 0, 86.5, CAST, TRAY, stroke="#7a5a2c")
-    s.box(57.5, CAST, 86.0, CAST + 44.8, WATER, ["清水 25", "高 44.8"], 14)
-    s.box(K3B, 50.6, 86.6, 51.8, PLY12)
-    s.text(71.7, 59, "上面放锅（高 16.4）", 11)
-    s.box(87.0, 0, 104.0, CAST, TRAY, stroke="#7a5a2c")
-    s.box(87.5, CAST, 103.5, CAST + 24, GREYW, ["灰水 11", "高 24"], 11)
-    s.box(86.6, 32.8, 104.1, 34.0, PLY12)
-    s.box(87.5, 34.0, 103.5, 58.0, WATER, ["清水 11", "高 24"], 11)
-    for (cx) in (59.5, 84, 89.5, 101.5):
-        o.append(f'<circle cx="{s.A(cx):.1f}" cy="{s.B(1.6):.1f}" r="{1.6*s.S:.1f}" fill="#555"/>')
-    s.text(71.7, 40, "灰水管在清水桶后面穿过去（虚线）", 13, "middle", "#6d4c41")
+    s.box(25.7, 42.5, 29.7, 55, "none", stroke=RED, sw=2, extra='stroke-dasharray="5 4"')
+    s.text(31, 50, "存水弯 + 接管：只有 12.5（等实测）", 11, "start", RED)
+    # sink cabinet cans
+    for i, lx in enumerate(LX):
+        s.box(lx + 0.5, 3.2, lx + CW - 0.5, CAST, TRAY, stroke="#7a5a2c")
+        for cx in (lx + 2.5, lx + CW - 2.5):
+            o.append(f'<circle cx="{s.A(cx):.1f}" cy="{s.B(1.6):.1f}" r="{1.6*s.S:.1f}" fill="#555"/>')
+        s.box(lx, CAST, lx + CW, CAST + CH, GREYW if i == 0 else WATER, ["桶 " + "AB"[i], "20L", "高 38.1"], 13)
+    # middle + right
+    s.box(57.3, 0, 57.3 + CW, CH, GREYW, ["验车时", "灰水 20L", "放地上"], 12, extra='stroke-dasharray="6 4" fill-opacity="0.7"')
+    s.box(110.0, 1.8, 110.0 + CW, 1.8 + CH, WATER, ["验车时", "清水 20L"], 12, extra='stroke-dasharray="6 4" fill-opacity="0.7"')
+    s.box(105.9, 42, 142.7, 43.2, PLY12)
+    s.text(124.3, 46, "K6 隔板 离地 42（活动）", 10)
+    s.text(124.3, 58, "上格：调料", 11)
+    s.text(92.5, 30, "锅 碗", 13)
+    # hose holes
+    for hx in (K3A, 104.1):
+        o.append(f'<circle cx="{s.A(hx + 0.9):.1f}" cy="{s.B(62):.1f}" r="{1.5*s.S:.1f}" fill="#fff" stroke="{BLUE}" stroke-width="2"/>')
+    s.text(80, 63.5, "清水管孔 Ø3（离地约 62）", 10, fill=BLUE)
+    s.line(29.7, 44, 69, 39.5, "#6d4c41", 3, dash="3 3")
+    s.text(62, 44, "灰水管（验车时）", 10, "start", "#6d4c41")
     # dims
-    s.Vd(K3A, 0, 31.7, "31.7", off=-44, left=True)
-    s.Vd(42.7, 55, 68.2, "", off=0)
-    s.Vd(12.7, 55, 70, "水槽底 55", off=-60, left=True)
-    s.Vd(86.5, 0, CAST + 44.8, f"{CAST + 44.8:.1f}", off=-8, left=True)
-    s.Vd(104.1, CAST + 24, 32.8, "管从这里进", off=0)
-    s.Vd(105.9, 0, 68.2, "台面下 68.2", off=40)
-    s.text(95.5, 61, "顶 58", 12)
-    s.text(37.5, 34.5, "管口约 34", 10, "start", "#6d4c41")
+    s.Vd(LX[1] + CW, 0, CAST + CH, f"{CAST + CH:.1f}", off=-12, left=True)
+    s.text(LX[1] + CW / 2, -3.5, "滑板 + 轮 共 4.4（估）", 10)
+    s.Vd(6.3, 0, 55, "水槽底离地 55", off=40, size=11)
+    s.Vd(29.7, CAST + CH, 55, "12.5", off=12)
+    s.Vd(57.3 + CW, 0, CH, "38.1", off=12)
+    s.Vd(144.5, 0, 68.2, "台面下 68.2", off=14, size=11)
+    s.Vd(142.7, 1.8, 42, "40.2", off=-12, left=True, size=11)
+    s.H(6.3, K3A, 0, "48.7", off=34, up=False)
+    s.H(K3B, 104.1, 0, "47.3", off=34, up=False)
+    s.H(105.9, 142.7, 0, "36.8", off=34, up=False)
+    s.H(LX[0], LX[0] + CW, 0, "23.6", off=62, up=False)
+    s.H(LX[1], LX[1] + CW, 0, "23.6", off=62, up=False)
+
     # ================= table
-    rows = [["桶", "买哪个", "尺寸（宽 × 深 × 高）", "价格", "放哪"],
-            ["清水 25", "Kiwi Self Contained 25L Campervan Water Tank", "28.5 × 29 × 44.8（站着）", "$42.99", "中间柜左，托板直着拉出"],
-            ["灰水 25", "同上，再买一个（店家写可做清水或灰水）", "躺着：44.8 × 29 × 28.5", "$42.99", "水槽柜，抽拉托板"],
-            ["清水 11", "Camping Water Jug with Tap 11L（The Warehouse 网店）", "16 × 34 × 24", "$32.39", "中间柜右，隔板上"],
-            ["灰水 11", "同上，再买一个", "16 × 34 × 24", "$32.39", "中间柜右，地上托板"]]
-    yy = table(o, 60, 2780, "四个桶（尺寸、价格都是商品网页写的）", rows, [100, 560, 260, 90, 320], 16, 34)
-    notes = ["!Kiwi Camping 没有 12 升的桶（它家只有 10、20、22 升），所以小桶用 11 升：清水 25 + 11 = 36，灰水 25 + 11 = 36，正好够 3 人。",
-             "!灰水 25 要躺着放才矮得下来；躺着以后盖子朝哪边、能不能接管子，买前要看实物（网页没写盖子位置）。",
-             "灰水桶顶必须比存水弯出口低，管子才往下流。存水弯高度是估的。",
-             "水槽柜的灰水桶用抽拉托板 + 锁定滑轨，不用轮子：柜子左边一截正对台阶坑，轮子会掉进去。",
-             "下水口下面接 Y 三通：一路进灰水 25，一路穿过 K3、走清水桶后面进灰水 11。先用灰水 25，满了关阀换另一路。",
-             "两个灰水桶都要有通气管穿地板通到车外（绿证要求）。"]
+    rows = [["桶", "放哪", "怎么放", "什么时候用"],
+            ["桶 A 20L", "水槽柜左（在下水口下面）", "滑板 + 轮子，挡条挡住", "平时"],
+            ["桶 B 20L", "水槽柜右", "滑板 + 轮子，挡条挡住", "平时"],
+            ["灰水 20L", "中间柜左", "直接放地上，不加滑板", "验车 / 3 个人"],
+            ["清水 20L", "右格（电池格）", "直接放 K7 上，从 K10 侧门进出", "验车 / 3 个人"]]
+    yy = table(o, 60, 2560, "四个桶：Rotaform Jerry Can 20L Industrial，官网 $25.69 一个（Natural 不打孔，12/6 查）", rows, [130, 330, 420, 200], 16, 34)
+    notes = ["!盖子不含，要另买（价格没查）。官网标题写 58mm 盖、正文写 63mm 口，买前问清楚。",
+             "!桶 A、B 哪个装清水哪个装灰水，等存水弯量完、看怎么好接再定。灰水桶顶要比存水弯出口低。",
+             "K3 的位置：做柜子时把两个桶放进去，比着定（图上按两桶 47.2 + 留 1.5 算）。",
+             "清水 20 + 20 = 40，灰水 20 + 20 = 40，3 个人够（各要 36）。灰水桶都要有通气管通到车外。"]
     for i, n_ in enumerate(notes):
         col = RED if n_.startswith("!") else "#1d1d1d"
-        o.append(t(60, yy + 40 + i * 32, "· " + n_.lstrip("!"), 16, "start", col))
+        o.append(t(60, yy + 38 + i * 32, "· " + n_.lstrip("!"), 16, "start", col))
     return o
 
 
