@@ -54,7 +54,7 @@ def sink():
     # sink cabinet doors
     p.box(17.7, 209.6, 36.7, 210.8, PLY12)
     p.box(36.9, 209.6, 55.9, 210.8, PLY12)
-    p.text(36.8, 199.5, "折叠门 2 × 19（合页在 K13，往左折；右片按钮锁扣 K3）", 11, fill=BLUE)
+    p.text(36.8, 199.5, "折叠门 2 × 19（合页在 K3，往右折；左片按钮锁扣 K13）", 11, fill=BLUE)
     p.box(56.1, 209.6, 74.6, 210.8, PLY12)
     p.box(74.8, 209.6, 93.3, 210.8, PLY12)
     p.text(74.6, 205.5, "折叠门 2 × 18.5", 11, fill=BLUE)
@@ -91,7 +91,7 @@ def sink():
     for pts in (((LX[1] + CW / 2, 226), (LX[1] + CW / 2, 196)), ((LX[0] + CW / 2, 233), (LX[1] + 6, 233))):
         d = " ".join(f"{'M' if i == 0 else 'L'} {p.A(a):.1f} {p.B(b):.1f}" for i, (a, b) in enumerate(pts))
         o.append(f'<path d="{d}" fill="none" stroke="#2e7d32" stroke-width="3" marker-end="url(#ah)"/>')
-    p.text(57, 190.5, "拿桶：先拆挡条，桶 B 直着拉出；再把桶 A 往右推，拉出", 11, "start", "#2e7d32")
+    p.text(57, 190.5, "拿桶：先拆挡条，桶 B 直着拉出；再把桶 A 往右推，拉出（门合页要能开到 110° 以上）", 11, "start", "#2e7d32")
     # dims
     p.H(6.3, K3A, 248.8, "水槽柜内 48.7", off=-40)
     p.H(K3B, 104.1, 248.8, "中间柜内 47.3", off=-40)
