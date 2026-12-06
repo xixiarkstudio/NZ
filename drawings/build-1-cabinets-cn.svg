@@ -10,15 +10,16 @@
 <text x="1129.6" y="1042.8" font-size="11" text-anchor="start" fill="#1d1d1d">右台阶坑</text>
 <rect x="187.2" y="224.4" width="923.8" height="310.0" fill="#efe0c4" stroke="#a08a63" stroke-width="1.3" fill-opacity="0.55"/>
 <rect x="534.4" y="274.0" width="272.8" height="210.8" fill="#cfe6f5" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="6 4"/><text x="670.8" y="376.2" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">隔墙开口 44 × 34</text><text x="670.8" y="391.2" font-size="12" text-anchor="middle" fill="#1d1d1d">通驾驶室（要不要、多大：你定）</text>
-<text x="360.8" y="360.8" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">隔墙 P1（12）</text>
-<text x="360.8" y="404.2" font-size="11" text-anchor="middle" fill="#1d1d1d">149 × 120，两边按车身现场修</text>
+<text x="373.2" y="298.8" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">隔墙 P1（12）</text>
+<text x="373.2" y="336.0" font-size="11" text-anchor="middle" fill="#1d1d1d">149 × 120，两边按车身现场修</text>
 <rect x="215.1" y="545.6" width="11.2" height="580.9" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="1071.9" y="545.6" width="11.2" height="580.9" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="491.6" y="545.6" width="11.2" height="422.8" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="832.6" y="545.6" width="11.2" height="422.8" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="215.1" y="534.4" width="868.0" height="11.2" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="327.9" y="547.4" width="168.6" height="419.1" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.85"/>
-<rect x="497.8" y="547.4" width="267.8" height="419.1" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.85"/>
+<rect x="497.8" y="547.4" width="133.3" height="419.1" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.85"/>
+<rect x="632.4" y="547.4" width="133.3" height="419.1" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.85"/>
 <rect x="838.8" y="547.4" width="243.7" height="419.1" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.85"/>
 <rect x="215.1" y="547.4" width="111.6" height="419.1" fill="#e3c9a0" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.9"/>
 <line x1="233.7" y1="966.5" x2="233.7" y2="547.4" stroke="#b8955f" stroke-width="0.8"/>
@@ -30,11 +31,19 @@
 <text x="649.1" y="1098.6" font-size="12" text-anchor="middle" fill="#7a5a2c">门都是直角。水槽柜左前角、衣柜左前角做成大弧形，弧形部分固定不开。L 台面外角 R10、内角 R6。</text>
 <text x="410.4" y="778.9" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">水槽柜</text><text x="410.4" y="795.1" font-size="13" text-anchor="middle" fill="#1d1d1d">一扇门 27.2 宽</text>
 <circle cx="341.0" cy="689.4" r="5" fill="#3a3a3a"/>
-<text x="633.6" y="778.9" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">中间柜（一扇门）</text><text x="633.6" y="795.1" font-size="13" text-anchor="middle" fill="#1d1d1d">锅 碗 电器</text>
+<text x="564.8" y="764.3" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">中间柜</text><text x="564.8" y="779.3" font-size="12" text-anchor="middle" fill="#1d1d1d">折叠门</text><text x="564.8" y="794.3" font-size="12" text-anchor="middle" fill="#1d1d1d">左片 21.5</text><text x="564.8" y="809.3" font-size="12" text-anchor="middle" fill="#1d1d1d">合页在 K3</text>
+<text x="699.3" y="764.3" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">锅 碗</text><text x="699.3" y="779.3" font-size="12" text-anchor="middle" fill="#1d1d1d">电器</text><text x="699.3" y="794.3" font-size="12" text-anchor="middle" fill="#1d1d1d">右片 21.5</text><text x="699.3" y="809.3" font-size="12" text-anchor="middle" fill="#1d1d1d">把手在右</text>
+<rect x="629.9" y="903.3" width="3.7" height="31.0" fill="#555" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="495.3" y="903.3" width="3.7" height="31.0" fill="#555" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="629.9" y="742.1" width="3.7" height="31.0" fill="#555" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="495.3" y="742.1" width="3.7" height="31.0" fill="#555" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="629.9" y="580.9" width="3.7" height="31.0" fill="#555" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="495.3" y="580.9" width="3.7" height="31.0" fill="#555" stroke="#3a3a3a" stroke-width="1.3" />
+<circle cx="752.6" cy="689.4" r="5" fill="#3a3a3a"/>
 <rect x="265.9" y="534.4" width="186.0" height="93.0" fill="#b8c0c6" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.7" stroke-dasharray="4 3"/><text x="358.9" y="584.8" font-size="11" text-anchor="middle" fill="#1d1d1d" font-weight="bold">圆水槽 Ø30 深 15（已买）</text>
-<line x1="444.5" y1="534.4" x2="444.5" y2="398.0" stroke="#1565c0" stroke-width="3" stroke-dasharray="5 3"/>
-<line x1="444.5" y1="398.0" x2="391.8" y2="398.0" stroke="#1565c0" stroke-width="3" stroke-dasharray="5 3"/>
-<text x="453.8" y="497.2" font-size="11" text-anchor="start" fill="#1565c0">水龙头（以后买）</text>
+<line x1="252.3" y1="534.4" x2="252.3" y2="398.0" stroke="#1565c0" stroke-width="3" stroke-dasharray="5 3"/>
+<line x1="252.3" y1="398.0" x2="323.6" y2="398.0" stroke="#1565c0" stroke-width="3" stroke-dasharray="5 3"/>
+<text x="261.6" y="472.4" font-size="11" text-anchor="start" fill="#1565c0">水龙头在水槽左后方</text>
 <rect x="766.9" y="957.2" width="334.8" height="11.2" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="766.9" y="534.4" width="316.2" height="11.2" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="766.9" y="545.6" width="316.2" height="421.0" fill="#f0e2c8" stroke="#3a3a3a" stroke-width="2" fill-opacity="0.92"/><text x="925.0" y="737.9" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">冰箱罩侧板 R1（坐在床上看到的是这块板）</text><text x="925.0" y="752.9" font-size="12" text-anchor="middle" fill="#1d1d1d">冰箱在它后面，门朝左（朝过道）</text><text x="925.0" y="767.9" font-size="12" text-anchor="middle" fill="#1d1d1d">冰箱最大 38 宽 × 53 深 × 53.5 高</text><text x="925.0" y="782.9" font-size="12" text-anchor="middle" fill="#1d1d1d">右格（调料、电池）：从右门开端板的门拿</text>
@@ -102,8 +111,8 @@
 <circle cx="1811.7" cy="315.5" r="93.0" fill="#b8c0c6" stroke="#3a3a3a" stroke-width="1.5"/>
 <circle cx="1811.7" cy="315.5" r="12.4" fill="#777"/>
 <text x="1811.7" y="354.6" font-size="11" text-anchor="middle" fill="#1d1d1d">圆水槽 Ø30（已买）</text>
-<circle cx="1897.3" cy="227.5" r="15.5" fill="#1565c0" stroke="#0d3c7a"/>
-<text x="1919.0" y="231.5" font-size="10" text-anchor="start" fill="#1565c0">水龙头孔 Ø3.5（估）</text>
+<circle cx="1705.1" cy="227.5" r="10.8" fill="#1565c0" stroke="#0d3c7a"/>
+<text x="1832.2" y="214.1" font-size="10" text-anchor="start" fill="#1565c0">← 水龙头孔 Ø3.5（估），中心离左墙 10.5、离隔墙 5.3</text>
 <line x1="1718.7" y1="418.4" x2="1904.7" y2="418.4" stroke="#b02a2a" stroke-width="1"/><line x1="1718.7" y1="413.4" x2="1718.7" y2="423.4" stroke="#b02a2a" stroke-width="1"/><line x1="1904.7" y1="413.4" x2="1904.7" y2="423.4" stroke="#b02a2a" stroke-width="1"/><text x="1811.7" y="434.4" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">Ø30</text>
 <line x1="1661.9" y1="194.6" x2="1661.9" y2="315.5" stroke="#b02a2a" stroke-width="1"/><line x1="1656.9" y1="194.6" x2="1666.9" y2="194.6" stroke="#b02a2a" stroke-width="1"/><line x1="1656.9" y1="315.5" x2="1666.9" y2="315.5" stroke="#b02a2a" stroke-width="1"/><text x="1654.9" y="255.1" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1654.9 255.1)">中心离隔墙 19.5</text>
 <line x1="1667.9" y1="311.5" x2="1811.7" y2="311.5" stroke="#b02a2a" stroke-width="1"/><line x1="1667.9" y1="306.5" x2="1667.9" y2="316.5" stroke="#b02a2a" stroke-width="1"/><line x1="1811.7" y1="306.5" x2="1811.7" y2="316.5" stroke="#b02a2a" stroke-width="1"/><text x="1739.8" y="305.5" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">23.2</text>
@@ -268,127 +277,134 @@
 <text x="2323.0" y="1728.4" font-size="14" text-anchor="start" fill="#1d1d1d">直角；合页在右</text>
 <rect x="1840.0" y="1737.0" width="896.0" height="27.0" fill="#fff" stroke="#bbb" stroke-width="0.8" />
 <text x="1847.0" y="1755.4" font-size="14" text-anchor="start" fill="#1d1d1d">K5b</text>
-<text x="1905.0" y="1755.4" font-size="14" text-anchor="start" fill="#1d1d1d">中间柜门</text>
+<text x="1905.0" y="1755.4" font-size="14" text-anchor="start" fill="#1d1d1d">中间柜折叠门</text>
 <text x="2055.0" y="1755.4" font-size="14" text-anchor="start" fill="#1d1d1d">12</text>
-<text x="2119.0" y="1755.4" font-size="14" text-anchor="start" fill="#1d1d1d">43.2 × 67.6</text>
-<text x="2269.0" y="1755.4" font-size="14" text-anchor="start" fill="#1d1d1d">1</text>
-<text x="2323.0" y="1755.4" font-size="14" text-anchor="start" fill="#1d1d1d">合页在左边；右边 10 被冰箱挡住，不做门</text>
+<text x="2119.0" y="1755.4" font-size="14" text-anchor="start" fill="#1d1d1d">21.5 × 67.6</text>
+<text x="2269.0" y="1755.4" font-size="14" text-anchor="start" fill="#1d1d1d">2</text>
+<text x="2323.0" y="1755.4" font-size="14" text-anchor="start" fill="#b02a2a">两片用 2 个合页连成折叠门；左片合页装在 K3 上；右片装把手和磁吸</text>
 <rect x="1840.0" y="1764.0" width="896.0" height="27.0" fill="#faf8f3" stroke="#bbb" stroke-width="0.8" />
-<text x="1847.0" y="1782.4" font-size="14" text-anchor="start" fill="#1d1d1d">K9</text>
-<text x="1905.0" y="1782.4" font-size="14" text-anchor="start" fill="#1d1d1d">右格前板（固定）</text>
-<text x="2055.0" y="1782.4" font-size="14" text-anchor="start" fill="#1d1d1d">12</text>
-<text x="2119.0" y="1782.4" font-size="14" text-anchor="start" fill="#1d1d1d">39.3 × 67.6</text>
+<text x="1847.0" y="1782.4" font-size="14" text-anchor="start" fill="#1d1d1d">K12</text>
+<text x="1905.0" y="1782.4" font-size="14" text-anchor="start" fill="#1d1d1d">门挡竖条</text>
+<text x="2055.0" y="1782.4" font-size="14" text-anchor="start" fill="#1d1d1d">18</text>
+<text x="2119.0" y="1782.4" font-size="14" text-anchor="start" fill="#1d1d1d">5 × 68.2</text>
 <text x="2269.0" y="1782.4" font-size="14" text-anchor="start" fill="#1d1d1d">1</text>
-<text x="2323.0" y="1782.4" font-size="14" text-anchor="start" fill="#1d1d1d">冰箱在它前面，不做门</text>
+<text x="2323.0" y="1782.4" font-size="14" text-anchor="start" fill="#1d1d1d">在 x 92.4–94.2，折叠门右边靠在它上面；磁吸装在这里</text>
 <rect x="1840.0" y="1791.0" width="896.0" height="27.0" fill="#fff" stroke="#bbb" stroke-width="0.8" />
-<text x="1847.0" y="1809.4" font-size="14" text-anchor="start" fill="#1d1d1d">K10</text>
-<text x="1905.0" y="1809.4" font-size="14" text-anchor="start" fill="#1d1d1d">右端板上的门</text>
+<text x="1847.0" y="1809.4" font-size="14" text-anchor="start" fill="#1d1d1d">K9</text>
+<text x="1905.0" y="1809.4" font-size="14" text-anchor="start" fill="#1d1d1d">右格前板（固定）</text>
 <text x="2055.0" y="1809.4" font-size="14" text-anchor="start" fill="#1d1d1d">12</text>
-<text x="2119.0" y="1809.4" font-size="14" text-anchor="start" fill="#1d1d1d">36 × 66</text>
+<text x="2119.0" y="1809.4" font-size="14" text-anchor="start" fill="#1d1d1d">39.3 × 67.6</text>
 <text x="2269.0" y="1809.4" font-size="14" text-anchor="start" fill="#1d1d1d">1</text>
-<text x="2323.0" y="1809.4" font-size="14" text-anchor="start" fill="#b02a2a">右端板 K2 开口 34 × 64（四边各留 2）；门盖住开口，从右门拿</text>
+<text x="2323.0" y="1809.4" font-size="14" text-anchor="start" fill="#1d1d1d">冰箱在它前面，不做门</text>
 <rect x="1840.0" y="1818.0" width="896.0" height="27.0" fill="#faf8f3" stroke="#bbb" stroke-width="0.8" />
-<text x="1847.0" y="1836.4" font-size="14" text-anchor="start" fill="#1d1d1d">W1a</text>
-<text x="1905.0" y="1836.4" font-size="14" text-anchor="start" fill="#1d1d1d">衣柜左侧板（直段）</text>
+<text x="1847.0" y="1836.4" font-size="14" text-anchor="start" fill="#1d1d1d">K10</text>
+<text x="1905.0" y="1836.4" font-size="14" text-anchor="start" fill="#1d1d1d">右端板上的门</text>
 <text x="2055.0" y="1836.4" font-size="14" text-anchor="start" fill="#1d1d1d">12</text>
-<text x="2119.0" y="1836.4" font-size="14" text-anchor="start" fill="#1d1d1d">23 × 50.8</text>
+<text x="2119.0" y="1836.4" font-size="14" text-anchor="start" fill="#1d1d1d">36 × 66</text>
 <text x="2269.0" y="1836.4" font-size="14" text-anchor="start" fill="#1d1d1d">1</text>
-<text x="2323.0" y="1836.4" font-size="14" text-anchor="start" fill="#1d1d1d">站在台面上，离左边车身 101</text>
+<text x="2323.0" y="1836.4" font-size="14" text-anchor="start" fill="#b02a2a">右端板 K2 开口 34 × 64（四边各留 2）；门盖住开口，从右门拿</text>
 <rect x="1840.0" y="1845.0" width="896.0" height="27.0" fill="#fff" stroke="#bbb" stroke-width="0.8" />
-<text x="1847.0" y="1863.4" font-size="14" text-anchor="start" fill="#1d1d1d">W1b</text>
-<text x="1905.0" y="1863.4" font-size="14" text-anchor="start" fill="#1d1d1d">衣柜右侧板</text>
+<text x="1847.0" y="1863.4" font-size="14" text-anchor="start" fill="#1d1d1d">W1a</text>
+<text x="1905.0" y="1863.4" font-size="14" text-anchor="start" fill="#1d1d1d">衣柜左侧板（直段）</text>
 <text x="2055.0" y="1863.4" font-size="14" text-anchor="start" fill="#1d1d1d">12</text>
-<text x="2119.0" y="1863.4" font-size="14" text-anchor="start" fill="#1d1d1d">38 × 50.8</text>
+<text x="2119.0" y="1863.4" font-size="14" text-anchor="start" fill="#1d1d1d">23 × 50.8</text>
 <text x="2269.0" y="1863.4" font-size="14" text-anchor="start" fill="#1d1d1d">1</text>
-<text x="2323.0" y="1863.4" font-size="14" text-anchor="start" fill="#1d1d1d">离左边车身 141</text>
+<text x="2323.0" y="1863.4" font-size="14" text-anchor="start" fill="#1d1d1d">站在台面上，离左边车身 101</text>
 <rect x="1840.0" y="1872.0" width="896.0" height="27.0" fill="#faf8f3" stroke="#bbb" stroke-width="0.8" />
-<text x="1847.0" y="1890.4" font-size="14" text-anchor="start" fill="#1d1d1d">W2</text>
-<text x="1905.0" y="1890.4" font-size="14" text-anchor="start" fill="#1d1d1d">衣柜顶板</text>
+<text x="1847.0" y="1890.4" font-size="14" text-anchor="start" fill="#1d1d1d">W1b</text>
+<text x="1905.0" y="1890.4" font-size="14" text-anchor="start" fill="#1d1d1d">衣柜右侧板</text>
 <text x="2055.0" y="1890.4" font-size="14" text-anchor="start" fill="#1d1d1d">12</text>
-<text x="2119.0" y="1890.4" font-size="14" text-anchor="start" fill="#1d1d1d">40 × 38</text>
+<text x="2119.0" y="1890.4" font-size="14" text-anchor="start" fill="#1d1d1d">38 × 50.8</text>
 <text x="2269.0" y="1890.4" font-size="14" text-anchor="start" fill="#1d1d1d">1</text>
-<text x="2323.0" y="1890.4" font-size="14" text-anchor="start" fill="#1d1d1d">左前角锯成 R15；离车顶约 3</text>
+<text x="2323.0" y="1890.4" font-size="14" text-anchor="start" fill="#1d1d1d">离左边车身 141</text>
 <rect x="1840.0" y="1899.0" width="896.0" height="27.0" fill="#fff" stroke="#bbb" stroke-width="0.8" />
-<text x="1847.0" y="1917.4" font-size="14" text-anchor="start" fill="#1d1d1d">C3</text>
-<text x="1905.0" y="1917.4" font-size="14" text-anchor="start" fill="#1d1d1d">衣柜弧形板</text>
-<text x="2055.0" y="1917.4" font-size="14" text-anchor="start" fill="#1d1d1d">5 弯曲</text>
-<text x="2119.0" y="1917.4" font-size="14" text-anchor="start" fill="#1d1d1d">30 × 50.8</text>
-<text x="2269.0" y="1917.4" font-size="14" text-anchor="start" fill="#1d1d1d">2 层</text>
-<text x="2323.0" y="1917.4" font-size="14" text-anchor="start" fill="#1d1d1d">R15，两层叠胶</text>
+<text x="1847.0" y="1917.4" font-size="14" text-anchor="start" fill="#1d1d1d">W2</text>
+<text x="1905.0" y="1917.4" font-size="14" text-anchor="start" fill="#1d1d1d">衣柜顶板</text>
+<text x="2055.0" y="1917.4" font-size="14" text-anchor="start" fill="#1d1d1d">12</text>
+<text x="2119.0" y="1917.4" font-size="14" text-anchor="start" fill="#1d1d1d">40 × 38</text>
+<text x="2269.0" y="1917.4" font-size="14" text-anchor="start" fill="#1d1d1d">1</text>
+<text x="2323.0" y="1917.4" font-size="14" text-anchor="start" fill="#1d1d1d">左前角锯成 R15；离车顶约 3</text>
 <rect x="1840.0" y="1926.0" width="896.0" height="27.0" fill="#faf8f3" stroke="#bbb" stroke-width="0.8" />
-<text x="1847.0" y="1944.4" font-size="14" text-anchor="start" fill="#1d1d1d">C4</text>
-<text x="1905.0" y="1944.4" font-size="14" text-anchor="start" fill="#1d1d1d">衣柜弧形骨架</text>
-<text x="2055.0" y="1944.4" font-size="14" text-anchor="start" fill="#1d1d1d">18</text>
-<text x="2119.0" y="1944.4" font-size="14" text-anchor="start" fill="#1d1d1d">15 × 15 四分之一圆</text>
-<text x="2269.0" y="1944.4" font-size="14" text-anchor="start" fill="#1d1d1d">2</text>
-<text x="2323.0" y="1944.4" font-size="14" text-anchor="start" fill="#1d1d1d">上下各一块（下面那块拧在台面上）</text>
+<text x="1847.0" y="1944.4" font-size="14" text-anchor="start" fill="#1d1d1d">C3</text>
+<text x="1905.0" y="1944.4" font-size="14" text-anchor="start" fill="#1d1d1d">衣柜弧形板</text>
+<text x="2055.0" y="1944.4" font-size="14" text-anchor="start" fill="#1d1d1d">5 弯曲</text>
+<text x="2119.0" y="1944.4" font-size="14" text-anchor="start" fill="#1d1d1d">30 × 50.8</text>
+<text x="2269.0" y="1944.4" font-size="14" text-anchor="start" fill="#1d1d1d">2 层</text>
+<text x="2323.0" y="1944.4" font-size="14" text-anchor="start" fill="#1d1d1d">R15，两层叠胶</text>
 <rect x="1840.0" y="1953.0" width="896.0" height="27.0" fill="#fff" stroke="#bbb" stroke-width="0.8" />
-<text x="1847.0" y="1971.4" font-size="14" text-anchor="start" fill="#1d1d1d">W3</text>
-<text x="1905.0" y="1971.4" font-size="14" text-anchor="start" fill="#1d1d1d">衣柜隔板（活动）</text>
-<text x="2055.0" y="1971.4" font-size="14" text-anchor="start" fill="#1d1d1d">12</text>
-<text x="2119.0" y="1971.4" font-size="14" text-anchor="start" fill="#1d1d1d">38.8 × 37</text>
-<text x="2269.0" y="1971.4" font-size="14" text-anchor="start" fill="#1d1d1d">1</text>
-<text x="2323.0" y="1971.4" font-size="14" text-anchor="start" fill="#1d1d1d">左前角锯成弧形；搁在木条上</text>
+<text x="1847.0" y="1971.4" font-size="14" text-anchor="start" fill="#1d1d1d">C4</text>
+<text x="1905.0" y="1971.4" font-size="14" text-anchor="start" fill="#1d1d1d">衣柜弧形骨架</text>
+<text x="2055.0" y="1971.4" font-size="14" text-anchor="start" fill="#1d1d1d">18</text>
+<text x="2119.0" y="1971.4" font-size="14" text-anchor="start" fill="#1d1d1d">15 × 15 四分之一圆</text>
+<text x="2269.0" y="1971.4" font-size="14" text-anchor="start" fill="#1d1d1d">2</text>
+<text x="2323.0" y="1971.4" font-size="14" text-anchor="start" fill="#1d1d1d">上下各一块（下面那块拧在台面上）</text>
 <rect x="1840.0" y="1980.0" width="896.0" height="27.0" fill="#faf8f3" stroke="#bbb" stroke-width="0.8" />
-<text x="1847.0" y="1998.4" font-size="14" text-anchor="start" fill="#1d1d1d">W5</text>
-<text x="1905.0" y="1998.4" font-size="14" text-anchor="start" fill="#1d1d1d">衣柜门</text>
+<text x="1847.0" y="1998.4" font-size="14" text-anchor="start" fill="#1d1d1d">W3</text>
+<text x="1905.0" y="1998.4" font-size="14" text-anchor="start" fill="#1d1d1d">衣柜隔板（活动）</text>
 <text x="2055.0" y="1998.4" font-size="14" text-anchor="start" fill="#1d1d1d">12</text>
-<text x="2119.0" y="1998.4" font-size="14" text-anchor="start" fill="#1d1d1d">24.6 × 50.3</text>
+<text x="2119.0" y="1998.4" font-size="14" text-anchor="start" fill="#1d1d1d">38.8 × 37</text>
 <text x="2269.0" y="1998.4" font-size="14" text-anchor="start" fill="#1d1d1d">1</text>
-<text x="2323.0" y="1998.4" font-size="14" text-anchor="start" fill="#1d1d1d">直角；合页在右；按压弹出锁</text>
+<text x="2323.0" y="1998.4" font-size="14" text-anchor="start" fill="#1d1d1d">左前角锯成弧形；搁在木条上</text>
 <rect x="1840.0" y="2007.0" width="896.0" height="27.0" fill="#fff" stroke="#bbb" stroke-width="0.8" />
-<text x="1847.0" y="2025.4" font-size="14" text-anchor="start" fill="#1d1d1d">K6</text>
-<text x="1905.0" y="2025.4" font-size="14" text-anchor="start" fill="#1d1d1d">隔板（活动）</text>
+<text x="1847.0" y="2025.4" font-size="14" text-anchor="start" fill="#1d1d1d">W5</text>
+<text x="1905.0" y="2025.4" font-size="14" text-anchor="start" fill="#1d1d1d">衣柜门</text>
 <text x="2055.0" y="2025.4" font-size="14" text-anchor="start" fill="#1d1d1d">12</text>
-<text x="2119.0" y="2025.4" font-size="14" text-anchor="start" fill="#1d1d1d">36.8 × 38</text>
+<text x="2119.0" y="2025.4" font-size="14" text-anchor="start" fill="#1d1d1d">24.6 × 50.3</text>
 <text x="2269.0" y="2025.4" font-size="14" text-anchor="start" fill="#1d1d1d">1</text>
-<text x="2323.0" y="2025.4" font-size="14" text-anchor="start" fill="#1d1d1d">右格，离地 35，搁在两条木条上；拿开就能够到电池</text>
+<text x="2323.0" y="2025.4" font-size="14" text-anchor="start" fill="#1d1d1d">直角；合页在右；按压弹出锁</text>
 <rect x="1840.0" y="2034.0" width="896.0" height="27.0" fill="#faf8f3" stroke="#bbb" stroke-width="0.8" />
-<text x="1847.0" y="2052.4" font-size="14" text-anchor="start" fill="#1d1d1d">K7</text>
-<text x="1905.0" y="2052.4" font-size="14" text-anchor="start" fill="#1d1d1d">右格底板</text>
-<text x="2055.0" y="2052.4" font-size="14" text-anchor="start" fill="#1d1d1d">18</text>
+<text x="1847.0" y="2052.4" font-size="14" text-anchor="start" fill="#1d1d1d">K6</text>
+<text x="1905.0" y="2052.4" font-size="14" text-anchor="start" fill="#1d1d1d">隔板（活动）</text>
+<text x="2055.0" y="2052.4" font-size="14" text-anchor="start" fill="#1d1d1d">12</text>
 <text x="2119.0" y="2052.4" font-size="14" text-anchor="start" fill="#1d1d1d">36.8 × 38</text>
 <text x="2269.0" y="2052.4" font-size="14" text-anchor="start" fill="#1d1d1d">1</text>
-<text x="2323.0" y="2052.4" font-size="14" text-anchor="start" fill="#1d1d1d">盖住台阶坑那一截，电池放在它上面</text>
+<text x="2323.0" y="2052.4" font-size="14" text-anchor="start" fill="#1d1d1d">右格，离地 35，搁在两条木条上；拿开就能够到电池</text>
 <rect x="1840.0" y="2061.0" width="896.0" height="27.0" fill="#fff" stroke="#bbb" stroke-width="0.8" />
-<text x="1847.0" y="2079.4" font-size="14" text-anchor="start" fill="#1d1d1d">P1</text>
-<text x="1905.0" y="2079.4" font-size="14" text-anchor="start" fill="#1d1d1d">隔墙</text>
-<text x="2055.0" y="2079.4" font-size="14" text-anchor="start" fill="#1d1d1d">12</text>
-<text x="2119.0" y="2079.4" font-size="14" text-anchor="start" fill="#1d1d1d">149 × 120</text>
+<text x="1847.0" y="2079.4" font-size="14" text-anchor="start" fill="#1d1d1d">K7</text>
+<text x="1905.0" y="2079.4" font-size="14" text-anchor="start" fill="#1d1d1d">右格底板</text>
+<text x="2055.0" y="2079.4" font-size="14" text-anchor="start" fill="#1d1d1d">18</text>
+<text x="2119.0" y="2079.4" font-size="14" text-anchor="start" fill="#1d1d1d">36.8 × 38</text>
 <text x="2269.0" y="2079.4" font-size="14" text-anchor="start" fill="#1d1d1d">1</text>
-<text x="2323.0" y="2079.4" font-size="14" text-anchor="start" fill="#b02a2a">两边和上边按车身现场修；开口 44 × 34</text>
+<text x="2323.0" y="2079.4" font-size="14" text-anchor="start" fill="#1d1d1d">盖住台阶坑那一截，电池放在它上面</text>
 <rect x="1840.0" y="2088.0" width="896.0" height="27.0" fill="#faf8f3" stroke="#bbb" stroke-width="0.8" />
-<text x="1847.0" y="2106.4" font-size="14" text-anchor="start" fill="#1d1d1d">R1</text>
-<text x="1905.0" y="2106.4" font-size="14" text-anchor="start" fill="#1d1d1d">冰箱罩侧板（靠床）</text>
+<text x="1847.0" y="2106.4" font-size="14" text-anchor="start" fill="#1d1d1d">P1</text>
+<text x="1905.0" y="2106.4" font-size="14" text-anchor="start" fill="#1d1d1d">隔墙</text>
 <text x="2055.0" y="2106.4" font-size="14" text-anchor="start" fill="#1d1d1d">12</text>
-<text x="2119.0" y="2106.4" font-size="14" text-anchor="start" fill="#1d1d1d">51 × 68.2</text>
+<text x="2119.0" y="2106.4" font-size="14" text-anchor="start" fill="#1d1d1d">149 × 120</text>
 <text x="2269.0" y="2106.4" font-size="14" text-anchor="start" fill="#1d1d1d">1</text>
-<text x="2323.0" y="2106.4" font-size="14" text-anchor="start" fill="#1d1d1d">好看的面板；把床垫顶回去；前上角 R5</text>
+<text x="2323.0" y="2106.4" font-size="14" text-anchor="start" fill="#b02a2a">两边和上边按车身现场修；开口 44 × 34</text>
 <rect x="1840.0" y="2115.0" width="896.0" height="27.0" fill="#fff" stroke="#bbb" stroke-width="0.8" />
-<text x="1847.0" y="2133.4" font-size="14" text-anchor="start" fill="#1d1d1d">R4</text>
-<text x="1905.0" y="2133.4" font-size="14" text-anchor="start" fill="#1d1d1d">冰箱上方前框</text>
+<text x="1847.0" y="2133.4" font-size="14" text-anchor="start" fill="#1d1d1d">R1</text>
+<text x="1905.0" y="2133.4" font-size="14" text-anchor="start" fill="#1d1d1d">冰箱罩侧板（靠床）</text>
 <text x="2055.0" y="2133.4" font-size="14" text-anchor="start" fill="#1d1d1d">12</text>
-<text x="2119.0" y="2133.4" font-size="14" text-anchor="start" fill="#1d1d1d">38.4 × 12.9</text>
+<text x="2119.0" y="2133.4" font-size="14" text-anchor="start" fill="#1d1d1d">51 × 68.2</text>
 <text x="2269.0" y="2133.4" font-size="14" text-anchor="start" fill="#1d1d1d">1</text>
-<text x="2323.0" y="2133.4" font-size="14" text-anchor="start" fill="#1d1d1d">开一排通风孔；冰箱散热靠后面和这里</text>
+<text x="2323.0" y="2133.4" font-size="14" text-anchor="start" fill="#1d1d1d">好看的面板；把床垫顶回去；前上角 R5</text>
 <rect x="1840.0" y="2142.0" width="896.0" height="27.0" fill="#faf8f3" stroke="#bbb" stroke-width="0.8" />
-<text x="1847.0" y="2160.4" font-size="14" text-anchor="start" fill="#1d1d1d">R2</text>
-<text x="1905.0" y="2160.4" font-size="14" text-anchor="start" fill="#1d1d1d">冰箱底板</text>
-<text x="2055.0" y="2160.4" font-size="14" text-anchor="start" fill="#1d1d1d">18</text>
-<text x="2119.0" y="2160.4" font-size="14" text-anchor="start" fill="#1d1d1d">54 × 38</text>
+<text x="1847.0" y="2160.4" font-size="14" text-anchor="start" fill="#1d1d1d">R4</text>
+<text x="1905.0" y="2160.4" font-size="14" text-anchor="start" fill="#1d1d1d">冰箱上方前框</text>
+<text x="2055.0" y="2160.4" font-size="14" text-anchor="start" fill="#1d1d1d">12</text>
+<text x="2119.0" y="2160.4" font-size="14" text-anchor="start" fill="#1d1d1d">38.4 × 12.9</text>
 <text x="2269.0" y="2160.4" font-size="14" text-anchor="start" fill="#1d1d1d">1</text>
-<text x="2323.0" y="2160.4" font-size="14" text-anchor="start" fill="#1d1d1d">右边 16 悬在坑上，R3 托住；冰箱用角码和绑带固定在上面</text>
+<text x="2323.0" y="2160.4" font-size="14" text-anchor="start" fill="#1d1d1d">开一排通风孔；冰箱散热靠后面和这里</text>
 <rect x="1840.0" y="2169.0" width="896.0" height="27.0" fill="#fff" stroke="#bbb" stroke-width="0.8" />
-<text x="1847.0" y="2187.4" font-size="14" text-anchor="start" fill="#1d1d1d">R3</text>
-<text x="1905.0" y="2187.4" font-size="14" text-anchor="start" fill="#1d1d1d">坑里的腿</text>
+<text x="1847.0" y="2187.4" font-size="14" text-anchor="start" fill="#1d1d1d">R2</text>
+<text x="1905.0" y="2187.4" font-size="14" text-anchor="start" fill="#1d1d1d">冰箱底板</text>
 <text x="2055.0" y="2187.4" font-size="14" text-anchor="start" fill="#1d1d1d">18</text>
-<text x="2119.0" y="2187.4" font-size="14" text-anchor="start" fill="#1d1d1d">15 × 25.5</text>
-<text x="2269.0" y="2187.4" font-size="14" text-anchor="start" fill="#1d1d1d">2</text>
-<text x="2323.0" y="2187.4" font-size="14" text-anchor="start" fill="#1d1d1d">用边角料</text>
-<text x="1840.0" y="2226.0" font-size="14" text-anchor="start" fill="#1d1d1d">· 台面只有 140 宽：因为车身在 70 高的地方只有约 140 宽，两边各缩 4.5。</text>
-<text x="1840.0" y="2254.0" font-size="14" text-anchor="start" fill="#1d1d1d">· 柜子没有底板，直接站在车的木地板上；背面就是隔墙。全部用角码固定在木地板和隔墙上，不钻车身铁皮。</text>
-<text x="1840.0" y="2282.0" font-size="14" text-anchor="start" fill="#1d1d1d">· 门都是直角。水槽柜、衣柜左前角是弧形固定板，各只开右边一扇门。弧形做法：两层 5 mm 弯曲板叠胶，钉在 18 mm 板锯的弧形骨架上。</text>
-<text x="1840.0" y="2310.0" font-size="14" text-anchor="start" fill="#1d1d1d">· 冰箱 Sphere UCF44（38 × 53 × 53.5）在原马桶凳的位置，背靠右门，门朝过道。右门不再进出。</text>
-<text x="1840.0" y="2338.0" font-size="14" text-anchor="start" fill="#b02a2a">· 冰箱最大 38 宽 × 53 深 × 53.5 高（按 UCF44 留）。以后只买比它小的。冰箱到货先比一下，R1 最后装。</text>
-<text x="1840.0" y="2366.0" font-size="14" text-anchor="start" fill="#1d1d1d">· 右格（调料、电池）被冰箱挡住，从右门打开右端板上的门 K10 拿。马桶在座位箱中格，见图 2。</text>
+<text x="2119.0" y="2187.4" font-size="14" text-anchor="start" fill="#1d1d1d">54 × 38</text>
+<text x="2269.0" y="2187.4" font-size="14" text-anchor="start" fill="#1d1d1d">1</text>
+<text x="2323.0" y="2187.4" font-size="14" text-anchor="start" fill="#1d1d1d">右边 16 悬在坑上，R3 托住；冰箱用角码和绑带固定在上面</text>
+<rect x="1840.0" y="2196.0" width="896.0" height="27.0" fill="#faf8f3" stroke="#bbb" stroke-width="0.8" />
+<text x="1847.0" y="2214.4" font-size="14" text-anchor="start" fill="#1d1d1d">R3</text>
+<text x="1905.0" y="2214.4" font-size="14" text-anchor="start" fill="#1d1d1d">坑里的腿</text>
+<text x="2055.0" y="2214.4" font-size="14" text-anchor="start" fill="#1d1d1d">18</text>
+<text x="2119.0" y="2214.4" font-size="14" text-anchor="start" fill="#1d1d1d">15 × 25.5</text>
+<text x="2269.0" y="2214.4" font-size="14" text-anchor="start" fill="#1d1d1d">2</text>
+<text x="2323.0" y="2214.4" font-size="14" text-anchor="start" fill="#1d1d1d">用边角料</text>
+<text x="1840.0" y="2253.0" font-size="14" text-anchor="start" fill="#1d1d1d">· 台面只有 140 宽：因为车身在 70 高的地方只有约 140 宽，两边各缩 4.5。</text>
+<text x="1840.0" y="2281.0" font-size="14" text-anchor="start" fill="#1d1d1d">· 柜子没有底板，直接站在车的木地板上；背面就是隔墙。全部用角码固定在木地板和隔墙上，不钻车身铁皮。</text>
+<text x="1840.0" y="2309.0" font-size="14" text-anchor="start" fill="#1d1d1d">· 门都是直角。水槽柜、衣柜左前角是弧形固定板，各只开右边一扇门。弧形做法：两层 5 mm 弯曲板叠胶，钉在 18 mm 板锯的弧形骨架上。</text>
+<text x="1840.0" y="2337.0" font-size="14" text-anchor="start" fill="#1d1d1d">· 冰箱 Sphere UCF44（38 × 53 × 53.5）在原马桶凳的位置，背靠右门，门朝过道。右门不再进出。</text>
+<text x="1840.0" y="2365.0" font-size="14" text-anchor="start" fill="#b02a2a">· 冰箱最大 38 宽 × 53 深 × 53.5 高（按 UCF44 留）。以后只买比它小的。冰箱到货先比一下，R1 最后装。</text>
+<text x="1840.0" y="2393.0" font-size="14" text-anchor="start" fill="#1d1d1d">· 右格（调料、电池）被冰箱挡住，从右门打开右端板上的门 K10 拿。马桶在座位箱中格，见图 2。</text>
 </svg>
