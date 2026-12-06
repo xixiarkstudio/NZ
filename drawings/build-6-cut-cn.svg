@@ -144,13 +144,13 @@
 <text x="1290.0" y="1814.0" font-size="18" text-anchor="start" fill="#1d1d1d" font-weight="bold">相思木 1200 × 600 × 18</text>
 <rect x="1290.0" y="1830.0" width="516.0" height="258.0" fill="#f1f1ee" stroke="#6b6b6b" stroke-width="2" />
 <text x="1797.4" y="2075.1" font-size="11" text-anchor="end" fill="#777">灰色 = 余料</text>
-<rect x="1290.0" y="1830.0" width="356.9" height="227.9" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" />
-<text x="1468.5" y="1940.4" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">R1</text><text x="1468.5" y="1956.7" font-size="13" text-anchor="middle" fill="#1d1d1d">83 × 53</text>
+<rect x="1290.0" y="1830.0" width="356.9" height="245.1" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="1468.5" y="1949.0" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">R1</text><text x="1468.5" y="1965.3" font-size="13" text-anchor="middle" fill="#1d1d1d">83 × 57</text>
 <rect x="1648.6" y="1830.0" width="156.9" height="193.5" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" />
 <text x="1727.1" y="1923.2" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">K4（自己锯到 45）</text><text x="1727.1" y="1939.5" font-size="13" text-anchor="middle" fill="#1d1d1d">36.5 × 45</text>
 <line x1="1290.0" y1="2110.0" x2="1806.0" y2="2110.0" stroke="#b02a2a" stroke-width="1"/><line x1="1290.0" y1="2105.0" x2="1290.0" y2="2115.0" stroke="#b02a2a" stroke-width="1"/><line x1="1806.0" y1="2105.0" x2="1806.0" y2="2115.0" stroke="#b02a2a" stroke-width="1"/><text x="1548.0" y="2126.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">120</text>
 <line x1="1278.0" y1="1830.0" x2="1278.0" y2="2088.0" stroke="#b02a2a" stroke-width="1"/><line x1="1273.0" y1="1830.0" x2="1283.0" y2="1830.0" stroke="#b02a2a" stroke-width="1"/><line x1="1273.0" y1="2088.0" x2="1283.0" y2="2088.0" stroke="#b02a2a" stroke-width="1"/><text x="1271.0" y="1959.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1271.0 1959.0)">60</text>
-<text x="1290.0" y="2150.0" font-size="14" text-anchor="start" fill="#1d1d1d">① 横裁 83 → 顺裁 53 → R1</text>
+<text x="1290.0" y="2150.0" font-size="14" text-anchor="start" fill="#1d1d1d">① 横裁 83 → 顺裁 57 → R1</text>
 <text x="1290.0" y="2174.0" font-size="14" text-anchor="start" fill="#1d1d1d">② 剩下那块约 36.6 × 60：店里肯的话裁成 36.5 × 45 → 翻板桌 K4</text>
 <text x="110.0" y="2290.0" font-size="18" text-anchor="start" fill="#1d1d1d" font-weight="bold">自己要锯的（曲线锯）：店里只裁直线，下面这些要自己来</text>
 <rect x="110.0" y="2304.0" width="1220.0" height="27.0" fill="#f1ede4" stroke="#bbb" stroke-width="0.8" />
@@ -191,8 +191,8 @@
 <rect x="110.0" y="2493.0" width="1220.0" height="27.0" fill="#fff" stroke="#bbb" stroke-width="0.8" />
 <text x="117.0" y="2511.4" font-size="14" text-anchor="start" fill="#1d1d1d">7</text>
 <text x="167.0" y="2511.4" font-size="14" text-anchor="start" fill="#1d1d1d">R1</text>
-<text x="317.0" y="2511.4" font-size="14" text-anchor="start" fill="#1d1d1d">上边波浪（80–83）</text>
-<text x="577.0" y="2511.4" font-size="14" text-anchor="start" fill="#1d1d1d">画好波浪线再锯；锯完砂纸磨顺</text>
+<text x="317.0" y="2511.4" font-size="14" text-anchor="start" fill="#1d1d1d">上边一道大弧</text>
+<text x="577.0" y="2511.4" font-size="14" text-anchor="start" fill="#1d1d1d">在板背面中线上、离下边 21.5 处钉一颗小钉，拴 61.5 长的绳子画弧；两头高 76、中间 83；锯完磨顺</text>
 <rect x="110.0" y="2520.0" width="1220.0" height="27.0" fill="#faf8f3" stroke="#bbb" stroke-width="0.8" />
 <text x="117.0" y="2538.4" font-size="14" text-anchor="start" fill="#1d1d1d">8</text>
 <text x="167.0" y="2538.4" font-size="14" text-anchor="start" fill="#1d1d1d">F1 翻板</text>
