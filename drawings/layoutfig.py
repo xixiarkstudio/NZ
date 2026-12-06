@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Figure 8: each cabinet outside / inside, and the whole partition board. cm. Numbers come from final1.py."""
 import os, math
-from final1 import V, head, table, poly, t, RED, BLUE, PLY18, PLY12, BEN, GREY, OUT
+from final1 import r1_pts, V, head, table, poly, t, RED, BLUE, PLY18, PLY12, BEN, GREY, OUT
 
 S = 5.4
 TOP = 138
@@ -82,7 +82,7 @@ def mid_cab(o, ox, oy):
     v.box(56.1, 0.8, 74.6, 72.1, PLY12, ["左片", "18.5 × 71.3"], 11)
     v.box(74.8, 0.8, 93.3, 72.1, PLY12, ["右片", "18.5 × 71.3"], 11)
     v.box(55, 72.4, 105.9, 75, BEN)
-    v.box(87.5, 0.3, 105.9, 76, "#f0e2c8", extra='fill-opacity="0.9"')
+    o.append(poly([(v.A(x_), v.B(z_)) for x_, z_ in r1_pts() if x_ <= 105.9] + [(v.A(105.9), v.B(0.3))], "#f0e2c8", extra='fill-opacity="0.9"'))
     v.text(97, 40, "冰箱罩 R1 在前面（靠床那头）", 10, rot=-90)
     for z in (8, 34, 60):
         v.box(74.4, z - 2.5, 75, z + 2.5, "#555")
@@ -193,22 +193,27 @@ def fridge(o, ox, oy):
     v.Vd(169.4, 0, 83, "R1 高 83", off=-14, left=True)
     v.Vd(169.4, 0, 55.3, "55.3", off=-48, left=True, size=11)
     # R1 from the bed
-    w = V(o, ox + 370, oy, S, 88, TOP)
-    ttl(o, w, 118, "冰箱罩 R1（从床上看）", "18 相思木，上边一道大弧")
-    w.line(88, 0, 150, 0, sw=3)
-    o.append(poly([(w.A(87.5), w.B(0.3))] + [(w.A(87.5 + k * 0.5), w.B(21.5 + math.sqrt(61.5 ** 2 - (87.5 + k * 0.5 - 116) ** 2))) for k in range(115)]
-                  + [(w.A(144.5), w.B(0.3))], BEN, stroke="#3a3a3a", sw=2))
-    w.box(93.5, 1.8, 144.5, 55.3, "none", None, 11, stroke="#555", extra='stroke-dasharray="5 4"')
+    w = V(o, ox + 395, oy, S, 85, TOP)
+    ttl(o, w, 116, "冰箱罩 R1（从床上看）", "18 相思木；上边和左边是大波浪；方格每格 5")
+    w.line(85, 0, 147, 0, sw=3)
+    o.append(poly([(w.A(x_), w.B(z_)) for x_, z_ in r1_pts()], BEN, stroke="#3a3a3a", sw=2.5))
+    for k in range(12):
+        gx = 87.5 + 5 * k
+        w.line(gx, 0, gx, 85, "#ffffff", 0.8)
+        if k % 2 == 0:
+            w.text(gx, 87, str(5 * k), 10, fill="#555")
+    for k in range(18):
+        w.line(87.5, 5 * k, 144.5, 5 * k, "#ffffff", 0.8)
+        if k % 2 == 0:
+            w.text(146, 5 * k, str(5 * k), 10, "start", "#555", dy=4)
+    w.box(87.5, 0, 144.5, 83, "none", stroke="#555", extra='stroke-dasharray="6 4"')
+    w.text(119, 30, "店里裁的方板 57 × 83", 11, fill="#fff")
     w.line(91.5, 75, 144.5, 75, "#7a5a2c", 1.5, dash="6 4")
-    w.text(118, 77, "台面高 75", 10, fill="#7a5a2c")
-    w.H(87.5, 144.5, 0, "57", off=16, up=False)
-    w.Vd(87.5, 0, 76, "两头高 76", off=-14, left=True)
-    w.text(119, 46, "冰箱在后面（最大 53 深 × 53.5 高）", 11)
-    w.Vd(116, 21.5, 83, "半径 61.5", off=0, size=11)
-    w.H(87.5, 116, 21.5, "圆心：离左边 28.5、离下边 21.5", off=14, up=False, size=11)
-    w.text(116, 86, "中间最高 83", 11, fill=RED)
-    o.append(f'<circle cx="{w.A(116):.1f}" cy="{w.B(21.5):.1f}" r="5" fill="{RED}"/>')
-
+    w.text(120, 72, "台面高 75", 10, fill="#3a2a10")
+    w.H(87.5, 144.5, 0, "板宽 57", off=34, up=False)
+    w.H(91.5, 144.5, 0, "下半截 53", off=14, up=False, size=11)
+    w.text(116, 60, "← 左边这里鼓出 4", 11, fill="#fff")
+    w.text(116, 50, "板高 83", 11, fill="#fff")
 
 def partition(o, ox, oy):
     SP = 6.6
@@ -268,9 +273,9 @@ def fig():
     mid_cab(o, 880, y1)
     right_cab(o, 1660, y1)
     y2 = 1190
-    o.append(f'<rect x="40" y="{y2 - 44}" width="760" height="990" fill="#fbfaf6" stroke="#c9c2b2"/>')
+    o.append(f'<rect x="40" y="{y2 - 44}" width="780" height="990" fill="#fbfaf6" stroke="#c9c2b2"/>')
     o.append(t(54, y2 - 16, "D 冰箱位（右门口，贴床脚）", 20, "start", bold=True))
-    fridge(o, 100, y2)
+    fridge(o, 60, y2)
     o.append(f'<rect x="830" y="{y2 - 44}" width="1150" height="1060" fill="#fbfaf6" stroke="#c9c2b2"/>')
     partition(o, 900, y2 + 20)
     rows = [["柜子", "外面（宽 × 深 × 高）", "里面净尺寸", "门", "放什么"],
@@ -278,7 +283,7 @@ def fig():
             ["B 中间柜", "50.9 × 39 × 75", "47.3 × 38 × 72.4", "折叠门 2 片 18.5 × 71.3；门洞 35.6", "!锅碗；没有隔板"],
             ["C 右格", "39.5 × 39 × 75", "36.8 × 38；下 40.2 高，上 29.2 高", "!只能从右门开 K10（36 × 66）", "电池；上格"],
             ["C 衣柜", "40 × 38 × 47", "37.6 × 38；下 20.4 高，上 24.2 高", "一扇门 39.6 × 45.3，合页在右", "叠好的衣服"],
-            ["D 冰箱位", "R1 57 × 83", "冰箱最大 38 宽 × 53 深 × 53.5 高", "冰箱自己的门，朝过道", "冰箱（以后买）"]]
+            ["D 冰箱位", "R1 57 × 83（波浪边）", "冰箱最大 38 宽 × 53 深 × 53.5 高", "冰箱自己的门，朝过道", "冰箱（以后买）"]]
     ny = table(o, 2040, y2 - 10, "各柜尺寸一览", rows, [100, 170, 250, 250, 130], 13, 30) + 34
     for i, s in enumerate(["要你确认的：",
                            "① B 中间柜里面现在是空的，没有隔板。要不要加一层？",
