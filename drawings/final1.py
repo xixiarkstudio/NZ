@@ -244,7 +244,7 @@ def cabinets():
     p.box(144.5, 212.8, 146.5, 246.8, "#c0392b", extra='fill-opacity="0.6"')
     p.text(143, 243, "端板开门 K10 →", 11, "end", RED)
     # fridge
-    p.box(91.5, 169.4, 144.5, 171.2, BEN, ["R1（高出台面 10）"], 9)
+    p.box(91.5, 169.4, 144.5, 171.2, BEN, ["R1（高出台面 8）"], 9)
     p.box(93.5, 171.2, 147.5, 209.2, PLY18, extra='fill-opacity="0.5"')
     p.box(93.5, 171.2, 146.5, 209.2, "#dfe6ea", ["冰箱（在台面下面）", "最大 53 × 38", "门 →（朝左开）"], 12, sw=2, extra='fill-opacity="0.8"')
     o.append(f'<path d="M {p.A(93.5):.1f} {p.B(171.2):.1f} A {38*p.S:.1f} {38*p.S:.1f} 0 0 0 {p.A(55.5):.1f} {p.B(209.2):.1f}" fill="none" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="5 4"/>')
