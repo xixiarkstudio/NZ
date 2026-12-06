@@ -7,7 +7,7 @@ from cutplan import S18A, S18B, S12A, S12B, A26, A18, check
 HERE = os.path.dirname(os.path.abspath(__file__))
 SHOP = os.path.join(HERE, "..", "shopping")
 EN = {"头托板（长度以后定）": "STRIP - leave whole", "P1 隔墙": "P1", "K1 台面长段": "K1-A", "K1 转角段": "K1-B",
-      "S1 底板条": "S1", "S1 挡条": "S1", "K4（自己锯到 45）": "K4"}
+      "S1 底板条": "S1", "S1 挡条": "S1", "K4（自己锯到 45）": "K4", "T3 条": "T3 strip"}
 SHEETS = [("18 mm sheet 1", "Tigerply 18 mm, 2400 x 1200", S18A, 240, 120, "#d9b98a"),
           ("18 mm sheet 2", "Tigerply 18 mm, 2400 x 1200", S18B, 240, 120, "#d9b98a"),
           ("12 mm sheet 1", "Tigerply 12 mm, 2400 x 1200", S12A, 240, 120, "#efe0c4"),
