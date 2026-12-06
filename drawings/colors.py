@@ -1,91 +1,146 @@
 #!/usr/bin/env python3
-"""Figure 5: two colour schemes (cabinet front + seat front). Colours are design intent, not paint codes."""
+"""Figure 5: colour schemes. Each card: cabinet wall (seen from the bed) + seat (seen from the aisle) + swatches.
+Colours are design intent only, not paint codes."""
 import os
-from final1 import V, head, t, mt, r, ln, RED, OUT
-
-LOCK = "#c9a227"
-
-
-def ellipse(v, cx, cy, rx, ry, fill, stroke="#3a3a3a", sw=2):
-    return f'<ellipse cx="{v.A(cx):.1f}" cy="{v.B(cy):.1f}" rx="{rx*v.S:.1f}" ry="{ry*v.S:.1f}" fill="{fill}" stroke="{stroke}" stroke-width="{sw}"/>'
+from front2 import FONT
+OUT = os.path.dirname(os.path.abspath(__file__))
 
 
-def curve_panel(v, a0, a1, b0, b1, fill, n=5):
-    v.box(a0, b0, a1, b1, fill, stroke="#3a3a3a")
-    for k in range(1, n):
-        v.line(a0 + (a1 - a0) * k / n, b0, a0 + (a1 - a0) * k / n, b1, "#00000022", 1)
+def T(x, y, s, size=14, anchor="middle", fill="#2a2a2a", bold=False):
+    w = ' font-weight="700"' if bold else ""
+    return f'<text x="{x:.1f}" y="{y:.1f}" font-size="{size}" text-anchor="{anchor}" fill="{fill}"{w}>{s}</text>'
 
 
-def lock(o, v, a, b):
-    o.append(f'<circle cx="{v.A(a):.1f}" cy="{v.B(b):.1f}" r="{1.3*v.S:.1f}" fill="{LOCK}" stroke="#3a3a3a" stroke-width="1.2"/>')
-
-
-def scheme(o, x0, title, c):
-    S = 6.0
-    o.append(t(x0 + 470, 130, title, 24, bold=True))
-    # ---- cabinet front
-    v = V(o, x0 + 20, 170, S, -4, 132)
-    o.append(f'<polygon points="{v.A(0)},{v.B(0)} {v.A(4.5)},{v.B(70)} {v.A(7.5)},{v.B(125)} {v.A(74.5)},{v.B(130)} {v.A(141.5)},{v.B(125)} {v.A(144.5)},{v.B(70)} {v.A(149)},{v.B(0)}" fill="{c["wall"]}" stroke="#6b6b6b" stroke-width="2"/>')
-    v.box(4.5, 70, 144.5, 120, c["part"], stroke="#8a7a60")
-    o.append(ellipse(v, 78, 91, 22, 13, "#1d2733", c["trim"], 6))
+def card(o, cx, cy, c, uid):
+    W, H = 1000, 1340
+    o.append(f'<rect x="{cx}" y="{cy}" width="{W}" height="{H}" rx="28" fill="#fffdf9" filter="url(#card)"/>')
+    o.append(T(cx + 40, cy + 58, c["name"], 30, "start", "#2a2a2a", True))
+    o.append(T(cx + 40, cy + 92, c["mood"], 17, "start", "#7a7068"))
+    # wood grain pattern
+    for key in ("wood", "top", "curve"):
+        col = c[key]
+        if col.startswith("#") and c.get(key + "_grain", key != "curve" or c["curve_is_wood"]):
+            o.append(f'<pattern id="g{key}{uid}" width="60" height="9" patternUnits="userSpaceOnUse">'
+                     f'<rect width="60" height="9" fill="{col}"/><path d="M0 3 Q15 1 30 3 T60 3" stroke="#00000014" fill="none"/>'
+                     f'<path d="M0 7 Q20 8 40 6 T60 7" stroke="#ffffff22" fill="none"/></pattern>')
+    def F(key):
+        if key in ("wood", "top") or (key == "curve" and c["curve_is_wood"]):
+            return f"url(#g{key}{uid})"
+        return c[key]
+    S, ox, oy = 5.0, cx + 127, cy + 130
+    X = lambda a: ox + a * S
+    Z = lambda b: oy + (130 - b) * S
+    def R(a0, b0, a1, b1, fill, rx=0, stroke="#00000030", sw=1.2, extra=""):
+        o.append(f'<rect x="{X(a0):.1f}" y="{Z(b1):.1f}" width="{(a1-a0)*S:.1f}" height="{(b1-b0)*S:.1f}" rx="{rx}" fill="{fill}" stroke="{stroke}" stroke-width="{sw}" {extra}/>')
+    # van shell + wall
+    o.append(f'<polygon points="{X(0)},{Z(0)} {X(4.5)},{Z(70)} {X(7.5)},{Z(125)} {X(74.5)},{Z(130)} {X(141.5)},{Z(125)} {X(144.5)},{Z(70)} {X(149)},{Z(0)}" fill="{c["shell"]}"/>')
+    R(4.5, 70, 144.5, 120, c["part"], stroke="none")
+    # oval opening
+    o.append(f'<ellipse cx="{X(78):.1f}" cy="{Z(91):.1f}" rx="{22*S:.1f}" ry="{13*S:.1f}" fill="#33404d" stroke="{c["trim"]}" stroke-width="9"/>')
+    o.append(f'<ellipse cx="{X(78):.1f}" cy="{Z(93):.1f}" rx="{17*S:.1f}" ry="{8*S:.1f}" fill="#ffffff10"/>')
     # spice rack
-    v.box(7.5, 106, 101, 107.2, c["wood"])
-    v.box(7.5, 107.2, 101, 111.2, c["rack"])
+    R(7.5, 106, 101, 107.2, F("wood"), stroke="none")
+    jar = c["jars"]
     for k in range(16):
-        cx = 10.5 + k * 5.6
-        v.box(cx - 2.3, 111.2, cx + 2.3, 117.5, c["jar"], stroke="#555", sw=0.8)
+        a = 10.5 + k * 5.6
+        R(a - 2.2, 107.2, a + 2.2, 116.5, "#ffffffaa", rx=4, stroke="#0000002a")
+        R(a - 2.2, 107.2, a + 2.2, 112, jar[k % len(jar)], rx=3, stroke="none")
+        R(a - 2.3, 116.5, a + 2.3, 118, c["lid"], rx=2, stroke="none")
+    R(7.5, 107.2, 101, 110.6, c["rail"], rx=3, stroke="#00000025")
     # wardrobe
-    curve_panel(v, 101, 114, 70, 122, c["curve"])
-    v.box(114.2, 70, 141, 122, c["door2"], stroke="#3a3a3a")
-    v.box(101, 120.8, 141, 122, c["wood"])
-    lock(o, v, 116.5, 95.5)
-    # counter
-    v.box(4.5, 68.2, 144.5, 70.6, c["top"])
-    # lower cabinets
-    curve_panel(v, 4.5, 17.5, 0, 68.2, c["curve"])
+    o.append(f'<path d="M {X(101)} {Z(70)} L {X(101)} {Z(122)} L {X(114)} {Z(122)} L {X(114)} {Z(70)} Z" fill="{F("curve")}" stroke="#00000030"/>')
+    o.append(f'<rect x="{X(101):.1f}" y="{Z(122):.1f}" width="{13*S:.1f}" height="{52*S:.1f}" fill="url(#shadeL{uid})"/>')
+    R(114.2, 70.3, 141, 121.7, c["door2"], rx=3)
+    R(101, 121, 141, 122.4, F("wood"), stroke="none")
+    # counter + lower cabinets
+    R(4.5, 0, 144.5, 68.2, c["door"], stroke="none")
+    o.append(f'<path d="M {X(4.5)} {Z(0)} L {X(4.5)} {Z(68.2)} L {X(17.5)} {Z(68.2)} L {X(17.5)} {Z(0)} Z" fill="{F("curve")}" stroke="#00000030"/>')
+    o.append(f'<rect x="{X(4.5):.1f}" y="{Z(68.2):.1f}" width="{13*S:.1f}" height="{68.2*S:.1f}" fill="url(#shadeL{uid})"/>')
     for a0, a1 in ((17.7, 36.7), (36.9, 55.9), (56.1, 74.6), (74.8, 93.3)):
-        v.box(a0, 0.3, a1, 67.9, c["door"], stroke="#3a3a3a")
-    v.box(93.5, 0, 144.5, 68.2, c["fridge"], stroke="#3a3a3a")
-    lock(o, v, 20.0, 55)
-    lock(o, v, 91.2, 55)
-    v.box(0, -2, 149, 0, c["floor"], stroke="none")
-    # ---- seat front (from the aisle)
-    s = V(o, x0 + 20, 1060, S, -4, 46)
-    o.append(t(x0 + 470, 1035, "座位（从过道看）", 18, bold=True))
-    s.box(0, 0, 149, 34.3, c["seatbox"], stroke="#3a3a3a")
+        R(a0, 1.5, a1, 67.6, c["door"], rx=3, stroke="#00000035")
+        R(a0 + 0.6, 66.2, a1 - 0.6, 67.2, "#ffffff22", rx=2, stroke="none")
+    R(93.5, 1.5, 144.5, 67.6, c["fridge"], rx=10, stroke="#00000035")
+    R(4.5, 68.2, 144.5, 70.6, F("top"), rx=2, stroke="#00000030")
+    R(4.5, -1.5, 144.5, 1.5, c["kick"], stroke="none")
+    for (a, b) in ((20, 55), (91.2, 55), (116.5, 95.5)):
+        o.append(f'<circle cx="{X(a):.1f}" cy="{Z(b):.1f}" r="7" fill="{c["metal"]}" stroke="#00000055"/>')
+    # sink + tap
+    o.append(f'<rect x="{X(12.7):.1f}" y="{Z(71.5):.1f}" width="{30*S:.1f}" height="{1.5*S:.1f}" rx="3" fill="#c9cdd1"/>')
+    o.append(f'<path d="M {X(10.5)} {Z(70.6)} L {X(10.5)} {Z(83)} Q {X(10.5)} {Z(86)} {X(14)} {Z(86)} L {X(19)} {Z(86)}" stroke="#8c9399" stroke-width="5" fill="none" stroke-linecap="round"/>')
+    # floor
+    o.append(f'<rect x="{X(-6)}" y="{Z(-1.5)}" width="{161*S}" height="10" fill="{c["floor"]}" rx="4"/>')
+    o.append(T(X(74.5), Z(-1.5) + 40, "橱柜这面墙（坐在床上看）", 15, fill="#7a7068"))
+    # ---- seat from the aisle: fridge side on the left, left door on the right
+    sy = cy + 1085
+    SX = lambda a: cx + 127 + (149 - a) * S
+    SZ = lambda b: sy - b * S
+    o.append(f'<rect x="{SX(149):.1f}" y="{SZ(34.3):.1f}" width="{149*S:.1f}" height="{34.3*S:.1f}" fill="{c["seatbox"]}" stroke="#00000030"/>')
     for a in (0.5, 45.9, 93.7, 146.7):
-        s.box(a, 0, a + 1.8, 32.5, c["wood"], stroke="#3a3a3a", sw=0.8)
-    s.box(0, 32.5, 149, 34.3, c["wood"], stroke="#3a3a3a")
-    for (a0, a1, col, who) in ((0, 47.3, c["li"], "Li"), (47.3, 94.6, c["qq"], "QQ"), (94.6, 149, c["kid"], "小珵")):
-        o.append(f'<rect x="{s.A(a0)+2:.1f}" y="{s.B(39.3):.1f}" width="{(a1-a0)*S-4:.1f}" height="{5*S:.1f}" rx="14" fill="{col}" stroke="#3a3a3a" stroke-width="1.5"/>')
-        o.append(t(s.A((a0 + a1) / 2), s.B(36.2) + 6, who, 17, fill="#fff" if col in ("#26262a", "#5b3a73") else "#1d1d1d", bold=True))
-    s.box(0, -2, 149, 0, c["floor"], stroke="none")
-    # ---- swatches
-    y = 1420
-    for i, (k, name) in enumerate(c["legend"]):
-        o.append(r(x0 + 30 + (i % 2) * 470, y + (i // 2) * 46, 36, 30, c[k], stroke="#555", sw=1))
-        o.append(t(x0 + 78 + (i % 2) * 470, y + 21 + (i // 2) * 46, name, 15, "start"))
+        o.append(f'<rect x="{SX(a+1.8):.1f}" y="{SZ(32.5):.1f}" width="{1.8*S:.1f}" height="{32.5*S:.1f}" fill="#00000022"/>')
+    o.append(f'<rect x="{SX(149):.1f}" y="{SZ(34.3):.1f}" width="{149*S:.1f}" height="{1.8*S:.1f}" fill="{F("wood")}"/>')
+    for (a0, a1, col, who) in ((94.6, 149, c["kid"], "小珵"), (47.3, 94.6, c["qq"], "QQ"), (0, 47.3, c["li"], "Li")):
+        x0 = SX(a1) + 3
+        w = (a1 - a0) * S - 6
+        o.append(f'<rect x="{x0:.1f}" y="{SZ(40.5):.1f}" width="{w:.1f}" height="{6.2*S:.1f}" rx="16" fill="{col}"/>')
+        o.append(f'<rect x="{x0:.1f}" y="{SZ(40.5):.1f}" width="{w:.1f}" height="{6.2*S:.1f}" rx="16" fill="url(#cush{uid})"/>')
+        o.append(f'<line x1="{x0+14:.1f}" y1="{SZ(37.4):.1f}" x2="{x0+w-14:.1f}" y2="{SZ(37.4):.1f}" stroke="#ffffff30" stroke-width="2" stroke-dasharray="6 5"/>')
+        o.append(T(x0 + w / 2, SZ(50), who, 16, fill="#5a524b", bold=True))
+    o.append(f'<rect x="{SX(155)}" y="{SZ(0)}" width="{161*S}" height="10" fill="{c["floor"]}" rx="4"/>')
+    o.append(T(SX(74.5), SZ(0) + 38, "座位（站在过道往车尾看：左边是冰箱那头，右边是左门）", 15, fill="#7a7068"))
+    # swatches
+    yy = cy + 1190
+    for i, (key, label) in enumerate(c["swatch"]):
+        xx = cx + 40 + (i % 4) * 235
+        y2 = yy + (i // 4) * 56
+        fill = c[key]
+        o.append(f'<rect x="{xx}" y="{y2}" width="40" height="40" rx="10" fill="{fill}" stroke="#00000025"/>')
+        o.append(T(xx + 52, y2 + 26, label, 15, "start"))
 
 
-A = dict(wall="#f4efe6", part="#f2e6d3", trim="#c8a477", wood="#d9b98a", rack="#c8a477", jar="#e8e1f0",
-         curve="#d9b98a", door="#6b4a80", door2="#9c82b3", top="#b8865a", fridge="#6b4a80", floor="#888",
-         seatbox="#d9b98a", li="#26262a", qq="#5b3a73", kid="#e7782f",
-         legend=[("door", "柜门、冰箱罩：深紫（茄子紫）"), ("door2", "衣柜门：浅紫（丁香紫）"),
-                 ("curve", "弧形板、柜体：桦木原色 + 哑光清漆"), ("top", "台面：深一点的木色（油 / 清漆多刷几层）"),
-                 ("part", "隔墙：暖米白"), ("li", "Li 坐垫：黑"), ("qq", "QQ 坐垫：紫"), ("kid", "小珵 坐垫：橙")])
-B = dict(wall="#f4efe6", part="#f5f0e8", trim="#e7782f", wood="#d9b98a", rack="#26262a", jar="#f3e3d3",
-         curve="#e7782f", door="#2f2f33", door2="#2f2f33", top="#c99a62", fridge="#2f2f33", floor="#888",
-         seatbox="#2f2f33", li="#26262a", qq="#e59bb5", kid="#e7782f",
-         legend=[("door", "柜门、冰箱罩：哑光炭黑"), ("curve", "弧形板 + 椭圆口边：橙"),
-                 ("top", "台面、柜体：桦木原色 + 清漆"), ("part", "隔墙：暖白"),
-                 ("rack", "调料架：黑"), ("li", "Li 坐垫：黑"), ("qq", "QQ 坐垫：粉"), ("kid", "小珵 坐垫：橙")])
+SCHEMES = [
+    dict(name="A · 薰衣草原木", mood="温馨、柔和：浅紫柜门 + 原木弧形，晚上开暖光最好看",
+         shell="#efe7dc", part="#f7f0e6", trim="#c79b6b", door="#b8a2cf", door2="#d5c6e3", fridge="#b8a2cf",
+         wood="#d8b483", top="#c3925f", curve="#d8b483", curve_is_wood=True, rail="#c3925f", lid="#7d6a92",
+         jars=["#e9d8a6", "#c97b4a", "#8fa36a", "#b94e3f"], metal="#c9a227", kick="#8d7a95", floor="#9a8f86",
+         seatbox="#d8b483", li="#2b2a2e", qq="#6d4a8c", kid="#e8823a",
+         swatch=[("door", "柜门 浅紫"), ("door2", "衣柜门 更浅紫"), ("curve", "弧形 原木"), ("top", "台面 深原木"),
+                 ("part", "隔墙 奶油白"), ("li", "Li 黑"), ("qq", "QQ 紫"), ("kid", "小珵 橙")]),
+    dict(name="B · 李子 + 南瓜", mood="特别、有个性：深李子紫柜门，橙色弧形和椭圆口当亮点",
+         shell="#efe7dc", part="#f6efe4", trim="#e8823a", door="#5b3550", door2="#5b3550", fridge="#5b3550",
+         wood="#c9955c", top="#a86f3d", curve="#e8823a", curve_is_wood=False, rail="#5b3550", lid="#e8823a",
+         jars=["#f1d9a8", "#d98a54", "#9fb07a", "#c45a46"], metal="#d4b25a", kick="#3d2437", floor="#8f857c",
+         seatbox="#5b3550", li="#2b2a2e", qq="#9c6bc0", kid="#e8823a",
+         swatch=[("door", "柜门 李子紫"), ("curve", "弧形 南瓜橙"), ("top", "台面 胡桃木色"), ("part", "隔墙 暖白"),
+                 ("metal", "锁 香槟金"), ("li", "Li 黑"), ("qq", "QQ 亮紫"), ("kid", "小珵 橙")]),
+    dict(name="C · 黑 + 原木 + 金", mood="酷、耐脏：哑光黑柜门 + 原木弧形，Li 会喜欢",
+         shell="#ece6dd", part="#f4efe8", trim="#d8b483", door="#26262a", door2="#26262a", fridge="#26262a",
+         wood="#d8b483", top="#d8b483", curve="#d8b483", curve_is_wood=True, rail="#26262a", lid="#26262a",
+         jars=["#f0e2c0", "#cc7a3e", "#93a86c", "#a8443a"], metal="#c9a227", kick="#111", floor="#8a827a",
+         seatbox="#d8b483", li="#2b2a2e", qq="#e7a1b8", kid="#e8823a",
+         swatch=[("door", "柜门 哑光黑"), ("curve", "弧形 原木"), ("part", "隔墙 暖白"), ("metal", "锁 黄铜"),
+                 ("rail", "调料架 黑"), ("li", "Li 黑"), ("qq", "QQ 粉"), ("kid", "小珵 橙")]),
+    dict(name="D · 奶油 + 紫边", mood="明亮、显大：奶油白柜门，紫色弧形，橙色椭圆口",
+         shell="#efe9e0", part="#f8f3ea", trim="#e8823a", door="#efe4d2", door2="#efe4d2", fridge="#efe4d2",
+         wood="#d8b483", top="#c9955c", curve="#7b56a3", curve_is_wood=False, rail="#7b56a3", lid="#7b56a3",
+         jars=["#f1d9a8", "#d98a54", "#9fb07a", "#c45a46"], metal="#26262a", kick="#7b56a3", floor="#9a8f86",
+         seatbox="#efe4d2", li="#2b2a2e", qq="#7b56a3", kid="#e8823a",
+         swatch=[("door", "柜门 奶油白"), ("curve", "弧形 紫"), ("trim", "椭圆口 橙"), ("top", "台面 原木"),
+                 ("metal", "锁 黑"), ("li", "Li 黑"), ("qq", "QQ 紫"), ("kid", "小珵 橙")]),
+]
 
 if __name__ == "__main__":
-    W, H = 2100, 1640
-    o = head(W, H, "图 5 · 颜色方案（两套）", "颜色是示意，不是油漆色号；买漆前拿色卡在车里白天、晚上各看一次。金色圆点 = 按钮锁。")
-    scheme(o, 30, "方案 A · 紫 + 原木（温馨）", A)
-    scheme(o, 1070, "方案 B · 黑 + 橙（Li 喜欢的，酷一点）", B)
-    o.append(ln(1050, 110, 1050, 1600, "#bbb", 2))
+    W, H = 2160, 2920
+    o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="{FONT}">',
+         '<defs><filter id="card" x="-5%" y="-5%" width="110%" height="110%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#5a4630" flood-opacity="0.18"/></filter>']
+    for i in range(4):
+        o.append(f'<linearGradient id="shadeL{i}" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity="0.22"/><stop offset="0.6" stop-color="#000" stop-opacity="0.02"/><stop offset="1" stop-color="#fff" stop-opacity="0.12"/></linearGradient>')
+        o.append(f'<linearGradient id="cush{i}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.28"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.18"/></linearGradient>')
+    o.append('</defs>')
+    o.append(f'<rect width="{W}" height="{H}" fill="#f3ede4"/>')
+    o.append(T(W / 2, 62, "图 5 · 颜色方案 A–D", 34, bold=True))
+    o.append(T(W / 2, 100, "坐垫按你们说的：Li 黑（靠左门）· QQ 紫或粉（中间）· 小珵 橙（冰箱那头）。颜色是示意，买漆前拿 Resene 试色小罐在车里白天、晚上各看一次。", 17, fill="#7a7068"))
+    for i, c in enumerate(SCHEMES):
+        card(o, 60 + (i % 2) * 1040, 140 + (i // 2) * 1390, c, i)
     o.append("</svg>")
     with open(os.path.join(OUT, "build-5-colors-cn.svg"), "w", encoding="utf-8") as f:
         f.write("\n".join(o))

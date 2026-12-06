@@ -496,8 +496,10 @@ def bed():
     p.Vd(-30, 120, 170, "50", off=20, left=True)
     p.Vd(149, 120, 170, "竖板 S2 深 50", off=24)
     # front elevation of the seat box
-    e = V(o, 1350, 1150, 5.6, 0, 60)
-    o.append(t(e.A(74.5), 1090, "④ 座位箱正面（从过道看）· 白天", 19, bold=True))
+    e = V(o, 1350, 1150, 5.6, 0, 60, flip=149)
+    o.append(t(e.A(74.5), 1090, "④ 座位箱正面（站在过道往车尾看）· 白天", 19, bold=True))
+    e.text(149, -13, "← 右门这边", 13, "start", "#2e7d32", True)
+    e.text(0, -13, "左门这边 →", 13, "end", "#2e7d32", True)
     e.line(-4, 0, 153, 0, sw=3)
     for a0 in (0.5, 45.9, 93.7, 146.7):
         e.box(a0, 0, a0 + 1.8, 32.5, PLY18)

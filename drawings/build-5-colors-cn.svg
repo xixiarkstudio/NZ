@@ -1,154 +1,497 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="1640" viewBox="0 0 2100 1640" font-family="WenQuanYi Zen Hei, Arial, sans-serif">
-<rect width="2100" height="1640" fill="#fff"/>
-<text x="1050.0" y="42.0" font-size="26" text-anchor="middle" fill="#1d1d1d" font-weight="bold">图 5 · 颜色方案（两套）</text>
-<text x="1050.0" y="72.0" font-size="15" text-anchor="middle" fill="#444">颜色是示意，不是油漆色号；买漆前拿色卡在车里白天、晚上各看一次。金色圆点 = 按钮锁。</text>
-<text x="500.0" y="130.0" font-size="24" text-anchor="middle" fill="#1d1d1d" font-weight="bold">方案 A · 紫 + 原木（温馨）</text>
-<polygon points="74.0,962.0 101.0,542.0 119.0,212.0 521.0,182.0 923.0,212.0 941.0,542.0 968.0,962.0" fill="#f4efe6" stroke="#6b6b6b" stroke-width="2"/>
-<rect x="101.0" y="242.0" width="840.0" height="300.0" fill="#f2e6d3" stroke="#8a7a60" stroke-width="1.3" />
-<ellipse cx="542.0" cy="416.0" rx="132.0" ry="78.0" fill="#1d2733" stroke="#c8a477" stroke-width="6"/>
-<rect x="119.0" y="318.8" width="561.0" height="7.2" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="119.0" y="294.8" width="561.0" height="24.0" fill="#c8a477" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="123.2" y="257.0" width="27.6" height="37.8" fill="#e8e1f0" stroke="#555" stroke-width="0.8" />
-<rect x="156.8" y="257.0" width="27.6" height="37.8" fill="#e8e1f0" stroke="#555" stroke-width="0.8" />
-<rect x="190.4" y="257.0" width="27.6" height="37.8" fill="#e8e1f0" stroke="#555" stroke-width="0.8" />
-<rect x="224.0" y="257.0" width="27.6" height="37.8" fill="#e8e1f0" stroke="#555" stroke-width="0.8" />
-<rect x="257.6" y="257.0" width="27.6" height="37.8" fill="#e8e1f0" stroke="#555" stroke-width="0.8" />
-<rect x="291.2" y="257.0" width="27.6" height="37.8" fill="#e8e1f0" stroke="#555" stroke-width="0.8" />
-<rect x="324.8" y="257.0" width="27.6" height="37.8" fill="#e8e1f0" stroke="#555" stroke-width="0.8" />
-<rect x="358.4" y="257.0" width="27.6" height="37.8" fill="#e8e1f0" stroke="#555" stroke-width="0.8" />
-<rect x="392.0" y="257.0" width="27.6" height="37.8" fill="#e8e1f0" stroke="#555" stroke-width="0.8" />
-<rect x="425.6" y="257.0" width="27.6" height="37.8" fill="#e8e1f0" stroke="#555" stroke-width="0.8" />
-<rect x="459.2" y="257.0" width="27.6" height="37.8" fill="#e8e1f0" stroke="#555" stroke-width="0.8" />
-<rect x="492.8" y="257.0" width="27.6" height="37.8" fill="#e8e1f0" stroke="#555" stroke-width="0.8" />
-<rect x="526.4" y="257.0" width="27.6" height="37.8" fill="#e8e1f0" stroke="#555" stroke-width="0.8" />
-<rect x="560.0" y="257.0" width="27.6" height="37.8" fill="#e8e1f0" stroke="#555" stroke-width="0.8" />
-<rect x="593.6" y="257.0" width="27.6" height="37.8" fill="#e8e1f0" stroke="#555" stroke-width="0.8" />
-<rect x="627.2" y="257.0" width="27.6" height="37.8" fill="#e8e1f0" stroke="#555" stroke-width="0.8" />
-<rect x="680.0" y="230.0" width="78.0" height="312.0" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
-<line x1="695.6" y1="542.0" x2="695.6" y2="230.0" stroke="#00000022" stroke-width="1"/>
-<line x1="711.2" y1="542.0" x2="711.2" y2="230.0" stroke="#00000022" stroke-width="1"/>
-<line x1="726.8" y1="542.0" x2="726.8" y2="230.0" stroke="#00000022" stroke-width="1"/>
-<line x1="742.4" y1="542.0" x2="742.4" y2="230.0" stroke="#00000022" stroke-width="1"/>
-<rect x="759.2" y="230.0" width="160.8" height="312.0" fill="#9c82b3" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="680.0" y="230.0" width="240.0" height="7.2" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
-<circle cx="773.0" cy="389.0" r="7.8" fill="#c9a227" stroke="#3a3a3a" stroke-width="1.2"/>
-<rect x="101.0" y="538.4" width="840.0" height="14.4" fill="#b8865a" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="101.0" y="552.8" width="78.0" height="409.2" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
-<line x1="116.6" y1="962.0" x2="116.6" y2="552.8" stroke="#00000022" stroke-width="1"/>
-<line x1="132.2" y1="962.0" x2="132.2" y2="552.8" stroke="#00000022" stroke-width="1"/>
-<line x1="147.8" y1="962.0" x2="147.8" y2="552.8" stroke="#00000022" stroke-width="1"/>
-<line x1="163.4" y1="962.0" x2="163.4" y2="552.8" stroke="#00000022" stroke-width="1"/>
-<rect x="180.2" y="554.6" width="114.0" height="405.6" fill="#6b4a80" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="295.4" y="554.6" width="114.0" height="405.6" fill="#6b4a80" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="410.6" y="554.6" width="111.0" height="405.6" fill="#6b4a80" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="522.8" y="554.6" width="111.0" height="405.6" fill="#6b4a80" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="635.0" y="552.8" width="306.0" height="409.2" fill="#6b4a80" stroke="#3a3a3a" stroke-width="1.3" />
-<circle cx="194.0" cy="632.0" r="7.8" fill="#c9a227" stroke="#3a3a3a" stroke-width="1.2"/>
-<circle cx="621.2" cy="632.0" r="7.8" fill="#c9a227" stroke="#3a3a3a" stroke-width="1.2"/>
-<rect x="74.0" y="962.0" width="894.0" height="12.0" fill="#888" stroke="none" stroke-width="1.3" />
-<text x="500.0" y="1035.0" font-size="18" text-anchor="middle" fill="#1d1d1d" font-weight="bold">座位（从过道看）</text>
-<rect x="74.0" y="1130.2" width="894.0" height="205.8" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="77.0" y="1141.0" width="10.8" height="195.0" fill="#d9b98a" stroke="#3a3a3a" stroke-width="0.8" />
-<rect x="349.4" y="1141.0" width="10.8" height="195.0" fill="#d9b98a" stroke="#3a3a3a" stroke-width="0.8" />
-<rect x="636.2" y="1141.0" width="10.8" height="195.0" fill="#d9b98a" stroke="#3a3a3a" stroke-width="0.8" />
-<rect x="954.2" y="1141.0" width="10.8" height="195.0" fill="#d9b98a" stroke="#3a3a3a" stroke-width="0.8" />
-<rect x="74.0" y="1130.2" width="894.0" height="10.8" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="76.0" y="1100.2" width="279.8" height="30.0" rx="14" fill="#26262a" stroke="#3a3a3a" stroke-width="1.5"/>
-<text x="215.9" y="1124.8" font-size="17" text-anchor="middle" fill="#fff" font-weight="bold">Li</text>
-<rect x="359.8" y="1100.2" width="279.8" height="30.0" rx="14" fill="#5b3a73" stroke="#3a3a3a" stroke-width="1.5"/>
-<text x="499.7" y="1124.8" font-size="17" text-anchor="middle" fill="#fff" font-weight="bold">QQ</text>
-<rect x="643.6" y="1100.2" width="322.4" height="30.0" rx="14" fill="#e7782f" stroke="#3a3a3a" stroke-width="1.5"/>
-<text x="804.8" y="1124.8" font-size="17" text-anchor="middle" fill="#1d1d1d" font-weight="bold">小珵</text>
-<rect x="74.0" y="1336.0" width="894.0" height="12.0" fill="#888" stroke="none" stroke-width="1.3" />
-<rect x="60.0" y="1420.0" width="36.0" height="30.0" fill="#6b4a80" stroke="#555" stroke-width="1" />
-<text x="108.0" y="1441.0" font-size="15" text-anchor="start" fill="#1d1d1d">柜门、冰箱罩：深紫（茄子紫）</text>
-<rect x="530.0" y="1420.0" width="36.0" height="30.0" fill="#9c82b3" stroke="#555" stroke-width="1" />
-<text x="578.0" y="1441.0" font-size="15" text-anchor="start" fill="#1d1d1d">衣柜门：浅紫（丁香紫）</text>
-<rect x="60.0" y="1466.0" width="36.0" height="30.0" fill="#d9b98a" stroke="#555" stroke-width="1" />
-<text x="108.0" y="1487.0" font-size="15" text-anchor="start" fill="#1d1d1d">弧形板、柜体：桦木原色 + 哑光清漆</text>
-<rect x="530.0" y="1466.0" width="36.0" height="30.0" fill="#b8865a" stroke="#555" stroke-width="1" />
-<text x="578.0" y="1487.0" font-size="15" text-anchor="start" fill="#1d1d1d">台面：深一点的木色（油 / 清漆多刷几层）</text>
-<rect x="60.0" y="1512.0" width="36.0" height="30.0" fill="#f2e6d3" stroke="#555" stroke-width="1" />
-<text x="108.0" y="1533.0" font-size="15" text-anchor="start" fill="#1d1d1d">隔墙：暖米白</text>
-<rect x="530.0" y="1512.0" width="36.0" height="30.0" fill="#26262a" stroke="#555" stroke-width="1" />
-<text x="578.0" y="1533.0" font-size="15" text-anchor="start" fill="#1d1d1d">Li 坐垫：黑</text>
-<rect x="60.0" y="1558.0" width="36.0" height="30.0" fill="#5b3a73" stroke="#555" stroke-width="1" />
-<text x="108.0" y="1579.0" font-size="15" text-anchor="start" fill="#1d1d1d">QQ 坐垫：紫</text>
-<rect x="530.0" y="1558.0" width="36.0" height="30.0" fill="#e7782f" stroke="#555" stroke-width="1" />
-<text x="578.0" y="1579.0" font-size="15" text-anchor="start" fill="#1d1d1d">小珵 坐垫：橙</text>
-<text x="1540.0" y="130.0" font-size="24" text-anchor="middle" fill="#1d1d1d" font-weight="bold">方案 B · 黑 + 橙（Li 喜欢的，酷一点）</text>
-<polygon points="1114.0,962.0 1141.0,542.0 1159.0,212.0 1561.0,182.0 1963.0,212.0 1981.0,542.0 2008.0,962.0" fill="#f4efe6" stroke="#6b6b6b" stroke-width="2"/>
-<rect x="1141.0" y="242.0" width="840.0" height="300.0" fill="#f5f0e8" stroke="#8a7a60" stroke-width="1.3" />
-<ellipse cx="1582.0" cy="416.0" rx="132.0" ry="78.0" fill="#1d2733" stroke="#e7782f" stroke-width="6"/>
-<rect x="1159.0" y="318.8" width="561.0" height="7.2" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="1159.0" y="294.8" width="561.0" height="24.0" fill="#26262a" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="1163.2" y="257.0" width="27.6" height="37.8" fill="#f3e3d3" stroke="#555" stroke-width="0.8" />
-<rect x="1196.8" y="257.0" width="27.6" height="37.8" fill="#f3e3d3" stroke="#555" stroke-width="0.8" />
-<rect x="1230.4" y="257.0" width="27.6" height="37.8" fill="#f3e3d3" stroke="#555" stroke-width="0.8" />
-<rect x="1264.0" y="257.0" width="27.6" height="37.8" fill="#f3e3d3" stroke="#555" stroke-width="0.8" />
-<rect x="1297.6" y="257.0" width="27.6" height="37.8" fill="#f3e3d3" stroke="#555" stroke-width="0.8" />
-<rect x="1331.2" y="257.0" width="27.6" height="37.8" fill="#f3e3d3" stroke="#555" stroke-width="0.8" />
-<rect x="1364.8" y="257.0" width="27.6" height="37.8" fill="#f3e3d3" stroke="#555" stroke-width="0.8" />
-<rect x="1398.4" y="257.0" width="27.6" height="37.8" fill="#f3e3d3" stroke="#555" stroke-width="0.8" />
-<rect x="1432.0" y="257.0" width="27.6" height="37.8" fill="#f3e3d3" stroke="#555" stroke-width="0.8" />
-<rect x="1465.6" y="257.0" width="27.6" height="37.8" fill="#f3e3d3" stroke="#555" stroke-width="0.8" />
-<rect x="1499.2" y="257.0" width="27.6" height="37.8" fill="#f3e3d3" stroke="#555" stroke-width="0.8" />
-<rect x="1532.8" y="257.0" width="27.6" height="37.8" fill="#f3e3d3" stroke="#555" stroke-width="0.8" />
-<rect x="1566.4" y="257.0" width="27.6" height="37.8" fill="#f3e3d3" stroke="#555" stroke-width="0.8" />
-<rect x="1600.0" y="257.0" width="27.6" height="37.8" fill="#f3e3d3" stroke="#555" stroke-width="0.8" />
-<rect x="1633.6" y="257.0" width="27.6" height="37.8" fill="#f3e3d3" stroke="#555" stroke-width="0.8" />
-<rect x="1667.2" y="257.0" width="27.6" height="37.8" fill="#f3e3d3" stroke="#555" stroke-width="0.8" />
-<rect x="1720.0" y="230.0" width="78.0" height="312.0" fill="#e7782f" stroke="#3a3a3a" stroke-width="1.3" />
-<line x1="1735.6" y1="542.0" x2="1735.6" y2="230.0" stroke="#00000022" stroke-width="1"/>
-<line x1="1751.2" y1="542.0" x2="1751.2" y2="230.0" stroke="#00000022" stroke-width="1"/>
-<line x1="1766.8" y1="542.0" x2="1766.8" y2="230.0" stroke="#00000022" stroke-width="1"/>
-<line x1="1782.4" y1="542.0" x2="1782.4" y2="230.0" stroke="#00000022" stroke-width="1"/>
-<rect x="1799.2" y="230.0" width="160.8" height="312.0" fill="#2f2f33" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="1720.0" y="230.0" width="240.0" height="7.2" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
-<circle cx="1813.0" cy="389.0" r="7.8" fill="#c9a227" stroke="#3a3a3a" stroke-width="1.2"/>
-<rect x="1141.0" y="538.4" width="840.0" height="14.4" fill="#c99a62" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="1141.0" y="552.8" width="78.0" height="409.2" fill="#e7782f" stroke="#3a3a3a" stroke-width="1.3" />
-<line x1="1156.6" y1="962.0" x2="1156.6" y2="552.8" stroke="#00000022" stroke-width="1"/>
-<line x1="1172.2" y1="962.0" x2="1172.2" y2="552.8" stroke="#00000022" stroke-width="1"/>
-<line x1="1187.8" y1="962.0" x2="1187.8" y2="552.8" stroke="#00000022" stroke-width="1"/>
-<line x1="1203.4" y1="962.0" x2="1203.4" y2="552.8" stroke="#00000022" stroke-width="1"/>
-<rect x="1220.2" y="554.6" width="114.0" height="405.6" fill="#2f2f33" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="1335.4" y="554.6" width="114.0" height="405.6" fill="#2f2f33" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="1450.6" y="554.6" width="111.0" height="405.6" fill="#2f2f33" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="1562.8" y="554.6" width="111.0" height="405.6" fill="#2f2f33" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="1675.0" y="552.8" width="306.0" height="409.2" fill="#2f2f33" stroke="#3a3a3a" stroke-width="1.3" />
-<circle cx="1234.0" cy="632.0" r="7.8" fill="#c9a227" stroke="#3a3a3a" stroke-width="1.2"/>
-<circle cx="1661.2" cy="632.0" r="7.8" fill="#c9a227" stroke="#3a3a3a" stroke-width="1.2"/>
-<rect x="1114.0" y="962.0" width="894.0" height="12.0" fill="#888" stroke="none" stroke-width="1.3" />
-<text x="1540.0" y="1035.0" font-size="18" text-anchor="middle" fill="#1d1d1d" font-weight="bold">座位（从过道看）</text>
-<rect x="1114.0" y="1130.2" width="894.0" height="205.8" fill="#2f2f33" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="1117.0" y="1141.0" width="10.8" height="195.0" fill="#d9b98a" stroke="#3a3a3a" stroke-width="0.8" />
-<rect x="1389.4" y="1141.0" width="10.8" height="195.0" fill="#d9b98a" stroke="#3a3a3a" stroke-width="0.8" />
-<rect x="1676.2" y="1141.0" width="10.8" height="195.0" fill="#d9b98a" stroke="#3a3a3a" stroke-width="0.8" />
-<rect x="1994.2" y="1141.0" width="10.8" height="195.0" fill="#d9b98a" stroke="#3a3a3a" stroke-width="0.8" />
-<rect x="1114.0" y="1130.2" width="894.0" height="10.8" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="1116.0" y="1100.2" width="279.8" height="30.0" rx="14" fill="#26262a" stroke="#3a3a3a" stroke-width="1.5"/>
-<text x="1255.9" y="1124.8" font-size="17" text-anchor="middle" fill="#fff" font-weight="bold">Li</text>
-<rect x="1399.8" y="1100.2" width="279.8" height="30.0" rx="14" fill="#e59bb5" stroke="#3a3a3a" stroke-width="1.5"/>
-<text x="1539.7" y="1124.8" font-size="17" text-anchor="middle" fill="#1d1d1d" font-weight="bold">QQ</text>
-<rect x="1683.6" y="1100.2" width="322.4" height="30.0" rx="14" fill="#e7782f" stroke="#3a3a3a" stroke-width="1.5"/>
-<text x="1844.8" y="1124.8" font-size="17" text-anchor="middle" fill="#1d1d1d" font-weight="bold">小珵</text>
-<rect x="1114.0" y="1336.0" width="894.0" height="12.0" fill="#888" stroke="none" stroke-width="1.3" />
-<rect x="1100.0" y="1420.0" width="36.0" height="30.0" fill="#2f2f33" stroke="#555" stroke-width="1" />
-<text x="1148.0" y="1441.0" font-size="15" text-anchor="start" fill="#1d1d1d">柜门、冰箱罩：哑光炭黑</text>
-<rect x="1570.0" y="1420.0" width="36.0" height="30.0" fill="#e7782f" stroke="#555" stroke-width="1" />
-<text x="1618.0" y="1441.0" font-size="15" text-anchor="start" fill="#1d1d1d">弧形板 + 椭圆口边：橙</text>
-<rect x="1100.0" y="1466.0" width="36.0" height="30.0" fill="#c99a62" stroke="#555" stroke-width="1" />
-<text x="1148.0" y="1487.0" font-size="15" text-anchor="start" fill="#1d1d1d">台面、柜体：桦木原色 + 清漆</text>
-<rect x="1570.0" y="1466.0" width="36.0" height="30.0" fill="#f5f0e8" stroke="#555" stroke-width="1" />
-<text x="1618.0" y="1487.0" font-size="15" text-anchor="start" fill="#1d1d1d">隔墙：暖白</text>
-<rect x="1100.0" y="1512.0" width="36.0" height="30.0" fill="#26262a" stroke="#555" stroke-width="1" />
-<text x="1148.0" y="1533.0" font-size="15" text-anchor="start" fill="#1d1d1d">调料架：黑</text>
-<rect x="1570.0" y="1512.0" width="36.0" height="30.0" fill="#26262a" stroke="#555" stroke-width="1" />
-<text x="1618.0" y="1533.0" font-size="15" text-anchor="start" fill="#1d1d1d">Li 坐垫：黑</text>
-<rect x="1100.0" y="1558.0" width="36.0" height="30.0" fill="#e59bb5" stroke="#555" stroke-width="1" />
-<text x="1148.0" y="1579.0" font-size="15" text-anchor="start" fill="#1d1d1d">QQ 坐垫：粉</text>
-<rect x="1570.0" y="1558.0" width="36.0" height="30.0" fill="#e7782f" stroke="#555" stroke-width="1" />
-<text x="1618.0" y="1579.0" font-size="15" text-anchor="start" fill="#1d1d1d">小珵 坐垫：橙</text>
-<line x1="1050.0" y1="110.0" x2="1050.0" y2="1600.0" stroke="#bbb" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="2160" height="2920" viewBox="0 0 2160 2920" font-family="WenQuanYi Zen Hei, Arial, sans-serif">
+<defs><filter id="card" x="-5%" y="-5%" width="110%" height="110%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#5a4630" flood-opacity="0.18"/></filter>
+<linearGradient id="shadeL0" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity="0.22"/><stop offset="0.6" stop-color="#000" stop-opacity="0.02"/><stop offset="1" stop-color="#fff" stop-opacity="0.12"/></linearGradient>
+<linearGradient id="cush0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.28"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.18"/></linearGradient>
+<linearGradient id="shadeL1" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity="0.22"/><stop offset="0.6" stop-color="#000" stop-opacity="0.02"/><stop offset="1" stop-color="#fff" stop-opacity="0.12"/></linearGradient>
+<linearGradient id="cush1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.28"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.18"/></linearGradient>
+<linearGradient id="shadeL2" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity="0.22"/><stop offset="0.6" stop-color="#000" stop-opacity="0.02"/><stop offset="1" stop-color="#fff" stop-opacity="0.12"/></linearGradient>
+<linearGradient id="cush2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.28"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.18"/></linearGradient>
+<linearGradient id="shadeL3" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity="0.22"/><stop offset="0.6" stop-color="#000" stop-opacity="0.02"/><stop offset="1" stop-color="#fff" stop-opacity="0.12"/></linearGradient>
+<linearGradient id="cush3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.28"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.18"/></linearGradient>
+</defs>
+<rect width="2160" height="2920" fill="#f3ede4"/>
+<text x="1080.0" y="62.0" font-size="34" text-anchor="middle" fill="#2a2a2a" font-weight="700">图 5 · 颜色方案 A–D</text>
+<text x="1080.0" y="100.0" font-size="17" text-anchor="middle" fill="#7a7068">坐垫按你们说的：Li 黑（靠左门）· QQ 紫或粉（中间）· 小珵 橙（冰箱那头）。颜色是示意，买漆前拿 Resene 试色小罐在车里白天、晚上各看一次。</text>
+<rect x="60" y="140" width="1000" height="1340" rx="28" fill="#fffdf9" filter="url(#card)"/>
+<text x="100.0" y="198.0" font-size="30" text-anchor="start" fill="#2a2a2a" font-weight="700">A · 薰衣草原木</text>
+<text x="100.0" y="232.0" font-size="17" text-anchor="start" fill="#7a7068">温馨、柔和：浅紫柜门 + 原木弧形，晚上开暖光最好看</text>
+<pattern id="gwood0" width="60" height="9" patternUnits="userSpaceOnUse"><rect width="60" height="9" fill="#d8b483"/><path d="M0 3 Q15 1 30 3 T60 3" stroke="#00000014" fill="none"/><path d="M0 7 Q20 8 40 6 T60 7" stroke="#ffffff22" fill="none"/></pattern>
+<pattern id="gtop0" width="60" height="9" patternUnits="userSpaceOnUse"><rect width="60" height="9" fill="#c3925f"/><path d="M0 3 Q15 1 30 3 T60 3" stroke="#00000014" fill="none"/><path d="M0 7 Q20 8 40 6 T60 7" stroke="#ffffff22" fill="none"/></pattern>
+<pattern id="gcurve0" width="60" height="9" patternUnits="userSpaceOnUse"><rect width="60" height="9" fill="#d8b483"/><path d="M0 3 Q15 1 30 3 T60 3" stroke="#00000014" fill="none"/><path d="M0 7 Q20 8 40 6 T60 7" stroke="#ffffff22" fill="none"/></pattern>
+<polygon points="187.0,920.0 209.5,570.0 224.5,295.0 559.5,270.0 894.5,295.0 909.5,570.0 932.0,920.0" fill="#efe7dc"/>
+<rect x="209.5" y="320.0" width="700.0" height="250.0" rx="0" fill="#f7f0e6" stroke="none" stroke-width="1.2" />
+<ellipse cx="577.0" cy="465.0" rx="110.0" ry="65.0" fill="#33404d" stroke="#c79b6b" stroke-width="9"/>
+<ellipse cx="577.0" cy="455.0" rx="85.0" ry="40.0" fill="#ffffff10"/>
+<rect x="224.5" y="384.0" width="467.5" height="6.0" rx="0" fill="url(#gwood0)" stroke="none" stroke-width="1.2" />
+<rect x="228.5" y="337.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="228.5" y="360.0" width="22.0" height="24.0" rx="3" fill="#e9d8a6" stroke="none" stroke-width="1.2" />
+<rect x="228.0" y="330.0" width="23.0" height="7.5" rx="2" fill="#7d6a92" stroke="none" stroke-width="1.2" />
+<rect x="256.5" y="337.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="256.5" y="360.0" width="22.0" height="24.0" rx="3" fill="#c97b4a" stroke="none" stroke-width="1.2" />
+<rect x="256.0" y="330.0" width="23.0" height="7.5" rx="2" fill="#7d6a92" stroke="none" stroke-width="1.2" />
+<rect x="284.5" y="337.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="284.5" y="360.0" width="22.0" height="24.0" rx="3" fill="#8fa36a" stroke="none" stroke-width="1.2" />
+<rect x="284.0" y="330.0" width="23.0" height="7.5" rx="2" fill="#7d6a92" stroke="none" stroke-width="1.2" />
+<rect x="312.5" y="337.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="312.5" y="360.0" width="22.0" height="24.0" rx="3" fill="#b94e3f" stroke="none" stroke-width="1.2" />
+<rect x="312.0" y="330.0" width="23.0" height="7.5" rx="2" fill="#7d6a92" stroke="none" stroke-width="1.2" />
+<rect x="340.5" y="337.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="340.5" y="360.0" width="22.0" height="24.0" rx="3" fill="#e9d8a6" stroke="none" stroke-width="1.2" />
+<rect x="340.0" y="330.0" width="23.0" height="7.5" rx="2" fill="#7d6a92" stroke="none" stroke-width="1.2" />
+<rect x="368.5" y="337.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="368.5" y="360.0" width="22.0" height="24.0" rx="3" fill="#c97b4a" stroke="none" stroke-width="1.2" />
+<rect x="368.0" y="330.0" width="23.0" height="7.5" rx="2" fill="#7d6a92" stroke="none" stroke-width="1.2" />
+<rect x="396.5" y="337.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="396.5" y="360.0" width="22.0" height="24.0" rx="3" fill="#8fa36a" stroke="none" stroke-width="1.2" />
+<rect x="396.0" y="330.0" width="23.0" height="7.5" rx="2" fill="#7d6a92" stroke="none" stroke-width="1.2" />
+<rect x="424.5" y="337.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="424.5" y="360.0" width="22.0" height="24.0" rx="3" fill="#b94e3f" stroke="none" stroke-width="1.2" />
+<rect x="424.0" y="330.0" width="23.0" height="7.5" rx="2" fill="#7d6a92" stroke="none" stroke-width="1.2" />
+<rect x="452.5" y="337.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="452.5" y="360.0" width="22.0" height="24.0" rx="3" fill="#e9d8a6" stroke="none" stroke-width="1.2" />
+<rect x="452.0" y="330.0" width="23.0" height="7.5" rx="2" fill="#7d6a92" stroke="none" stroke-width="1.2" />
+<rect x="480.5" y="337.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="480.5" y="360.0" width="22.0" height="24.0" rx="3" fill="#c97b4a" stroke="none" stroke-width="1.2" />
+<rect x="480.0" y="330.0" width="23.0" height="7.5" rx="2" fill="#7d6a92" stroke="none" stroke-width="1.2" />
+<rect x="508.5" y="337.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="508.5" y="360.0" width="22.0" height="24.0" rx="3" fill="#8fa36a" stroke="none" stroke-width="1.2" />
+<rect x="508.0" y="330.0" width="23.0" height="7.5" rx="2" fill="#7d6a92" stroke="none" stroke-width="1.2" />
+<rect x="536.5" y="337.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="536.5" y="360.0" width="22.0" height="24.0" rx="3" fill="#b94e3f" stroke="none" stroke-width="1.2" />
+<rect x="536.0" y="330.0" width="23.0" height="7.5" rx="2" fill="#7d6a92" stroke="none" stroke-width="1.2" />
+<rect x="564.5" y="337.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="564.5" y="360.0" width="22.0" height="24.0" rx="3" fill="#e9d8a6" stroke="none" stroke-width="1.2" />
+<rect x="564.0" y="330.0" width="23.0" height="7.5" rx="2" fill="#7d6a92" stroke="none" stroke-width="1.2" />
+<rect x="592.5" y="337.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="592.5" y="360.0" width="22.0" height="24.0" rx="3" fill="#c97b4a" stroke="none" stroke-width="1.2" />
+<rect x="592.0" y="330.0" width="23.0" height="7.5" rx="2" fill="#7d6a92" stroke="none" stroke-width="1.2" />
+<rect x="620.5" y="337.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="620.5" y="360.0" width="22.0" height="24.0" rx="3" fill="#8fa36a" stroke="none" stroke-width="1.2" />
+<rect x="620.0" y="330.0" width="23.0" height="7.5" rx="2" fill="#7d6a92" stroke="none" stroke-width="1.2" />
+<rect x="648.5" y="337.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="648.5" y="360.0" width="22.0" height="24.0" rx="3" fill="#b94e3f" stroke="none" stroke-width="1.2" />
+<rect x="648.0" y="330.0" width="23.0" height="7.5" rx="2" fill="#7d6a92" stroke="none" stroke-width="1.2" />
+<rect x="224.5" y="367.0" width="467.5" height="17.0" rx="3" fill="#c3925f" stroke="#00000025" stroke-width="1.2" />
+<path d="M 692.0 570.0 L 692.0 310.0 L 757.0 310.0 L 757.0 570.0 Z" fill="url(#gcurve0)" stroke="#00000030"/>
+<rect x="692.0" y="310.0" width="65.0" height="260.0" fill="url(#shadeL0)"/>
+<rect x="758.0" y="311.5" width="134.0" height="257.0" rx="3" fill="#d5c6e3" stroke="#00000030" stroke-width="1.2" />
+<rect x="692.0" y="308.0" width="200.0" height="7.0" rx="0" fill="url(#gwood0)" stroke="none" stroke-width="1.2" />
+<rect x="209.5" y="579.0" width="700.0" height="341.0" rx="0" fill="#b8a2cf" stroke="none" stroke-width="1.2" />
+<path d="M 209.5 920.0 L 209.5 579.0 L 274.5 579.0 L 274.5 920.0 Z" fill="url(#gcurve0)" stroke="#00000030"/>
+<rect x="209.5" y="579.0" width="65.0" height="341.0" fill="url(#shadeL0)"/>
+<rect x="275.5" y="582.0" width="95.0" height="330.5" rx="3" fill="#b8a2cf" stroke="#00000035" stroke-width="1.2" />
+<rect x="278.5" y="584.0" width="89.0" height="5.0" rx="2" fill="#ffffff22" stroke="none" stroke-width="1.2" />
+<rect x="371.5" y="582.0" width="95.0" height="330.5" rx="3" fill="#b8a2cf" stroke="#00000035" stroke-width="1.2" />
+<rect x="374.5" y="584.0" width="89.0" height="5.0" rx="2" fill="#ffffff22" stroke="none" stroke-width="1.2" />
+<rect x="467.5" y="582.0" width="92.5" height="330.5" rx="3" fill="#b8a2cf" stroke="#00000035" stroke-width="1.2" />
+<rect x="470.5" y="584.0" width="86.5" height="5.0" rx="2" fill="#ffffff22" stroke="none" stroke-width="1.2" />
+<rect x="561.0" y="582.0" width="92.5" height="330.5" rx="3" fill="#b8a2cf" stroke="#00000035" stroke-width="1.2" />
+<rect x="564.0" y="584.0" width="86.5" height="5.0" rx="2" fill="#ffffff22" stroke="none" stroke-width="1.2" />
+<rect x="654.5" y="582.0" width="255.0" height="330.5" rx="10" fill="#b8a2cf" stroke="#00000035" stroke-width="1.2" />
+<rect x="209.5" y="567.0" width="700.0" height="12.0" rx="2" fill="url(#gtop0)" stroke="#00000030" stroke-width="1.2" />
+<rect x="209.5" y="912.5" width="700.0" height="15.0" rx="0" fill="#8d7a95" stroke="none" stroke-width="1.2" />
+<circle cx="287.0" cy="645.0" r="7" fill="#c9a227" stroke="#00000055"/>
+<circle cx="643.0" cy="645.0" r="7" fill="#c9a227" stroke="#00000055"/>
+<circle cx="769.5" cy="442.5" r="7" fill="#c9a227" stroke="#00000055"/>
+<rect x="250.5" y="562.5" width="150.0" height="7.5" rx="3" fill="#c9cdd1"/>
+<path d="M 239.5 567.0 L 239.5 505.0 Q 239.5 490.0 257.0 490.0 L 282.0 490.0" stroke="#8c9399" stroke-width="5" fill="none" stroke-linecap="round"/>
+<rect x="157.0" y="927.5" width="805.0" height="10" fill="#9a8f86" rx="4"/>
+<text x="559.5" y="967.5" font-size="15" text-anchor="middle" fill="#7a7068">橱柜这面墙（坐在床上看）</text>
+<rect x="187.0" y="1053.5" width="745.0" height="171.5" fill="#d8b483" stroke="#00000030"/>
+<rect x="920.5" y="1062.5" width="9.0" height="162.5" fill="#00000022"/>
+<rect x="693.5" y="1062.5" width="9.0" height="162.5" fill="#00000022"/>
+<rect x="454.5" y="1062.5" width="9.0" height="162.5" fill="#00000022"/>
+<rect x="189.5" y="1062.5" width="9.0" height="162.5" fill="#00000022"/>
+<rect x="187.0" y="1053.5" width="745.0" height="9.0" fill="url(#gwood0)"/>
+<rect x="190.0" y="1022.5" width="266.0" height="31.0" rx="16" fill="#e8823a"/>
+<rect x="190.0" y="1022.5" width="266.0" height="31.0" rx="16" fill="url(#cush0)"/>
+<line x1="204.0" y1="1038.0" x2="442.0" y2="1038.0" stroke="#ffffff30" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="323.0" y="975.0" font-size="16" text-anchor="middle" fill="#5a524b" font-weight="700">小珵</text>
+<rect x="462.0" y="1022.5" width="230.5" height="31.0" rx="16" fill="#6d4a8c"/>
+<rect x="462.0" y="1022.5" width="230.5" height="31.0" rx="16" fill="url(#cush0)"/>
+<line x1="476.0" y1="1038.0" x2="678.5" y2="1038.0" stroke="#ffffff30" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="577.2" y="975.0" font-size="16" text-anchor="middle" fill="#5a524b" font-weight="700">QQ</text>
+<rect x="698.5" y="1022.5" width="230.5" height="31.0" rx="16" fill="#2b2a2e"/>
+<rect x="698.5" y="1022.5" width="230.5" height="31.0" rx="16" fill="url(#cush0)"/>
+<line x1="712.5" y1="1038.0" x2="915.0" y2="1038.0" stroke="#ffffff30" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="813.8" y="975.0" font-size="16" text-anchor="middle" fill="#5a524b" font-weight="700">Li</text>
+<rect x="157.0" y="1225.0" width="805.0" height="10" fill="#9a8f86" rx="4"/>
+<text x="559.5" y="1263.0" font-size="15" text-anchor="middle" fill="#7a7068">座位（站在过道往车尾看：左边是冰箱那头，右边是左门）</text>
+<rect x="100" y="1330" width="40" height="40" rx="10" fill="#b8a2cf" stroke="#00000025"/>
+<text x="152.0" y="1356.0" font-size="15" text-anchor="start" fill="#2a2a2a">柜门 浅紫</text>
+<rect x="335" y="1330" width="40" height="40" rx="10" fill="#d5c6e3" stroke="#00000025"/>
+<text x="387.0" y="1356.0" font-size="15" text-anchor="start" fill="#2a2a2a">衣柜门 更浅紫</text>
+<rect x="570" y="1330" width="40" height="40" rx="10" fill="#d8b483" stroke="#00000025"/>
+<text x="622.0" y="1356.0" font-size="15" text-anchor="start" fill="#2a2a2a">弧形 原木</text>
+<rect x="805" y="1330" width="40" height="40" rx="10" fill="#c3925f" stroke="#00000025"/>
+<text x="857.0" y="1356.0" font-size="15" text-anchor="start" fill="#2a2a2a">台面 深原木</text>
+<rect x="100" y="1386" width="40" height="40" rx="10" fill="#f7f0e6" stroke="#00000025"/>
+<text x="152.0" y="1412.0" font-size="15" text-anchor="start" fill="#2a2a2a">隔墙 奶油白</text>
+<rect x="335" y="1386" width="40" height="40" rx="10" fill="#2b2a2e" stroke="#00000025"/>
+<text x="387.0" y="1412.0" font-size="15" text-anchor="start" fill="#2a2a2a">Li 黑</text>
+<rect x="570" y="1386" width="40" height="40" rx="10" fill="#6d4a8c" stroke="#00000025"/>
+<text x="622.0" y="1412.0" font-size="15" text-anchor="start" fill="#2a2a2a">QQ 紫</text>
+<rect x="805" y="1386" width="40" height="40" rx="10" fill="#e8823a" stroke="#00000025"/>
+<text x="857.0" y="1412.0" font-size="15" text-anchor="start" fill="#2a2a2a">小珵 橙</text>
+<rect x="1100" y="140" width="1000" height="1340" rx="28" fill="#fffdf9" filter="url(#card)"/>
+<text x="1140.0" y="198.0" font-size="30" text-anchor="start" fill="#2a2a2a" font-weight="700">B · 李子 + 南瓜</text>
+<text x="1140.0" y="232.0" font-size="17" text-anchor="start" fill="#7a7068">特别、有个性：深李子紫柜门，橙色弧形和椭圆口当亮点</text>
+<pattern id="gwood1" width="60" height="9" patternUnits="userSpaceOnUse"><rect width="60" height="9" fill="#c9955c"/><path d="M0 3 Q15 1 30 3 T60 3" stroke="#00000014" fill="none"/><path d="M0 7 Q20 8 40 6 T60 7" stroke="#ffffff22" fill="none"/></pattern>
+<pattern id="gtop1" width="60" height="9" patternUnits="userSpaceOnUse"><rect width="60" height="9" fill="#a86f3d"/><path d="M0 3 Q15 1 30 3 T60 3" stroke="#00000014" fill="none"/><path d="M0 7 Q20 8 40 6 T60 7" stroke="#ffffff22" fill="none"/></pattern>
+<polygon points="1227.0,920.0 1249.5,570.0 1264.5,295.0 1599.5,270.0 1934.5,295.0 1949.5,570.0 1972.0,920.0" fill="#efe7dc"/>
+<rect x="1249.5" y="320.0" width="700.0" height="250.0" rx="0" fill="#f6efe4" stroke="none" stroke-width="1.2" />
+<ellipse cx="1617.0" cy="465.0" rx="110.0" ry="65.0" fill="#33404d" stroke="#e8823a" stroke-width="9"/>
+<ellipse cx="1617.0" cy="455.0" rx="85.0" ry="40.0" fill="#ffffff10"/>
+<rect x="1264.5" y="384.0" width="467.5" height="6.0" rx="0" fill="url(#gwood1)" stroke="none" stroke-width="1.2" />
+<rect x="1268.5" y="337.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="1268.5" y="360.0" width="22.0" height="24.0" rx="3" fill="#f1d9a8" stroke="none" stroke-width="1.2" />
+<rect x="1268.0" y="330.0" width="23.0" height="7.5" rx="2" fill="#e8823a" stroke="none" stroke-width="1.2" />
+<rect x="1296.5" y="337.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="1296.5" y="360.0" width="22.0" height="24.0" rx="3" fill="#d98a54" stroke="none" stroke-width="1.2" />
+<rect x="1296.0" y="330.0" width="23.0" height="7.5" rx="2" fill="#e8823a" stroke="none" stroke-width="1.2" />
+<rect x="1324.5" y="337.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="1324.5" y="360.0" width="22.0" height="24.0" rx="3" fill="#9fb07a" stroke="none" stroke-width="1.2" />
+<rect x="1324.0" y="330.0" width="23.0" height="7.5" rx="2" fill="#e8823a" stroke="none" stroke-width="1.2" />
+<rect x="1352.5" y="337.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="1352.5" y="360.0" width="22.0" height="24.0" rx="3" fill="#c45a46" stroke="none" stroke-width="1.2" />
+<rect x="1352.0" y="330.0" width="23.0" height="7.5" rx="2" fill="#e8823a" stroke="none" stroke-width="1.2" />
+<rect x="1380.5" y="337.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="1380.5" y="360.0" width="22.0" height="24.0" rx="3" fill="#f1d9a8" stroke="none" stroke-width="1.2" />
+<rect x="1380.0" y="330.0" width="23.0" height="7.5" rx="2" fill="#e8823a" stroke="none" stroke-width="1.2" />
+<rect x="1408.5" y="337.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="1408.5" y="360.0" width="22.0" height="24.0" rx="3" fill="#d98a54" stroke="none" stroke-width="1.2" />
+<rect x="1408.0" y="330.0" width="23.0" height="7.5" rx="2" fill="#e8823a" stroke="none" stroke-width="1.2" />
+<rect x="1436.5" y="337.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="1436.5" y="360.0" width="22.0" height="24.0" rx="3" fill="#9fb07a" stroke="none" stroke-width="1.2" />
+<rect x="1436.0" y="330.0" width="23.0" height="7.5" rx="2" fill="#e8823a" stroke="none" stroke-width="1.2" />
+<rect x="1464.5" y="337.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="1464.5" y="360.0" width="22.0" height="24.0" rx="3" fill="#c45a46" stroke="none" stroke-width="1.2" />
+<rect x="1464.0" y="330.0" width="23.0" height="7.5" rx="2" fill="#e8823a" stroke="none" stroke-width="1.2" />
+<rect x="1492.5" y="337.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="1492.5" y="360.0" width="22.0" height="24.0" rx="3" fill="#f1d9a8" stroke="none" stroke-width="1.2" />
+<rect x="1492.0" y="330.0" width="23.0" height="7.5" rx="2" fill="#e8823a" stroke="none" stroke-width="1.2" />
+<rect x="1520.5" y="337.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="1520.5" y="360.0" width="22.0" height="24.0" rx="3" fill="#d98a54" stroke="none" stroke-width="1.2" />
+<rect x="1520.0" y="330.0" width="23.0" height="7.5" rx="2" fill="#e8823a" stroke="none" stroke-width="1.2" />
+<rect x="1548.5" y="337.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="1548.5" y="360.0" width="22.0" height="24.0" rx="3" fill="#9fb07a" stroke="none" stroke-width="1.2" />
+<rect x="1548.0" y="330.0" width="23.0" height="7.5" rx="2" fill="#e8823a" stroke="none" stroke-width="1.2" />
+<rect x="1576.5" y="337.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="1576.5" y="360.0" width="22.0" height="24.0" rx="3" fill="#c45a46" stroke="none" stroke-width="1.2" />
+<rect x="1576.0" y="330.0" width="23.0" height="7.5" rx="2" fill="#e8823a" stroke="none" stroke-width="1.2" />
+<rect x="1604.5" y="337.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="1604.5" y="360.0" width="22.0" height="24.0" rx="3" fill="#f1d9a8" stroke="none" stroke-width="1.2" />
+<rect x="1604.0" y="330.0" width="23.0" height="7.5" rx="2" fill="#e8823a" stroke="none" stroke-width="1.2" />
+<rect x="1632.5" y="337.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="1632.5" y="360.0" width="22.0" height="24.0" rx="3" fill="#d98a54" stroke="none" stroke-width="1.2" />
+<rect x="1632.0" y="330.0" width="23.0" height="7.5" rx="2" fill="#e8823a" stroke="none" stroke-width="1.2" />
+<rect x="1660.5" y="337.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="1660.5" y="360.0" width="22.0" height="24.0" rx="3" fill="#9fb07a" stroke="none" stroke-width="1.2" />
+<rect x="1660.0" y="330.0" width="23.0" height="7.5" rx="2" fill="#e8823a" stroke="none" stroke-width="1.2" />
+<rect x="1688.5" y="337.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="1688.5" y="360.0" width="22.0" height="24.0" rx="3" fill="#c45a46" stroke="none" stroke-width="1.2" />
+<rect x="1688.0" y="330.0" width="23.0" height="7.5" rx="2" fill="#e8823a" stroke="none" stroke-width="1.2" />
+<rect x="1264.5" y="367.0" width="467.5" height="17.0" rx="3" fill="#5b3550" stroke="#00000025" stroke-width="1.2" />
+<path d="M 1732.0 570.0 L 1732.0 310.0 L 1797.0 310.0 L 1797.0 570.0 Z" fill="#e8823a" stroke="#00000030"/>
+<rect x="1732.0" y="310.0" width="65.0" height="260.0" fill="url(#shadeL1)"/>
+<rect x="1798.0" y="311.5" width="134.0" height="257.0" rx="3" fill="#5b3550" stroke="#00000030" stroke-width="1.2" />
+<rect x="1732.0" y="308.0" width="200.0" height="7.0" rx="0" fill="url(#gwood1)" stroke="none" stroke-width="1.2" />
+<rect x="1249.5" y="579.0" width="700.0" height="341.0" rx="0" fill="#5b3550" stroke="none" stroke-width="1.2" />
+<path d="M 1249.5 920.0 L 1249.5 579.0 L 1314.5 579.0 L 1314.5 920.0 Z" fill="#e8823a" stroke="#00000030"/>
+<rect x="1249.5" y="579.0" width="65.0" height="341.0" fill="url(#shadeL1)"/>
+<rect x="1315.5" y="582.0" width="95.0" height="330.5" rx="3" fill="#5b3550" stroke="#00000035" stroke-width="1.2" />
+<rect x="1318.5" y="584.0" width="89.0" height="5.0" rx="2" fill="#ffffff22" stroke="none" stroke-width="1.2" />
+<rect x="1411.5" y="582.0" width="95.0" height="330.5" rx="3" fill="#5b3550" stroke="#00000035" stroke-width="1.2" />
+<rect x="1414.5" y="584.0" width="89.0" height="5.0" rx="2" fill="#ffffff22" stroke="none" stroke-width="1.2" />
+<rect x="1507.5" y="582.0" width="92.5" height="330.5" rx="3" fill="#5b3550" stroke="#00000035" stroke-width="1.2" />
+<rect x="1510.5" y="584.0" width="86.5" height="5.0" rx="2" fill="#ffffff22" stroke="none" stroke-width="1.2" />
+<rect x="1601.0" y="582.0" width="92.5" height="330.5" rx="3" fill="#5b3550" stroke="#00000035" stroke-width="1.2" />
+<rect x="1604.0" y="584.0" width="86.5" height="5.0" rx="2" fill="#ffffff22" stroke="none" stroke-width="1.2" />
+<rect x="1694.5" y="582.0" width="255.0" height="330.5" rx="10" fill="#5b3550" stroke="#00000035" stroke-width="1.2" />
+<rect x="1249.5" y="567.0" width="700.0" height="12.0" rx="2" fill="url(#gtop1)" stroke="#00000030" stroke-width="1.2" />
+<rect x="1249.5" y="912.5" width="700.0" height="15.0" rx="0" fill="#3d2437" stroke="none" stroke-width="1.2" />
+<circle cx="1327.0" cy="645.0" r="7" fill="#d4b25a" stroke="#00000055"/>
+<circle cx="1683.0" cy="645.0" r="7" fill="#d4b25a" stroke="#00000055"/>
+<circle cx="1809.5" cy="442.5" r="7" fill="#d4b25a" stroke="#00000055"/>
+<rect x="1290.5" y="562.5" width="150.0" height="7.5" rx="3" fill="#c9cdd1"/>
+<path d="M 1279.5 567.0 L 1279.5 505.0 Q 1279.5 490.0 1297.0 490.0 L 1322.0 490.0" stroke="#8c9399" stroke-width="5" fill="none" stroke-linecap="round"/>
+<rect x="1197.0" y="927.5" width="805.0" height="10" fill="#8f857c" rx="4"/>
+<text x="1599.5" y="967.5" font-size="15" text-anchor="middle" fill="#7a7068">橱柜这面墙（坐在床上看）</text>
+<rect x="1227.0" y="1053.5" width="745.0" height="171.5" fill="#5b3550" stroke="#00000030"/>
+<rect x="1960.5" y="1062.5" width="9.0" height="162.5" fill="#00000022"/>
+<rect x="1733.5" y="1062.5" width="9.0" height="162.5" fill="#00000022"/>
+<rect x="1494.5" y="1062.5" width="9.0" height="162.5" fill="#00000022"/>
+<rect x="1229.5" y="1062.5" width="9.0" height="162.5" fill="#00000022"/>
+<rect x="1227.0" y="1053.5" width="745.0" height="9.0" fill="url(#gwood1)"/>
+<rect x="1230.0" y="1022.5" width="266.0" height="31.0" rx="16" fill="#e8823a"/>
+<rect x="1230.0" y="1022.5" width="266.0" height="31.0" rx="16" fill="url(#cush1)"/>
+<line x1="1244.0" y1="1038.0" x2="1482.0" y2="1038.0" stroke="#ffffff30" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="1363.0" y="975.0" font-size="16" text-anchor="middle" fill="#5a524b" font-weight="700">小珵</text>
+<rect x="1502.0" y="1022.5" width="230.5" height="31.0" rx="16" fill="#9c6bc0"/>
+<rect x="1502.0" y="1022.5" width="230.5" height="31.0" rx="16" fill="url(#cush1)"/>
+<line x1="1516.0" y1="1038.0" x2="1718.5" y2="1038.0" stroke="#ffffff30" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="1617.2" y="975.0" font-size="16" text-anchor="middle" fill="#5a524b" font-weight="700">QQ</text>
+<rect x="1738.5" y="1022.5" width="230.5" height="31.0" rx="16" fill="#2b2a2e"/>
+<rect x="1738.5" y="1022.5" width="230.5" height="31.0" rx="16" fill="url(#cush1)"/>
+<line x1="1752.5" y1="1038.0" x2="1955.0" y2="1038.0" stroke="#ffffff30" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="1853.8" y="975.0" font-size="16" text-anchor="middle" fill="#5a524b" font-weight="700">Li</text>
+<rect x="1197.0" y="1225.0" width="805.0" height="10" fill="#8f857c" rx="4"/>
+<text x="1599.5" y="1263.0" font-size="15" text-anchor="middle" fill="#7a7068">座位（站在过道往车尾看：左边是冰箱那头，右边是左门）</text>
+<rect x="1140" y="1330" width="40" height="40" rx="10" fill="#5b3550" stroke="#00000025"/>
+<text x="1192.0" y="1356.0" font-size="15" text-anchor="start" fill="#2a2a2a">柜门 李子紫</text>
+<rect x="1375" y="1330" width="40" height="40" rx="10" fill="#e8823a" stroke="#00000025"/>
+<text x="1427.0" y="1356.0" font-size="15" text-anchor="start" fill="#2a2a2a">弧形 南瓜橙</text>
+<rect x="1610" y="1330" width="40" height="40" rx="10" fill="#a86f3d" stroke="#00000025"/>
+<text x="1662.0" y="1356.0" font-size="15" text-anchor="start" fill="#2a2a2a">台面 胡桃木色</text>
+<rect x="1845" y="1330" width="40" height="40" rx="10" fill="#f6efe4" stroke="#00000025"/>
+<text x="1897.0" y="1356.0" font-size="15" text-anchor="start" fill="#2a2a2a">隔墙 暖白</text>
+<rect x="1140" y="1386" width="40" height="40" rx="10" fill="#d4b25a" stroke="#00000025"/>
+<text x="1192.0" y="1412.0" font-size="15" text-anchor="start" fill="#2a2a2a">锁 香槟金</text>
+<rect x="1375" y="1386" width="40" height="40" rx="10" fill="#2b2a2e" stroke="#00000025"/>
+<text x="1427.0" y="1412.0" font-size="15" text-anchor="start" fill="#2a2a2a">Li 黑</text>
+<rect x="1610" y="1386" width="40" height="40" rx="10" fill="#9c6bc0" stroke="#00000025"/>
+<text x="1662.0" y="1412.0" font-size="15" text-anchor="start" fill="#2a2a2a">QQ 亮紫</text>
+<rect x="1845" y="1386" width="40" height="40" rx="10" fill="#e8823a" stroke="#00000025"/>
+<text x="1897.0" y="1412.0" font-size="15" text-anchor="start" fill="#2a2a2a">小珵 橙</text>
+<rect x="60" y="1530" width="1000" height="1340" rx="28" fill="#fffdf9" filter="url(#card)"/>
+<text x="100.0" y="1588.0" font-size="30" text-anchor="start" fill="#2a2a2a" font-weight="700">C · 黑 + 原木 + 金</text>
+<text x="100.0" y="1622.0" font-size="17" text-anchor="start" fill="#7a7068">酷、耐脏：哑光黑柜门 + 原木弧形，Li 会喜欢</text>
+<pattern id="gwood2" width="60" height="9" patternUnits="userSpaceOnUse"><rect width="60" height="9" fill="#d8b483"/><path d="M0 3 Q15 1 30 3 T60 3" stroke="#00000014" fill="none"/><path d="M0 7 Q20 8 40 6 T60 7" stroke="#ffffff22" fill="none"/></pattern>
+<pattern id="gtop2" width="60" height="9" patternUnits="userSpaceOnUse"><rect width="60" height="9" fill="#d8b483"/><path d="M0 3 Q15 1 30 3 T60 3" stroke="#00000014" fill="none"/><path d="M0 7 Q20 8 40 6 T60 7" stroke="#ffffff22" fill="none"/></pattern>
+<pattern id="gcurve2" width="60" height="9" patternUnits="userSpaceOnUse"><rect width="60" height="9" fill="#d8b483"/><path d="M0 3 Q15 1 30 3 T60 3" stroke="#00000014" fill="none"/><path d="M0 7 Q20 8 40 6 T60 7" stroke="#ffffff22" fill="none"/></pattern>
+<polygon points="187.0,2310.0 209.5,1960.0 224.5,1685.0 559.5,1660.0 894.5,1685.0 909.5,1960.0 932.0,2310.0" fill="#ece6dd"/>
+<rect x="209.5" y="1710.0" width="700.0" height="250.0" rx="0" fill="#f4efe8" stroke="none" stroke-width="1.2" />
+<ellipse cx="577.0" cy="1855.0" rx="110.0" ry="65.0" fill="#33404d" stroke="#d8b483" stroke-width="9"/>
+<ellipse cx="577.0" cy="1845.0" rx="85.0" ry="40.0" fill="#ffffff10"/>
+<rect x="224.5" y="1774.0" width="467.5" height="6.0" rx="0" fill="url(#gwood2)" stroke="none" stroke-width="1.2" />
+<rect x="228.5" y="1727.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="228.5" y="1750.0" width="22.0" height="24.0" rx="3" fill="#f0e2c0" stroke="none" stroke-width="1.2" />
+<rect x="228.0" y="1720.0" width="23.0" height="7.5" rx="2" fill="#26262a" stroke="none" stroke-width="1.2" />
+<rect x="256.5" y="1727.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="256.5" y="1750.0" width="22.0" height="24.0" rx="3" fill="#cc7a3e" stroke="none" stroke-width="1.2" />
+<rect x="256.0" y="1720.0" width="23.0" height="7.5" rx="2" fill="#26262a" stroke="none" stroke-width="1.2" />
+<rect x="284.5" y="1727.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="284.5" y="1750.0" width="22.0" height="24.0" rx="3" fill="#93a86c" stroke="none" stroke-width="1.2" />
+<rect x="284.0" y="1720.0" width="23.0" height="7.5" rx="2" fill="#26262a" stroke="none" stroke-width="1.2" />
+<rect x="312.5" y="1727.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="312.5" y="1750.0" width="22.0" height="24.0" rx="3" fill="#a8443a" stroke="none" stroke-width="1.2" />
+<rect x="312.0" y="1720.0" width="23.0" height="7.5" rx="2" fill="#26262a" stroke="none" stroke-width="1.2" />
+<rect x="340.5" y="1727.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="340.5" y="1750.0" width="22.0" height="24.0" rx="3" fill="#f0e2c0" stroke="none" stroke-width="1.2" />
+<rect x="340.0" y="1720.0" width="23.0" height="7.5" rx="2" fill="#26262a" stroke="none" stroke-width="1.2" />
+<rect x="368.5" y="1727.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="368.5" y="1750.0" width="22.0" height="24.0" rx="3" fill="#cc7a3e" stroke="none" stroke-width="1.2" />
+<rect x="368.0" y="1720.0" width="23.0" height="7.5" rx="2" fill="#26262a" stroke="none" stroke-width="1.2" />
+<rect x="396.5" y="1727.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="396.5" y="1750.0" width="22.0" height="24.0" rx="3" fill="#93a86c" stroke="none" stroke-width="1.2" />
+<rect x="396.0" y="1720.0" width="23.0" height="7.5" rx="2" fill="#26262a" stroke="none" stroke-width="1.2" />
+<rect x="424.5" y="1727.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="424.5" y="1750.0" width="22.0" height="24.0" rx="3" fill="#a8443a" stroke="none" stroke-width="1.2" />
+<rect x="424.0" y="1720.0" width="23.0" height="7.5" rx="2" fill="#26262a" stroke="none" stroke-width="1.2" />
+<rect x="452.5" y="1727.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="452.5" y="1750.0" width="22.0" height="24.0" rx="3" fill="#f0e2c0" stroke="none" stroke-width="1.2" />
+<rect x="452.0" y="1720.0" width="23.0" height="7.5" rx="2" fill="#26262a" stroke="none" stroke-width="1.2" />
+<rect x="480.5" y="1727.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="480.5" y="1750.0" width="22.0" height="24.0" rx="3" fill="#cc7a3e" stroke="none" stroke-width="1.2" />
+<rect x="480.0" y="1720.0" width="23.0" height="7.5" rx="2" fill="#26262a" stroke="none" stroke-width="1.2" />
+<rect x="508.5" y="1727.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="508.5" y="1750.0" width="22.0" height="24.0" rx="3" fill="#93a86c" stroke="none" stroke-width="1.2" />
+<rect x="508.0" y="1720.0" width="23.0" height="7.5" rx="2" fill="#26262a" stroke="none" stroke-width="1.2" />
+<rect x="536.5" y="1727.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="536.5" y="1750.0" width="22.0" height="24.0" rx="3" fill="#a8443a" stroke="none" stroke-width="1.2" />
+<rect x="536.0" y="1720.0" width="23.0" height="7.5" rx="2" fill="#26262a" stroke="none" stroke-width="1.2" />
+<rect x="564.5" y="1727.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="564.5" y="1750.0" width="22.0" height="24.0" rx="3" fill="#f0e2c0" stroke="none" stroke-width="1.2" />
+<rect x="564.0" y="1720.0" width="23.0" height="7.5" rx="2" fill="#26262a" stroke="none" stroke-width="1.2" />
+<rect x="592.5" y="1727.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="592.5" y="1750.0" width="22.0" height="24.0" rx="3" fill="#cc7a3e" stroke="none" stroke-width="1.2" />
+<rect x="592.0" y="1720.0" width="23.0" height="7.5" rx="2" fill="#26262a" stroke="none" stroke-width="1.2" />
+<rect x="620.5" y="1727.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="620.5" y="1750.0" width="22.0" height="24.0" rx="3" fill="#93a86c" stroke="none" stroke-width="1.2" />
+<rect x="620.0" y="1720.0" width="23.0" height="7.5" rx="2" fill="#26262a" stroke="none" stroke-width="1.2" />
+<rect x="648.5" y="1727.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="648.5" y="1750.0" width="22.0" height="24.0" rx="3" fill="#a8443a" stroke="none" stroke-width="1.2" />
+<rect x="648.0" y="1720.0" width="23.0" height="7.5" rx="2" fill="#26262a" stroke="none" stroke-width="1.2" />
+<rect x="224.5" y="1757.0" width="467.5" height="17.0" rx="3" fill="#26262a" stroke="#00000025" stroke-width="1.2" />
+<path d="M 692.0 1960.0 L 692.0 1700.0 L 757.0 1700.0 L 757.0 1960.0 Z" fill="url(#gcurve2)" stroke="#00000030"/>
+<rect x="692.0" y="1700.0" width="65.0" height="260.0" fill="url(#shadeL2)"/>
+<rect x="758.0" y="1701.5" width="134.0" height="257.0" rx="3" fill="#26262a" stroke="#00000030" stroke-width="1.2" />
+<rect x="692.0" y="1698.0" width="200.0" height="7.0" rx="0" fill="url(#gwood2)" stroke="none" stroke-width="1.2" />
+<rect x="209.5" y="1969.0" width="700.0" height="341.0" rx="0" fill="#26262a" stroke="none" stroke-width="1.2" />
+<path d="M 209.5 2310.0 L 209.5 1969.0 L 274.5 1969.0 L 274.5 2310.0 Z" fill="url(#gcurve2)" stroke="#00000030"/>
+<rect x="209.5" y="1969.0" width="65.0" height="341.0" fill="url(#shadeL2)"/>
+<rect x="275.5" y="1972.0" width="95.0" height="330.5" rx="3" fill="#26262a" stroke="#00000035" stroke-width="1.2" />
+<rect x="278.5" y="1974.0" width="89.0" height="5.0" rx="2" fill="#ffffff22" stroke="none" stroke-width="1.2" />
+<rect x="371.5" y="1972.0" width="95.0" height="330.5" rx="3" fill="#26262a" stroke="#00000035" stroke-width="1.2" />
+<rect x="374.5" y="1974.0" width="89.0" height="5.0" rx="2" fill="#ffffff22" stroke="none" stroke-width="1.2" />
+<rect x="467.5" y="1972.0" width="92.5" height="330.5" rx="3" fill="#26262a" stroke="#00000035" stroke-width="1.2" />
+<rect x="470.5" y="1974.0" width="86.5" height="5.0" rx="2" fill="#ffffff22" stroke="none" stroke-width="1.2" />
+<rect x="561.0" y="1972.0" width="92.5" height="330.5" rx="3" fill="#26262a" stroke="#00000035" stroke-width="1.2" />
+<rect x="564.0" y="1974.0" width="86.5" height="5.0" rx="2" fill="#ffffff22" stroke="none" stroke-width="1.2" />
+<rect x="654.5" y="1972.0" width="255.0" height="330.5" rx="10" fill="#26262a" stroke="#00000035" stroke-width="1.2" />
+<rect x="209.5" y="1957.0" width="700.0" height="12.0" rx="2" fill="url(#gtop2)" stroke="#00000030" stroke-width="1.2" />
+<rect x="209.5" y="2302.5" width="700.0" height="15.0" rx="0" fill="#111" stroke="none" stroke-width="1.2" />
+<circle cx="287.0" cy="2035.0" r="7" fill="#c9a227" stroke="#00000055"/>
+<circle cx="643.0" cy="2035.0" r="7" fill="#c9a227" stroke="#00000055"/>
+<circle cx="769.5" cy="1832.5" r="7" fill="#c9a227" stroke="#00000055"/>
+<rect x="250.5" y="1952.5" width="150.0" height="7.5" rx="3" fill="#c9cdd1"/>
+<path d="M 239.5 1957.0 L 239.5 1895.0 Q 239.5 1880.0 257.0 1880.0 L 282.0 1880.0" stroke="#8c9399" stroke-width="5" fill="none" stroke-linecap="round"/>
+<rect x="157.0" y="2317.5" width="805.0" height="10" fill="#8a827a" rx="4"/>
+<text x="559.5" y="2357.5" font-size="15" text-anchor="middle" fill="#7a7068">橱柜这面墙（坐在床上看）</text>
+<rect x="187.0" y="2443.5" width="745.0" height="171.5" fill="#d8b483" stroke="#00000030"/>
+<rect x="920.5" y="2452.5" width="9.0" height="162.5" fill="#00000022"/>
+<rect x="693.5" y="2452.5" width="9.0" height="162.5" fill="#00000022"/>
+<rect x="454.5" y="2452.5" width="9.0" height="162.5" fill="#00000022"/>
+<rect x="189.5" y="2452.5" width="9.0" height="162.5" fill="#00000022"/>
+<rect x="187.0" y="2443.5" width="745.0" height="9.0" fill="url(#gwood2)"/>
+<rect x="190.0" y="2412.5" width="266.0" height="31.0" rx="16" fill="#e8823a"/>
+<rect x="190.0" y="2412.5" width="266.0" height="31.0" rx="16" fill="url(#cush2)"/>
+<line x1="204.0" y1="2428.0" x2="442.0" y2="2428.0" stroke="#ffffff30" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="323.0" y="2365.0" font-size="16" text-anchor="middle" fill="#5a524b" font-weight="700">小珵</text>
+<rect x="462.0" y="2412.5" width="230.5" height="31.0" rx="16" fill="#e7a1b8"/>
+<rect x="462.0" y="2412.5" width="230.5" height="31.0" rx="16" fill="url(#cush2)"/>
+<line x1="476.0" y1="2428.0" x2="678.5" y2="2428.0" stroke="#ffffff30" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="577.2" y="2365.0" font-size="16" text-anchor="middle" fill="#5a524b" font-weight="700">QQ</text>
+<rect x="698.5" y="2412.5" width="230.5" height="31.0" rx="16" fill="#2b2a2e"/>
+<rect x="698.5" y="2412.5" width="230.5" height="31.0" rx="16" fill="url(#cush2)"/>
+<line x1="712.5" y1="2428.0" x2="915.0" y2="2428.0" stroke="#ffffff30" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="813.8" y="2365.0" font-size="16" text-anchor="middle" fill="#5a524b" font-weight="700">Li</text>
+<rect x="157.0" y="2615.0" width="805.0" height="10" fill="#8a827a" rx="4"/>
+<text x="559.5" y="2653.0" font-size="15" text-anchor="middle" fill="#7a7068">座位（站在过道往车尾看：左边是冰箱那头，右边是左门）</text>
+<rect x="100" y="2720" width="40" height="40" rx="10" fill="#26262a" stroke="#00000025"/>
+<text x="152.0" y="2746.0" font-size="15" text-anchor="start" fill="#2a2a2a">柜门 哑光黑</text>
+<rect x="335" y="2720" width="40" height="40" rx="10" fill="#d8b483" stroke="#00000025"/>
+<text x="387.0" y="2746.0" font-size="15" text-anchor="start" fill="#2a2a2a">弧形 原木</text>
+<rect x="570" y="2720" width="40" height="40" rx="10" fill="#f4efe8" stroke="#00000025"/>
+<text x="622.0" y="2746.0" font-size="15" text-anchor="start" fill="#2a2a2a">隔墙 暖白</text>
+<rect x="805" y="2720" width="40" height="40" rx="10" fill="#c9a227" stroke="#00000025"/>
+<text x="857.0" y="2746.0" font-size="15" text-anchor="start" fill="#2a2a2a">锁 黄铜</text>
+<rect x="100" y="2776" width="40" height="40" rx="10" fill="#26262a" stroke="#00000025"/>
+<text x="152.0" y="2802.0" font-size="15" text-anchor="start" fill="#2a2a2a">调料架 黑</text>
+<rect x="335" y="2776" width="40" height="40" rx="10" fill="#2b2a2e" stroke="#00000025"/>
+<text x="387.0" y="2802.0" font-size="15" text-anchor="start" fill="#2a2a2a">Li 黑</text>
+<rect x="570" y="2776" width="40" height="40" rx="10" fill="#e7a1b8" stroke="#00000025"/>
+<text x="622.0" y="2802.0" font-size="15" text-anchor="start" fill="#2a2a2a">QQ 粉</text>
+<rect x="805" y="2776" width="40" height="40" rx="10" fill="#e8823a" stroke="#00000025"/>
+<text x="857.0" y="2802.0" font-size="15" text-anchor="start" fill="#2a2a2a">小珵 橙</text>
+<rect x="1100" y="1530" width="1000" height="1340" rx="28" fill="#fffdf9" filter="url(#card)"/>
+<text x="1140.0" y="1588.0" font-size="30" text-anchor="start" fill="#2a2a2a" font-weight="700">D · 奶油 + 紫边</text>
+<text x="1140.0" y="1622.0" font-size="17" text-anchor="start" fill="#7a7068">明亮、显大：奶油白柜门，紫色弧形，橙色椭圆口</text>
+<pattern id="gwood3" width="60" height="9" patternUnits="userSpaceOnUse"><rect width="60" height="9" fill="#d8b483"/><path d="M0 3 Q15 1 30 3 T60 3" stroke="#00000014" fill="none"/><path d="M0 7 Q20 8 40 6 T60 7" stroke="#ffffff22" fill="none"/></pattern>
+<pattern id="gtop3" width="60" height="9" patternUnits="userSpaceOnUse"><rect width="60" height="9" fill="#c9955c"/><path d="M0 3 Q15 1 30 3 T60 3" stroke="#00000014" fill="none"/><path d="M0 7 Q20 8 40 6 T60 7" stroke="#ffffff22" fill="none"/></pattern>
+<polygon points="1227.0,2310.0 1249.5,1960.0 1264.5,1685.0 1599.5,1660.0 1934.5,1685.0 1949.5,1960.0 1972.0,2310.0" fill="#efe9e0"/>
+<rect x="1249.5" y="1710.0" width="700.0" height="250.0" rx="0" fill="#f8f3ea" stroke="none" stroke-width="1.2" />
+<ellipse cx="1617.0" cy="1855.0" rx="110.0" ry="65.0" fill="#33404d" stroke="#e8823a" stroke-width="9"/>
+<ellipse cx="1617.0" cy="1845.0" rx="85.0" ry="40.0" fill="#ffffff10"/>
+<rect x="1264.5" y="1774.0" width="467.5" height="6.0" rx="0" fill="url(#gwood3)" stroke="none" stroke-width="1.2" />
+<rect x="1268.5" y="1727.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="1268.5" y="1750.0" width="22.0" height="24.0" rx="3" fill="#f1d9a8" stroke="none" stroke-width="1.2" />
+<rect x="1268.0" y="1720.0" width="23.0" height="7.5" rx="2" fill="#7b56a3" stroke="none" stroke-width="1.2" />
+<rect x="1296.5" y="1727.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="1296.5" y="1750.0" width="22.0" height="24.0" rx="3" fill="#d98a54" stroke="none" stroke-width="1.2" />
+<rect x="1296.0" y="1720.0" width="23.0" height="7.5" rx="2" fill="#7b56a3" stroke="none" stroke-width="1.2" />
+<rect x="1324.5" y="1727.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="1324.5" y="1750.0" width="22.0" height="24.0" rx="3" fill="#9fb07a" stroke="none" stroke-width="1.2" />
+<rect x="1324.0" y="1720.0" width="23.0" height="7.5" rx="2" fill="#7b56a3" stroke="none" stroke-width="1.2" />
+<rect x="1352.5" y="1727.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="1352.5" y="1750.0" width="22.0" height="24.0" rx="3" fill="#c45a46" stroke="none" stroke-width="1.2" />
+<rect x="1352.0" y="1720.0" width="23.0" height="7.5" rx="2" fill="#7b56a3" stroke="none" stroke-width="1.2" />
+<rect x="1380.5" y="1727.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="1380.5" y="1750.0" width="22.0" height="24.0" rx="3" fill="#f1d9a8" stroke="none" stroke-width="1.2" />
+<rect x="1380.0" y="1720.0" width="23.0" height="7.5" rx="2" fill="#7b56a3" stroke="none" stroke-width="1.2" />
+<rect x="1408.5" y="1727.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="1408.5" y="1750.0" width="22.0" height="24.0" rx="3" fill="#d98a54" stroke="none" stroke-width="1.2" />
+<rect x="1408.0" y="1720.0" width="23.0" height="7.5" rx="2" fill="#7b56a3" stroke="none" stroke-width="1.2" />
+<rect x="1436.5" y="1727.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="1436.5" y="1750.0" width="22.0" height="24.0" rx="3" fill="#9fb07a" stroke="none" stroke-width="1.2" />
+<rect x="1436.0" y="1720.0" width="23.0" height="7.5" rx="2" fill="#7b56a3" stroke="none" stroke-width="1.2" />
+<rect x="1464.5" y="1727.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="1464.5" y="1750.0" width="22.0" height="24.0" rx="3" fill="#c45a46" stroke="none" stroke-width="1.2" />
+<rect x="1464.0" y="1720.0" width="23.0" height="7.5" rx="2" fill="#7b56a3" stroke="none" stroke-width="1.2" />
+<rect x="1492.5" y="1727.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="1492.5" y="1750.0" width="22.0" height="24.0" rx="3" fill="#f1d9a8" stroke="none" stroke-width="1.2" />
+<rect x="1492.0" y="1720.0" width="23.0" height="7.5" rx="2" fill="#7b56a3" stroke="none" stroke-width="1.2" />
+<rect x="1520.5" y="1727.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="1520.5" y="1750.0" width="22.0" height="24.0" rx="3" fill="#d98a54" stroke="none" stroke-width="1.2" />
+<rect x="1520.0" y="1720.0" width="23.0" height="7.5" rx="2" fill="#7b56a3" stroke="none" stroke-width="1.2" />
+<rect x="1548.5" y="1727.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="1548.5" y="1750.0" width="22.0" height="24.0" rx="3" fill="#9fb07a" stroke="none" stroke-width="1.2" />
+<rect x="1548.0" y="1720.0" width="23.0" height="7.5" rx="2" fill="#7b56a3" stroke="none" stroke-width="1.2" />
+<rect x="1576.5" y="1727.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="1576.5" y="1750.0" width="22.0" height="24.0" rx="3" fill="#c45a46" stroke="none" stroke-width="1.2" />
+<rect x="1576.0" y="1720.0" width="23.0" height="7.5" rx="2" fill="#7b56a3" stroke="none" stroke-width="1.2" />
+<rect x="1604.5" y="1727.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="1604.5" y="1750.0" width="22.0" height="24.0" rx="3" fill="#f1d9a8" stroke="none" stroke-width="1.2" />
+<rect x="1604.0" y="1720.0" width="23.0" height="7.5" rx="2" fill="#7b56a3" stroke="none" stroke-width="1.2" />
+<rect x="1632.5" y="1727.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="1632.5" y="1750.0" width="22.0" height="24.0" rx="3" fill="#d98a54" stroke="none" stroke-width="1.2" />
+<rect x="1632.0" y="1720.0" width="23.0" height="7.5" rx="2" fill="#7b56a3" stroke="none" stroke-width="1.2" />
+<rect x="1660.5" y="1727.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="1660.5" y="1750.0" width="22.0" height="24.0" rx="3" fill="#9fb07a" stroke="none" stroke-width="1.2" />
+<rect x="1660.0" y="1720.0" width="23.0" height="7.5" rx="2" fill="#7b56a3" stroke="none" stroke-width="1.2" />
+<rect x="1688.5" y="1727.5" width="22.0" height="46.5" rx="4" fill="#ffffffaa" stroke="#0000002a" stroke-width="1.2" />
+<rect x="1688.5" y="1750.0" width="22.0" height="24.0" rx="3" fill="#c45a46" stroke="none" stroke-width="1.2" />
+<rect x="1688.0" y="1720.0" width="23.0" height="7.5" rx="2" fill="#7b56a3" stroke="none" stroke-width="1.2" />
+<rect x="1264.5" y="1757.0" width="467.5" height="17.0" rx="3" fill="#7b56a3" stroke="#00000025" stroke-width="1.2" />
+<path d="M 1732.0 1960.0 L 1732.0 1700.0 L 1797.0 1700.0 L 1797.0 1960.0 Z" fill="#7b56a3" stroke="#00000030"/>
+<rect x="1732.0" y="1700.0" width="65.0" height="260.0" fill="url(#shadeL3)"/>
+<rect x="1798.0" y="1701.5" width="134.0" height="257.0" rx="3" fill="#efe4d2" stroke="#00000030" stroke-width="1.2" />
+<rect x="1732.0" y="1698.0" width="200.0" height="7.0" rx="0" fill="url(#gwood3)" stroke="none" stroke-width="1.2" />
+<rect x="1249.5" y="1969.0" width="700.0" height="341.0" rx="0" fill="#efe4d2" stroke="none" stroke-width="1.2" />
+<path d="M 1249.5 2310.0 L 1249.5 1969.0 L 1314.5 1969.0 L 1314.5 2310.0 Z" fill="#7b56a3" stroke="#00000030"/>
+<rect x="1249.5" y="1969.0" width="65.0" height="341.0" fill="url(#shadeL3)"/>
+<rect x="1315.5" y="1972.0" width="95.0" height="330.5" rx="3" fill="#efe4d2" stroke="#00000035" stroke-width="1.2" />
+<rect x="1318.5" y="1974.0" width="89.0" height="5.0" rx="2" fill="#ffffff22" stroke="none" stroke-width="1.2" />
+<rect x="1411.5" y="1972.0" width="95.0" height="330.5" rx="3" fill="#efe4d2" stroke="#00000035" stroke-width="1.2" />
+<rect x="1414.5" y="1974.0" width="89.0" height="5.0" rx="2" fill="#ffffff22" stroke="none" stroke-width="1.2" />
+<rect x="1507.5" y="1972.0" width="92.5" height="330.5" rx="3" fill="#efe4d2" stroke="#00000035" stroke-width="1.2" />
+<rect x="1510.5" y="1974.0" width="86.5" height="5.0" rx="2" fill="#ffffff22" stroke="none" stroke-width="1.2" />
+<rect x="1601.0" y="1972.0" width="92.5" height="330.5" rx="3" fill="#efe4d2" stroke="#00000035" stroke-width="1.2" />
+<rect x="1604.0" y="1974.0" width="86.5" height="5.0" rx="2" fill="#ffffff22" stroke="none" stroke-width="1.2" />
+<rect x="1694.5" y="1972.0" width="255.0" height="330.5" rx="10" fill="#efe4d2" stroke="#00000035" stroke-width="1.2" />
+<rect x="1249.5" y="1957.0" width="700.0" height="12.0" rx="2" fill="url(#gtop3)" stroke="#00000030" stroke-width="1.2" />
+<rect x="1249.5" y="2302.5" width="700.0" height="15.0" rx="0" fill="#7b56a3" stroke="none" stroke-width="1.2" />
+<circle cx="1327.0" cy="2035.0" r="7" fill="#26262a" stroke="#00000055"/>
+<circle cx="1683.0" cy="2035.0" r="7" fill="#26262a" stroke="#00000055"/>
+<circle cx="1809.5" cy="1832.5" r="7" fill="#26262a" stroke="#00000055"/>
+<rect x="1290.5" y="1952.5" width="150.0" height="7.5" rx="3" fill="#c9cdd1"/>
+<path d="M 1279.5 1957.0 L 1279.5 1895.0 Q 1279.5 1880.0 1297.0 1880.0 L 1322.0 1880.0" stroke="#8c9399" stroke-width="5" fill="none" stroke-linecap="round"/>
+<rect x="1197.0" y="2317.5" width="805.0" height="10" fill="#9a8f86" rx="4"/>
+<text x="1599.5" y="2357.5" font-size="15" text-anchor="middle" fill="#7a7068">橱柜这面墙（坐在床上看）</text>
+<rect x="1227.0" y="2443.5" width="745.0" height="171.5" fill="#efe4d2" stroke="#00000030"/>
+<rect x="1960.5" y="2452.5" width="9.0" height="162.5" fill="#00000022"/>
+<rect x="1733.5" y="2452.5" width="9.0" height="162.5" fill="#00000022"/>
+<rect x="1494.5" y="2452.5" width="9.0" height="162.5" fill="#00000022"/>
+<rect x="1229.5" y="2452.5" width="9.0" height="162.5" fill="#00000022"/>
+<rect x="1227.0" y="2443.5" width="745.0" height="9.0" fill="url(#gwood3)"/>
+<rect x="1230.0" y="2412.5" width="266.0" height="31.0" rx="16" fill="#e8823a"/>
+<rect x="1230.0" y="2412.5" width="266.0" height="31.0" rx="16" fill="url(#cush3)"/>
+<line x1="1244.0" y1="2428.0" x2="1482.0" y2="2428.0" stroke="#ffffff30" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="1363.0" y="2365.0" font-size="16" text-anchor="middle" fill="#5a524b" font-weight="700">小珵</text>
+<rect x="1502.0" y="2412.5" width="230.5" height="31.0" rx="16" fill="#7b56a3"/>
+<rect x="1502.0" y="2412.5" width="230.5" height="31.0" rx="16" fill="url(#cush3)"/>
+<line x1="1516.0" y1="2428.0" x2="1718.5" y2="2428.0" stroke="#ffffff30" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="1617.2" y="2365.0" font-size="16" text-anchor="middle" fill="#5a524b" font-weight="700">QQ</text>
+<rect x="1738.5" y="2412.5" width="230.5" height="31.0" rx="16" fill="#2b2a2e"/>
+<rect x="1738.5" y="2412.5" width="230.5" height="31.0" rx="16" fill="url(#cush3)"/>
+<line x1="1752.5" y1="2428.0" x2="1955.0" y2="2428.0" stroke="#ffffff30" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="1853.8" y="2365.0" font-size="16" text-anchor="middle" fill="#5a524b" font-weight="700">Li</text>
+<rect x="1197.0" y="2615.0" width="805.0" height="10" fill="#9a8f86" rx="4"/>
+<text x="1599.5" y="2653.0" font-size="15" text-anchor="middle" fill="#7a7068">座位（站在过道往车尾看：左边是冰箱那头，右边是左门）</text>
+<rect x="1140" y="2720" width="40" height="40" rx="10" fill="#efe4d2" stroke="#00000025"/>
+<text x="1192.0" y="2746.0" font-size="15" text-anchor="start" fill="#2a2a2a">柜门 奶油白</text>
+<rect x="1375" y="2720" width="40" height="40" rx="10" fill="#7b56a3" stroke="#00000025"/>
+<text x="1427.0" y="2746.0" font-size="15" text-anchor="start" fill="#2a2a2a">弧形 紫</text>
+<rect x="1610" y="2720" width="40" height="40" rx="10" fill="#e8823a" stroke="#00000025"/>
+<text x="1662.0" y="2746.0" font-size="15" text-anchor="start" fill="#2a2a2a">椭圆口 橙</text>
+<rect x="1845" y="2720" width="40" height="40" rx="10" fill="#c9955c" stroke="#00000025"/>
+<text x="1897.0" y="2746.0" font-size="15" text-anchor="start" fill="#2a2a2a">台面 原木</text>
+<rect x="1140" y="2776" width="40" height="40" rx="10" fill="#26262a" stroke="#00000025"/>
+<text x="1192.0" y="2802.0" font-size="15" text-anchor="start" fill="#2a2a2a">锁 黑</text>
+<rect x="1375" y="2776" width="40" height="40" rx="10" fill="#2b2a2e" stroke="#00000025"/>
+<text x="1427.0" y="2802.0" font-size="15" text-anchor="start" fill="#2a2a2a">Li 黑</text>
+<rect x="1610" y="2776" width="40" height="40" rx="10" fill="#7b56a3" stroke="#00000025"/>
+<text x="1662.0" y="2802.0" font-size="15" text-anchor="start" fill="#2a2a2a">QQ 紫</text>
+<rect x="1845" y="2776" width="40" height="40" rx="10" fill="#e8823a" stroke="#00000025"/>
+<text x="1897.0" y="2802.0" font-size="15" text-anchor="start" fill="#2a2a2a">小珵 橙</text>
 </svg>
