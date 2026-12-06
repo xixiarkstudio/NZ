@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1900" height="3000" viewBox="0 0 1900 3000" font-family="WenQuanYi Zen Hei, Arial, sans-serif">
 <rect width="1900" height="3000" fill="#fff"/>
 <text x="950.0" y="42.0" font-size="26" text-anchor="middle" fill="#1d1d1d" font-weight="bold">图 4 · 水桶：水槽柜两个 + 验车时再加两个 · 单位厘米</text>
-<text x="950.0" y="72.0" font-size="15" text-anchor="middle" fill="#444">桶都是 Rotaform 20L（23.6 宽 × 29.6 深 × 38.1 高）。水槽柜左前角 45° 斜板。轮子高度、存水弯高度是估的，买到实物再改。</text>
+<text x="950.0" y="72.0" font-size="15" text-anchor="middle" fill="#444">桶都是 Rotaform 20L（23.6 宽 × 29.6 深 × 38.1 高）。轮子高度、存水弯高度是估的，买到实物再改。</text>
 <defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker></defs>
 <text x="968.0" y="150.0" font-size="19" text-anchor="middle" fill="#1d1d1d" font-weight="bold">① 俯视（台面拿掉，看柜子里面）</text>
 <rect x="110.0" y="233.0" width="1760.0" height="13.2" fill="#efe0c4" stroke="#7a5a2c" stroke-width="1.3" />
@@ -9,13 +9,11 @@
 <rect x="198.0" y="398.0" width="176.0" height="429.0" fill="#cfcfcf" stroke="#6b6b6b" stroke-width="1.3" stroke-dasharray="6 4"/>
 <text x="187.0" y="794.0" font-size="10" text-anchor="end" fill="#555">左台阶坑</text>
 <line x1="198.0" y1="827.0" x2="198.0" y2="233.0" stroke="#2e7d32" stroke-width="4"/>
-<polygon points="267.3,398.0 374.0,398.0 374.0,644.4 334.4,644.4 267.3,577.3" fill="#d8c7a4" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.8" stroke-dasharray="4 3"/>
+<polygon points="267.3,398.0 374.0,398.0 374.0,644.4 267.3,644.4" fill="#d8c7a4" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.8" stroke-dasharray="4 3"/>
 <text x="319.0" y="420.0" font-size="9" text-anchor="middle" fill="#1d1d1d">K14 坑盖</text>
-<rect x="247.5" y="246.2" width="19.8" height="330.0" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
-<polygon points="247.5,576.2 335.5,664.2 354.2,664.2 247.5,557.5" fill="#7a5a2c" stroke="#3a3a3a" stroke-width="1.3" />
-<text x="176.0" y="629.0" font-size="11" text-anchor="end" fill="#7a5a2c">C1 斜板 45°</text>
-<rect x="335.5" y="644.4" width="110.0" height="19.8" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
-<text x="418.0" y="706.0" font-size="9" text-anchor="middle" fill="#1d1d1d">K13</text>
+<rect x="247.5" y="246.2" width="19.8" height="418.0" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="267.3" y="644.4" width="178.2" height="19.8" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="330.0" y="706.0" font-size="9" text-anchor="middle" fill="#1d1d1d">K13（固定）</text>
 <rect x="803.0" y="246.2" width="19.8" height="418.0" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="1343.1" y="246.2" width="19.8" height="418.0" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="1767.7" y="246.2" width="19.8" height="418.0" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
@@ -61,7 +59,6 @@
 <line x1="445.5" y1="827.0" x2="803.0" y2="827.0" stroke="#b02a2a" stroke-width="1"/><line x1="445.5" y1="822.0" x2="445.5" y2="832.0" stroke="#b02a2a" stroke-width="1"/><line x1="803.0" y1="822.0" x2="803.0" y2="832.0" stroke="#b02a2a" stroke-width="1"/><text x="624.2" y="843.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">门洞 32.5</text>
 <line x1="822.8" y1="827.0" x2="1214.4" y2="827.0" stroke="#b02a2a" stroke-width="1"/><line x1="822.8" y1="822.0" x2="822.8" y2="832.0" stroke="#b02a2a" stroke-width="1"/><line x1="1214.4" y1="822.0" x2="1214.4" y2="832.0" stroke="#b02a2a" stroke-width="1"/><text x="1018.6" y="843.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">门洞 35.6</text>
 <line x1="792.6" y1="249.5" x2="792.6" y2="575.1" stroke="#b02a2a" stroke-width="1"/><line x1="787.6" y1="249.5" x2="797.6" y2="249.5" stroke="#b02a2a" stroke-width="1"/><line x1="787.6" y1="575.1" x2="797.6" y2="575.1" stroke="#b02a2a" stroke-width="1"/><text x="785.6" y="412.3" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 785.6 412.3)">29.6</text>
-<line x1="247.5" y1="572.2" x2="335.5" y2="572.2" stroke="#7a5a2c" stroke-width="1"/><line x1="247.5" y1="567.2" x2="247.5" y2="577.2" stroke="#7a5a2c" stroke-width="1"/><line x1="335.5" y1="567.2" x2="335.5" y2="577.2" stroke="#7a5a2c" stroke-width="1"/><text x="291.5" y="566.2" font-size="11" text-anchor="middle" fill="#7a5a2c" font-weight="bold">斜 8</text>
 <text x="968.0" y="1318.0" font-size="19" text-anchor="middle" fill="#1d1d1d" font-weight="bold">② 正面剖开（坐在床上往车头看，门和挡条拿掉）</text>
 <rect x="198.0" y="2229.0" width="176.0" height="280.5" fill="#cfcfcf" stroke="#6b6b6b" stroke-width="1.3" />
 <rect x="267.3" y="2229.0" width="106.7" height="19.8" fill="#d8c7a4" stroke="#3a3a3a" stroke-width="1.3" />

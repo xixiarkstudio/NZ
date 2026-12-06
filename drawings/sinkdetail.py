@@ -26,7 +26,7 @@ def mpoly(v, pts, fill, stroke="#3a3a3a", sw=1.3, extra=""):
 def sink():
     W, H = 1900, 3000
     o = head(W, H, "图 4 · 水桶：水槽柜两个 + 验车时再加两个 · 单位厘米",
-             "桶都是 Rotaform 20L（23.6 宽 × 29.6 深 × 38.1 高）。水槽柜左前角 45° 斜板。轮子高度、存水弯高度是估的，买到实物再改。")
+             "桶都是 Rotaform 20L（23.6 宽 × 29.6 深 × 38.1 高）。轮子高度、存水弯高度是估的，买到实物再改。")
     o.append('<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker></defs>')
     # ================= plan
     p = V(o, 110, 200, 11.0, -8, 253)
@@ -37,15 +37,13 @@ def sink():
     p.text(-1, 199, "左台阶坑", 10, "end", "#555")
     p.line(0, 196, 0, 250, "#2e7d32", 4)
     # pit cover K14 (inside the curve, x 6.3-16)
-    pc = [(6.3, 235), (16, 235), (16, 212.6), (12.4, 212.6), (6.3, 218.7)]
+    pc = [(6.3, 235), (16, 235), (16, 212.6), (6.3, 212.6)]
     o.append(mpoly(p, pc, "#d8c7a4", extra='fill-opacity="0.8" stroke-dasharray="4 3"'))
     p.text(11, 233, "K14 坑盖", 9)
     # panels
-    p.box(4.5, CY, 6.3, 248.8, PLY18)
-    o.append(mpoly(p, [(4.5, 218.8), (12.5, 210.8), (14.2, 210.8), (4.5, 220.5)], "#7a5a2c"))
-    p.text(-2, 214, "C1 斜板 45°", 11, "end", "#7a5a2c")
-    p.box(12.5, 210.8, 22.5, 212.6, PLY18)
-    p.text(20, 207.0, "K13", 9)
+    p.box(4.5, 210.8, 6.3, 248.8, PLY18)
+    p.box(6.3, 210.8, 22.5, 212.6, PLY18)
+    p.text(12, 207.0, "K13（固定）", 9)
     p.box(K3A, 210.8, K3B, 248.8, PLY18)
     p.box(104.1, 210.8, 105.9, 248.8, PLY18)
     p.box(142.7, 210.8, 144.5, 248.8, PLY18)
@@ -100,7 +98,6 @@ def sink():
     p.H(22.5, K3A, 196, "门洞 32.5", off=0, up=False)
     p.H(K3B, 92.4, 196, "门洞 35.6", off=0, up=False)
     p.Vd(LX[1] + CW, YF, YB, "29.6", off=-6, left=True)
-    p.H(4.5, CX, CY, "斜 8", off=-4, col="#7a5a2c", size=11)
 
     # ================= front section
     s = V(o, 110, 1360, 11.0, -8, 79)
