@@ -70,7 +70,7 @@ def sink():
     o.append(f'<circle cx="{p.A(27.7):.1f}" cy="{p.B(229.3):.1f}" r="{15*p.S:.1f}" fill="none" stroke="#666" stroke-width="1.2" stroke-dasharray="5 4"/>')
     o.append(f'<circle cx="{p.A(27.7):.1f}" cy="{p.B(229.3):.1f}" r="{1.6*p.S:.1f}" fill="#777"/>')
     p.text(27.7, 232.2, "下水口", 9)
-    o.append(f'<circle cx="{p.A(10.5):.1f}" cy="{p.B(243.5):.1f}" r="{1.75*p.S:.1f}" fill="{BLUE}"/>')
+    o.append(f'<circle cx="{p.A(46):.1f}" cy="{p.B(243.5):.1f}" r="{1.75*p.S:.1f}" fill="{BLUE}"/>')
     # middle: inspection grey can, on the floor
     p.box(57.3, YF, 57.3 + CW, YB, GREYW, ["验车时", "灰水 20L", "直接放地上"], 12, extra='stroke-dasharray="6 4" fill-opacity="0.7"')
     p.note(92.5, 234, ["锅 碗"], 13)

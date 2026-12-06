@@ -229,11 +229,11 @@ def partition(o, ox, oy):
     v.box(101, 75, 141, 120, "none", ["衣柜贴在这里", "40 × 47"], 12, stroke="#7a5a2c", sw=2, extra='stroke-dasharray="8 5"')
     # spice rack
     v.box(7.5, 106, 101, 112.6, "#c9a572", extra='fill-opacity="0.7"')
-    v.box(24, 94.4, 50, 100, "#c9a572", extra='fill-opacity="0.7"')
+    v.box(7.5, 94.4, 33.5, 100, "#c9a572", extra='fill-opacity="0.7"')
     v.text(70, 115.5, "调料架 S1（底板离地 106，挡条到 112.6）", 11)
-    v.text(37, 91.5, "加高段：底板离地 94.4", 11)
-    o.append(f'<circle cx="{v.A(10.5):.1f}" cy="{v.B(77)}" r="6" fill="{BLUE}"/>')
-    v.text(13, 80, "水龙头（装在台面上，离隔墙 5.3）", 10, "start", BLUE)
+    v.text(20.5, 91.5, "加高段：底板离地 94.4", 11)
+    o.append(f'<circle cx="{v.A(46):.1f}" cy="{v.B(77)}" r="6" fill="{BLUE}"/>')
+    v.text(20, 80, "手压泵水龙头（装在台面上，离隔墙 5.3）→", 10, "start", BLUE)
     # dims
     v.H(0, 149, 0, "149", off=24, up=False, size=14)
     v.Vd(149, 0, 120, "120", off=22, size=14)

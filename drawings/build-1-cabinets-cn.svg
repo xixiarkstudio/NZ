@@ -11,28 +11,27 @@
 <rect x="187.2" y="224.4" width="923.8" height="310.0" fill="#efe0c4" stroke="#a08a63" stroke-width="1.3" fill-opacity="0.55"/>
 <ellipse cx="670.8" cy="404.2" rx="136.4" ry="80.6" fill="#cfe6f5" stroke="#3a3a3a" stroke-width="1.5" stroke-dasharray="6 4"/>
 <text x="670.8" y="401.0" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">椭圆开口 44 × 26</text><text x="670.8" y="416.0" font-size="12" text-anchor="middle" fill="#1d1d1d">通驾驶室</text>
-<rect x="233.7" y="295.1" width="102.3" height="16.1" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="497.2" y="295.1" width="316.2" height="16.1" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="336.0" y="367.0" width="161.2" height="16.1" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="339.1" y="230.6" width="37.2" height="136.4" fill="#b7a98a" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.6"/>
-<rect x="378.8" y="230.6" width="37.2" height="136.4" fill="#b7a98a" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.6"/>
-<rect x="418.5" y="230.6" width="37.2" height="136.4" fill="#b7a98a" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.6"/>
-<rect x="458.1" y="230.6" width="37.2" height="136.4" fill="#b7a98a" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.6"/>
-<rect x="336.0" y="348.4" width="161.2" height="34.7" fill="#c9a572" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.85"/>
+<rect x="394.9" y="295.1" width="418.5" height="16.1" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="233.7" y="367.0" width="161.2" height="16.1" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="236.8" y="230.6" width="37.2" height="136.4" fill="#b7a98a" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.6"/>
+<rect x="276.5" y="230.6" width="37.2" height="136.4" fill="#b7a98a" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.6"/>
+<rect x="316.2" y="230.6" width="37.2" height="136.4" fill="#b7a98a" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.6"/>
+<rect x="355.8" y="230.6" width="37.2" height="136.4" fill="#b7a98a" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.6"/>
+<rect x="233.7" y="348.4" width="161.2" height="34.7" fill="#c9a572" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.85"/>
 <rect x="233.7" y="270.3" width="579.7" height="40.9" fill="#c9a572" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.85"/>
-<rect x="236.8" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
-<rect x="271.5" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
-<rect x="305.0" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
-<rect x="503.4" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
-<rect x="538.1" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
-<rect x="572.8" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
-<rect x="607.6" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
-<rect x="642.3" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
-<rect x="677.0" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
-<rect x="711.7" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
-<rect x="746.4" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
-<rect x="781.2" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
-<text x="416.6" y="404.3" font-size="11" text-anchor="middle" fill="#b02a2a" font-weight="bold">加高段：4 个高瓶（Ø6 × 高 22）</text><text x="416.6" y="418.1" font-size="11" text-anchor="middle" fill="#b02a2a">底板离地 94.4，宽 26</text>
+<rect x="398.0" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
+<rect x="432.7" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
+<rect x="467.4" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
+<rect x="502.2" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
+<rect x="536.9" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
+<rect x="571.6" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
+<rect x="606.3" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
+<rect x="641.0" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
+<rect x="675.8" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
+<rect x="710.5" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
+<rect x="745.2" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
+<rect x="779.9" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
+<text x="314.3" y="404.3" font-size="11" text-anchor="middle" fill="#b02a2a" font-weight="bold">加高段：4 个高瓶（Ø6 × 高 22）</text><text x="314.3" y="418.1" font-size="11" text-anchor="middle" fill="#b02a2a">底板离地 94.4，宽 26</text>
 <text x="658.4" y="256.2" font-size="11" text-anchor="middle" fill="#1d1d1d" font-weight="bold">调料架 S1：矮瓶约 12 个（Ø5 × 高 11 估）</text>
 <text x="447.6" y="475.5" font-size="11" text-anchor="middle" fill="#1d1d1d">隔墙 P1（12）149 × 120，两边按车身现场修</text>
 <rect x="215.1" y="519.5" width="11.2" height="607.0" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
@@ -67,9 +66,10 @@
 <rect x="413.5" y="580.9" width="3.7" height="31.0" fill="#555" stroke="#3a3a3a" stroke-width="1.3" />
 <circle cx="752.6" cy="627.4" r="7" fill="#c9a227" stroke="#3a3a3a" stroke-width="1.5"/>
 <rect x="265.9" y="503.4" width="186.0" height="93.0" fill="#b8c0c6" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.7" stroke-dasharray="4 3"/><text x="358.9" y="553.8" font-size="11" text-anchor="middle" fill="#1d1d1d" font-weight="bold">圆水槽 Ø30 深 15（已买）</text>
-<line x1="252.3" y1="503.4" x2="252.3" y2="367.0" stroke="#1565c0" stroke-width="3" stroke-dasharray="5 3"/>
-<line x1="252.3" y1="367.0" x2="323.6" y2="367.0" stroke="#1565c0" stroke-width="3" stroke-dasharray="5 3"/>
-<text x="261.6" y="441.4" font-size="11" text-anchor="start" fill="#1565c0">水龙头在水槽左后方</text>
+<line x1="472.4" y1="503.4" x2="472.4" y2="367.0" stroke="#1565c0" stroke-width="3" stroke-dasharray="5 3"/>
+<line x1="472.4" y1="367.0" x2="401.1" y2="367.0" stroke="#1565c0" stroke-width="3" stroke-dasharray="5 3"/>
+<text x="484.8" y="441.4" font-size="11" text-anchor="start" fill="#1565c0">手压泵水龙头</text>
+<text x="484.8" y="463.1" font-size="11" text-anchor="start" fill="#1565c0">在水槽右后方</text>
 <rect x="766.9" y="957.2" width="334.8" height="11.2" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="766.9" y="503.4" width="316.2" height="16.1" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" />
 <polygon points="754.5,966.5 754.5,453.8 757.6,454.1 760.7,454.8 763.8,456.1 766.9,457.7 770.0,459.6 773.1,461.7 776.2,463.9 779.3,466.1 782.4,468.1 785.5,469.8 788.6,471.1 791.7,472.0 794.8,472.4 797.9,472.3 801.0,471.6 804.1,470.5 807.2,469.0 810.3,467.1 813.4,465.0 816.5,462.8 819.6,460.6 822.7,458.6 825.8,456.8 828.9,455.4 832.0,454.4 835.1,453.9 838.2,453.9 841.3,454.4 844.4,455.4 847.5,456.8 850.6,458.6 853.7,460.6 856.8,462.8 859.9,465.0 863.0,467.1 866.1,469.0 869.2,470.5 872.3,471.6 875.4,472.3 878.5,472.4 881.6,472.0 884.7,471.1 887.8,469.8 890.9,468.1 894.0,466.1 897.1,463.9 900.2,461.7 903.3,459.6 906.4,457.7 909.5,456.1 912.6,454.8 915.7,454.1 918.8,453.8 921.9,454.1 925.0,454.8 928.1,456.1 931.2,457.7 934.3,459.6 937.4,461.7 940.5,463.9 943.6,466.1 946.7,468.1 949.8,469.8 952.9,471.1 956.0,472.0 959.1,472.4 962.2,472.3 965.3,471.6 968.4,470.5 971.5,469.0 974.6,467.1 977.7,465.0 980.8,462.8 983.9,460.6 987.0,458.6 990.1,456.8 993.2,455.4 996.3,454.4 999.4,453.9 1002.5,453.9 1005.6,454.4 1008.7,455.4 1011.8,456.8 1014.9,458.6 1018.0,460.6 1021.1,462.8 1024.2,465.0 1027.3,467.1 1030.4,469.0 1033.5,470.5 1036.6,471.6 1039.7,472.3 1042.8,472.4 1045.9,472.0 1049.0,471.1 1052.1,469.8 1055.2,468.1 1058.3,466.1 1061.4,463.9 1064.5,461.7 1067.6,459.6 1070.7,457.7 1073.8,456.1 1076.9,454.8 1080.0,454.1 1083.1,453.8 1083.1,966.5" fill="#f0e2c8" stroke="#3a3a3a" stroke-width="2" fill-opacity="0.92"/>
@@ -136,8 +136,8 @@
 <circle cx="1811.7" cy="315.5" r="93.0" fill="#b8c0c6" stroke="#3a3a3a" stroke-width="1.5"/>
 <circle cx="1811.7" cy="315.5" r="12.4" fill="#777"/>
 <text x="1811.7" y="354.6" font-size="11" text-anchor="middle" fill="#1d1d1d">圆水槽 Ø30（已买）</text>
-<circle cx="1705.1" cy="227.5" r="10.8" fill="#1565c0" stroke="#0d3c7a"/>
-<text x="1832.2" y="214.1" font-size="10" text-anchor="start" fill="#1565c0">← 水龙头孔 Ø3.5（估），中心离左墙 10.5、离隔墙 5.3</text>
+<circle cx="1925.2" cy="227.5" r="9.9" fill="#1565c0" stroke="#0d3c7a"/>
+<text x="1999.6" y="214.1" font-size="10" text-anchor="start" fill="#1565c0">← 手压泵水龙头孔约 Ø3.2（到货按实物），中心离 K3 9、离隔墙 5.3</text>
 <line x1="1718.7" y1="418.4" x2="1904.7" y2="418.4" stroke="#b02a2a" stroke-width="1"/><line x1="1718.7" y1="413.4" x2="1718.7" y2="423.4" stroke="#b02a2a" stroke-width="1"/><line x1="1904.7" y1="413.4" x2="1904.7" y2="423.4" stroke="#b02a2a" stroke-width="1"/><text x="1811.7" y="434.4" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">Ø30</text>
 <line x1="1661.9" y1="194.6" x2="1661.9" y2="315.5" stroke="#b02a2a" stroke-width="1"/><line x1="1656.9" y1="194.6" x2="1666.9" y2="194.6" stroke="#b02a2a" stroke-width="1"/><line x1="1656.9" y1="315.5" x2="1666.9" y2="315.5" stroke="#b02a2a" stroke-width="1"/><text x="1654.9" y="255.1" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1654.9 255.1)">中心离隔墙 19.5</text>
 <line x1="1667.9" y1="311.5" x2="1811.7" y2="311.5" stroke="#b02a2a" stroke-width="1"/><line x1="1667.9" y1="306.5" x2="1667.9" y2="316.5" stroke="#b02a2a" stroke-width="1"/><line x1="1811.7" y1="306.5" x2="1811.7" y2="316.5" stroke="#b02a2a" stroke-width="1"/><text x="1739.8" y="305.5" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">23.2</text>
@@ -390,9 +390,9 @@
 <text x="1847.0" y="2079.4" font-size="14" text-anchor="start" fill="#1d1d1d">S1</text>
 <text x="1905.0" y="2079.4" font-size="14" text-anchor="start" fill="#1d1d1d">调料架</text>
 <text x="2055.0" y="2079.4" font-size="14" text-anchor="start" fill="#1d1d1d">26 相思木</text>
-<text x="2119.0" y="2079.4" font-size="14" text-anchor="start" fill="#1d1d1d">底板 16.5 × 7、51 × 7、26 × 7；挡条 93.5 × 6.6、26 × 5.6</text>
+<text x="2119.0" y="2079.4" font-size="14" text-anchor="start" fill="#1d1d1d">底板 67.5 × 7、26 × 7；挡条 93.5 × 6.6、26 × 5.6</text>
 <text x="2269.0" y="2079.4" font-size="14" text-anchor="start" fill="#1d1d1d">各 1</text>
-<text x="2323.0" y="2079.4" font-size="14" text-anchor="start" fill="#b02a2a">用台面余料 140 × 21 那条；x 24–50 是加高段（底板离地 94.4，放 Ø6 × 高 22 的瓶 4 个），两边底板离地 106；长挡条整根横在 106–112.6</text>
+<text x="2323.0" y="2079.4" font-size="14" text-anchor="start" fill="#b02a2a">用台面余料 140 × 21 那条；x 7.5–33.5（最左）是加高段（底板离地 94.4，放 Ø6 × 高 22 的瓶 4 个），右边底板离地 106；长挡条整根横在 106–112.6</text>
 <rect x="1840.0" y="2088.0" width="896.0" height="27.0" fill="#faf8f3" stroke="#bbb" stroke-width="0.8" />
 <text x="1847.0" y="2106.4" font-size="14" text-anchor="start" fill="#1d1d1d">R1</text>
 <text x="1905.0" y="2106.4" font-size="14" text-anchor="start" fill="#1d1d1d">冰箱罩侧板（靠床）</text>
