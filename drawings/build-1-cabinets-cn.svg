@@ -11,27 +11,30 @@
 <rect x="187.2" y="224.4" width="923.8" height="310.0" fill="#efe0c4" stroke="#a08a63" stroke-width="1.3" fill-opacity="0.55"/>
 <ellipse cx="670.8" cy="404.2" rx="136.4" ry="80.6" fill="#cfe6f5" stroke="#3a3a3a" stroke-width="1.5" stroke-dasharray="6 4"/>
 <text x="670.8" y="401.0" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">椭圆开口 44 × 26</text><text x="670.8" y="416.0" font-size="12" text-anchor="middle" fill="#1d1d1d">通驾驶室</text>
-<rect x="233.7" y="295.1" width="579.7" height="16.1" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="233.7" y="295.1" width="102.3" height="16.1" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="497.2" y="295.1" width="316.2" height="16.1" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="336.0" y="367.0" width="161.2" height="16.1" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="339.1" y="230.6" width="37.2" height="136.4" fill="#b7a98a" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.6"/>
+<rect x="378.8" y="230.6" width="37.2" height="136.4" fill="#b7a98a" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.6"/>
+<rect x="418.5" y="230.6" width="37.2" height="136.4" fill="#b7a98a" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.6"/>
+<rect x="458.1" y="230.6" width="37.2" height="136.4" fill="#b7a98a" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.6"/>
+<rect x="336.0" y="348.4" width="161.2" height="34.7" fill="#c9a572" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.85"/>
 <rect x="233.7" y="270.3" width="579.7" height="40.9" fill="#c9a572" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.85"/>
 <rect x="236.8" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
 <rect x="271.5" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
-<rect x="306.2" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
-<rect x="341.0" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
-<rect x="375.7" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
-<rect x="410.4" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
-<rect x="445.1" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
-<rect x="479.8" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
-<rect x="514.6" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
-<rect x="549.3" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
-<rect x="584.0" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
-<rect x="618.7" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
-<rect x="653.4" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
-<rect x="688.2" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
-<rect x="722.9" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
-<rect x="757.6" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
-<text x="379.4" y="336.1" font-size="11" text-anchor="middle" fill="#1d1d1d" font-weight="bold">调料架 S1：一整排约 16 瓶</text><text x="379.4" y="349.9" font-size="11" text-anchor="middle" fill="#1d1d1d">（瓶子按 Ø5 × 高 11 估）</text>
-<text x="422.8" y="367.0" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">隔墙 P1（12）</text>
-<text x="422.8" y="422.8" font-size="11" text-anchor="middle" fill="#1d1d1d">149 × 120，两边按车身现场修</text>
+<rect x="305.0" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
+<rect x="503.4" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
+<rect x="538.1" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
+<rect x="572.8" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
+<rect x="607.6" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
+<rect x="642.3" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
+<rect x="677.0" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
+<rect x="711.7" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
+<rect x="746.4" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
+<rect x="781.2" y="226.9" width="31.0" height="68.2" fill="#9fb7a0" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="3 2" fill-opacity="0.5"/>
+<text x="416.6" y="404.3" font-size="11" text-anchor="middle" fill="#b02a2a" font-weight="bold">加高段：4 个高瓶（Ø6 × 高 22）</text><text x="416.6" y="418.1" font-size="11" text-anchor="middle" fill="#b02a2a">底板离地 94.4，宽 26</text>
+<text x="658.4" y="256.2" font-size="11" text-anchor="middle" fill="#1d1d1d" font-weight="bold">调料架 S1：矮瓶约 12 个（Ø5 × 高 11 估）</text>
+<text x="447.6" y="475.5" font-size="11" text-anchor="middle" fill="#1d1d1d">隔墙 P1（12）149 × 120，两边按车身现场修</text>
 <rect x="215.1" y="519.5" width="11.2" height="607.0" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="1071.9" y="519.5" width="11.2" height="607.0" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="528.2" y="519.5" width="11.2" height="448.9" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
@@ -422,9 +425,9 @@
 <text x="1847.0" y="2187.4" font-size="14" text-anchor="start" fill="#1d1d1d">S1</text>
 <text x="1905.0" y="2187.4" font-size="14" text-anchor="start" fill="#1d1d1d">调料架</text>
 <text x="2055.0" y="2187.4" font-size="14" text-anchor="start" fill="#1d1d1d">26 相思木</text>
-<text x="2119.0" y="2187.4" font-size="14" text-anchor="start" fill="#1d1d1d">底板 93.5 × 7，挡条 93.5 × 6.6</text>
+<text x="2119.0" y="2187.4" font-size="14" text-anchor="start" fill="#1d1d1d">底板 16.5 × 7、51 × 7、26 × 7；挡条 93.5 × 6.6、26 × 5.6</text>
 <text x="2269.0" y="2187.4" font-size="14" text-anchor="start" fill="#1d1d1d">各 1</text>
-<text x="2323.0" y="2187.4" font-size="14" text-anchor="start" fill="#b02a2a">用台面余料 140 × 21 那条；挡条钉在底板前面，高出底板 4；拧在隔墙正面最上面，底板离地 106；x 7.5–101（左头按车身斜面现场修）</text>
+<text x="2323.0" y="2187.4" font-size="14" text-anchor="start" fill="#b02a2a">用台面余料 140 × 21 那条；x 24–50 是加高段（底板离地 94.4，放 Ø6 × 高 22 的瓶 4 个），两边底板离地 106；长挡条整根横在 106–112.6</text>
 <rect x="1840.0" y="2196.0" width="896.0" height="27.0" fill="#faf8f3" stroke="#bbb" stroke-width="0.8" />
 <text x="1847.0" y="2214.4" font-size="14" text-anchor="start" fill="#1d1d1d">R1</text>
 <text x="1905.0" y="2214.4" font-size="14" text-anchor="start" fill="#1d1d1d">冰箱罩侧板（靠床）</text>
