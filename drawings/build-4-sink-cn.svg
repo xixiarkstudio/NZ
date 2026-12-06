@@ -63,51 +63,51 @@
 <line x1="792.6" y1="249.5" x2="792.6" y2="575.1" stroke="#b02a2a" stroke-width="1"/><line x1="787.6" y1="249.5" x2="797.6" y2="249.5" stroke="#b02a2a" stroke-width="1"/><line x1="787.6" y1="575.1" x2="797.6" y2="575.1" stroke="#b02a2a" stroke-width="1"/><text x="785.6" y="412.3" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 785.6 412.3)">29.6</text>
 <line x1="247.5" y1="572.2" x2="335.5" y2="572.2" stroke="#7a5a2c" stroke-width="1"/><line x1="247.5" y1="567.2" x2="247.5" y2="577.2" stroke="#7a5a2c" stroke-width="1"/><line x1="335.5" y1="567.2" x2="335.5" y2="577.2" stroke="#7a5a2c" stroke-width="1"/><text x="291.5" y="566.2" font-size="11" text-anchor="middle" fill="#7a5a2c" font-weight="bold">斜 8</text>
 <text x="968.0" y="1318.0" font-size="19" text-anchor="middle" fill="#1d1d1d" font-weight="bold">② 正面剖开（坐在床上往车头看，门和挡条拿掉）</text>
-<rect x="198.0" y="2174.0" width="176.0" height="280.5" fill="#cfcfcf" stroke="#6b6b6b" stroke-width="1.3" />
-<rect x="267.3" y="2174.0" width="106.7" height="19.8" fill="#d8c7a4" stroke="#3a3a3a" stroke-width="1.3" />
-<text x="319.0" y="2262.0" font-size="9" text-anchor="middle" fill="#1d1d1d">K14</text>
-<rect x="1661.0" y="2174.0" width="176.0" height="280.5" fill="#cfcfcf" stroke="#6b6b6b" stroke-width="1.3" />
-<line x1="374.0" y1="2174.0" x2="1661.0" y2="2174.0" stroke="#3a3a3a" stroke-width="3"/>
-<rect x="247.5" y="1432.6" width="19.8" height="1021.9" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="803.0" y="1432.6" width="19.8" height="741.4" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="1343.1" y="1432.6" width="19.8" height="741.4" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="1767.7" y="1432.6" width="19.8" height="1021.9" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="198.0" y="2229.0" width="176.0" height="280.5" fill="#cfcfcf" stroke="#6b6b6b" stroke-width="1.3" />
+<rect x="267.3" y="2229.0" width="106.7" height="19.8" fill="#d8c7a4" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="319.0" y="2317.0" font-size="9" text-anchor="middle" fill="#1d1d1d">K14</text>
+<rect x="1661.0" y="2229.0" width="176.0" height="280.5" fill="#cfcfcf" stroke="#6b6b6b" stroke-width="1.3" />
+<line x1="374.0" y1="2229.0" x2="1661.0" y2="2229.0" stroke="#3a3a3a" stroke-width="3"/>
+<rect x="247.5" y="1432.6" width="19.8" height="1076.9" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="803.0" y="1432.6" width="19.8" height="796.4" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="1343.1" y="1432.6" width="19.8" height="796.4" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="1767.7" y="1432.6" width="19.8" height="1076.9" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="247.5" y="1404.0" width="1540.0" height="28.6" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="1362.9" y="2154.2" width="404.8" height="19.8" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="1362.9" y="2209.2" width="404.8" height="19.8" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="337.7" y="1404.0" width="330.0" height="165.0" fill="#b8c0c6" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.8"/><text x="502.7" y="1490.3" font-size="11" text-anchor="middle" fill="#1d1d1d" font-weight="bold">水槽 Ø30 深 15</text>
-<rect x="480.7" y="1569.0" width="44.0" height="137.5" fill="none" stroke="#b02a2a" stroke-width="2" stroke-dasharray="5 4"/>
-<text x="539.0" y="1624.0" font-size="11" text-anchor="start" fill="#b02a2a">存水弯 + 接管：只有 12.5（等实测）</text>
-<rect x="278.3" y="2125.6" width="248.6" height="13.2" fill="#e9d6ae" stroke="#7a5a2c" stroke-width="1.3" />
-<circle cx="300.3" cy="2156.4" r="17.6" fill="#555"/>
-<circle cx="504.9" cy="2156.4" r="17.6" fill="#555"/>
-<rect x="272.8" y="1706.5" width="259.6" height="419.1" fill="#c9c4b8" stroke="#3a3a3a" stroke-width="1.3" /><text x="402.6" y="1904.5" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">桶 A</text><text x="402.6" y="1920.7" font-size="13" text-anchor="middle" fill="#1d1d1d">20L</text><text x="402.6" y="1937.0" font-size="13" text-anchor="middle" fill="#1d1d1d">高 38.1</text>
-<rect x="544.5" y="2125.6" width="248.6" height="13.2" fill="#e9d6ae" stroke="#7a5a2c" stroke-width="1.3" />
-<circle cx="566.5" cy="2156.4" r="17.6" fill="#555"/>
-<circle cx="771.1" cy="2156.4" r="17.6" fill="#555"/>
-<rect x="539.0" y="1706.5" width="259.6" height="419.1" fill="#cfe3f3" stroke="#3a3a3a" stroke-width="1.3" /><text x="668.8" y="1904.5" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">桶 B</text><text x="668.8" y="1920.7" font-size="13" text-anchor="middle" fill="#1d1d1d">20L</text><text x="668.8" y="1937.0" font-size="13" text-anchor="middle" fill="#1d1d1d">高 38.1</text>
-<rect x="828.3" y="1754.9" width="259.6" height="419.1" fill="#c9c4b8" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="6 4" fill-opacity="0.7"/><text x="958.1" y="1953.8" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">验车时</text><text x="958.1" y="1968.8" font-size="12" text-anchor="middle" fill="#1d1d1d">灰水 20L</text><text x="958.1" y="1983.8" font-size="12" text-anchor="middle" fill="#1d1d1d">放地上</text>
-<rect x="1408.0" y="1735.1" width="259.6" height="419.1" fill="#cfe3f3" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="6 4" fill-opacity="0.7"/><text x="1537.8" y="1941.4" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">验车时</text><text x="1537.8" y="1956.4" font-size="12" text-anchor="middle" fill="#1d1d1d">清水 20L</text>
-<rect x="1362.9" y="1698.8" width="404.8" height="13.2" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
-<text x="1565.3" y="1668.0" font-size="10" text-anchor="middle" fill="#1d1d1d">K6 隔板 离地 42（活动）</text>
-<text x="1565.3" y="1536.0" font-size="11" text-anchor="middle" fill="#1d1d1d">上格（不放调料）</text>
-<text x="1215.5" y="1844.0" font-size="13" text-anchor="middle" fill="#1d1d1d">锅 碗</text>
-<circle cx="812.9" cy="1492.0" r="16.5" fill="#fff" stroke="#1f5fa8" stroke-width="2"/>
-<circle cx="1353.0" cy="1492.0" r="16.5" fill="#fff" stroke="#1f5fa8" stroke-width="2"/>
-<text x="1078.0" y="1475.5" font-size="10" text-anchor="middle" fill="#1f5fa8">清水管孔 Ø3（离地约 62）</text>
-<line x1="524.7" y1="1690.0" x2="957.0" y2="1739.5" stroke="#6d4c41" stroke-width="3" stroke-dasharray="3 3"/>
-<text x="880.0" y="1690.0" font-size="10" text-anchor="start" fill="#6d4c41">灰水管（验车时）</text>
-<line x1="786.6" y1="1706.5" x2="786.6" y2="2174.0" stroke="#b02a2a" stroke-width="1"/><line x1="781.6" y1="1706.5" x2="791.6" y2="1706.5" stroke="#b02a2a" stroke-width="1"/><line x1="781.6" y1="2174.0" x2="791.6" y2="2174.0" stroke="#b02a2a" stroke-width="1"/><text x="779.6" y="1940.2" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 779.6 1940.2)">42.5</text>
-<text x="668.8" y="2212.5" font-size="10" text-anchor="middle" fill="#1d1d1d">滑板 + 轮 共 4.4（估）</text>
-<line x1="307.3" y1="1569.0" x2="307.3" y2="2174.0" stroke="#b02a2a" stroke-width="1"/><line x1="302.3" y1="1569.0" x2="312.3" y2="1569.0" stroke="#b02a2a" stroke-width="1"/><line x1="302.3" y1="2174.0" x2="312.3" y2="2174.0" stroke="#b02a2a" stroke-width="1"/><text x="323.3" y="1871.5" font-size="11" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 323.3 1871.5)">水槽底离地 55</text>
-<line x1="536.7" y1="1569.0" x2="536.7" y2="1706.5" stroke="#b02a2a" stroke-width="1"/><line x1="531.7" y1="1569.0" x2="541.7" y2="1569.0" stroke="#b02a2a" stroke-width="1"/><line x1="531.7" y1="1706.5" x2="541.7" y2="1706.5" stroke="#b02a2a" stroke-width="1"/><text x="552.7" y="1637.8" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 552.7 1637.8)">12.5</text>
-<line x1="1099.9" y1="1754.9" x2="1099.9" y2="2174.0" stroke="#b02a2a" stroke-width="1"/><line x1="1094.9" y1="1754.9" x2="1104.9" y2="1754.9" stroke="#b02a2a" stroke-width="1"/><line x1="1094.9" y1="2174.0" x2="1104.9" y2="2174.0" stroke="#b02a2a" stroke-width="1"/><text x="1115.9" y="1964.5" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1115.9 1964.5)">38.1</text>
-<line x1="1801.5" y1="1432.6" x2="1801.5" y2="2174.0" stroke="#b02a2a" stroke-width="1"/><line x1="1796.5" y1="1432.6" x2="1806.5" y2="1432.6" stroke="#b02a2a" stroke-width="1"/><line x1="1796.5" y1="2174.0" x2="1806.5" y2="2174.0" stroke="#b02a2a" stroke-width="1"/><text x="1817.5" y="1803.3" font-size="11" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1817.5 1803.3)">台面下 67.4</text>
-<line x1="1755.7" y1="1712.0" x2="1755.7" y2="2154.2" stroke="#b02a2a" stroke-width="1"/><line x1="1750.7" y1="1712.0" x2="1760.7" y2="1712.0" stroke="#b02a2a" stroke-width="1"/><line x1="1750.7" y1="2154.2" x2="1760.7" y2="2154.2" stroke="#b02a2a" stroke-width="1"/><text x="1748.7" y="1933.1" font-size="11" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1748.7 1933.1)">40.2</text>
-<line x1="267.3" y1="2208.0" x2="803.0" y2="2208.0" stroke="#b02a2a" stroke-width="1"/><line x1="267.3" y1="2203.0" x2="267.3" y2="2213.0" stroke="#b02a2a" stroke-width="1"/><line x1="803.0" y1="2203.0" x2="803.0" y2="2213.0" stroke="#b02a2a" stroke-width="1"/><text x="535.1" y="2224.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">48.7</text>
-<line x1="822.8" y1="2208.0" x2="1343.1" y2="2208.0" stroke="#b02a2a" stroke-width="1"/><line x1="822.8" y1="2203.0" x2="822.8" y2="2213.0" stroke="#b02a2a" stroke-width="1"/><line x1="1343.1" y1="2203.0" x2="1343.1" y2="2213.0" stroke="#b02a2a" stroke-width="1"/><text x="1082.9" y="2224.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">47.3</text>
-<line x1="1362.9" y1="2208.0" x2="1767.7" y2="2208.0" stroke="#b02a2a" stroke-width="1"/><line x1="1362.9" y1="2203.0" x2="1362.9" y2="2213.0" stroke="#b02a2a" stroke-width="1"/><line x1="1767.7" y1="2203.0" x2="1767.7" y2="2213.0" stroke="#b02a2a" stroke-width="1"/><text x="1565.3" y="2224.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">36.8</text>
-<line x1="272.8" y1="2236.0" x2="532.4" y2="2236.0" stroke="#b02a2a" stroke-width="1"/><line x1="272.8" y1="2231.0" x2="272.8" y2="2241.0" stroke="#b02a2a" stroke-width="1"/><line x1="532.4" y1="2231.0" x2="532.4" y2="2241.0" stroke="#b02a2a" stroke-width="1"/><text x="402.6" y="2252.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">23.6</text>
-<line x1="539.0" y1="2236.0" x2="798.6" y2="2236.0" stroke="#b02a2a" stroke-width="1"/><line x1="539.0" y1="2231.0" x2="539.0" y2="2241.0" stroke="#b02a2a" stroke-width="1"/><line x1="798.6" y1="2231.0" x2="798.6" y2="2241.0" stroke="#b02a2a" stroke-width="1"/><text x="668.8" y="2252.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">23.6</text>
+<rect x="480.7" y="1569.0" width="44.0" height="192.5" fill="none" stroke="#b02a2a" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="539.0" y="1679.0" font-size="11" text-anchor="start" fill="#b02a2a">存水弯 + 接管：有 17.5（等实测）</text>
+<rect x="278.3" y="2180.6" width="248.6" height="13.2" fill="#e9d6ae" stroke="#7a5a2c" stroke-width="1.3" />
+<circle cx="300.3" cy="2211.4" r="17.6" fill="#555"/>
+<circle cx="504.9" cy="2211.4" r="17.6" fill="#555"/>
+<rect x="272.8" y="1761.5" width="259.6" height="419.1" fill="#c9c4b8" stroke="#3a3a3a" stroke-width="1.3" /><text x="402.6" y="1959.5" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">桶 A</text><text x="402.6" y="1975.7" font-size="13" text-anchor="middle" fill="#1d1d1d">20L</text><text x="402.6" y="1992.0" font-size="13" text-anchor="middle" fill="#1d1d1d">高 38.1</text>
+<rect x="544.5" y="2180.6" width="248.6" height="13.2" fill="#e9d6ae" stroke="#7a5a2c" stroke-width="1.3" />
+<circle cx="566.5" cy="2211.4" r="17.6" fill="#555"/>
+<circle cx="771.1" cy="2211.4" r="17.6" fill="#555"/>
+<rect x="539.0" y="1761.5" width="259.6" height="419.1" fill="#cfe3f3" stroke="#3a3a3a" stroke-width="1.3" /><text x="668.8" y="1959.5" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">桶 B</text><text x="668.8" y="1975.7" font-size="13" text-anchor="middle" fill="#1d1d1d">20L</text><text x="668.8" y="1992.0" font-size="13" text-anchor="middle" fill="#1d1d1d">高 38.1</text>
+<rect x="828.3" y="1809.9" width="259.6" height="419.1" fill="#c9c4b8" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="6 4" fill-opacity="0.7"/><text x="958.1" y="2008.8" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">验车时</text><text x="958.1" y="2023.8" font-size="12" text-anchor="middle" fill="#1d1d1d">灰水 20L</text><text x="958.1" y="2038.8" font-size="12" text-anchor="middle" fill="#1d1d1d">放地上</text>
+<rect x="1408.0" y="1790.1" width="259.6" height="419.1" fill="#cfe3f3" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="6 4" fill-opacity="0.7"/><text x="1537.8" y="1996.4" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">验车时</text><text x="1537.8" y="2011.4" font-size="12" text-anchor="middle" fill="#1d1d1d">清水 20L</text>
+<rect x="1362.9" y="1753.8" width="404.8" height="13.2" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="1565.3" y="1723.0" font-size="10" text-anchor="middle" fill="#1d1d1d">K6 隔板 离地 42（活动）</text>
+<text x="1565.3" y="1591.0" font-size="11" text-anchor="middle" fill="#1d1d1d">上格（不放调料）</text>
+<text x="1215.5" y="1899.0" font-size="13" text-anchor="middle" fill="#1d1d1d">锅 碗</text>
+<circle cx="812.9" cy="1547.0" r="16.5" fill="#fff" stroke="#1f5fa8" stroke-width="2"/>
+<circle cx="1353.0" cy="1547.0" r="16.5" fill="#fff" stroke="#1f5fa8" stroke-width="2"/>
+<text x="1078.0" y="1530.5" font-size="10" text-anchor="middle" fill="#1f5fa8">清水管孔 Ø3（离地约 62）</text>
+<line x1="524.7" y1="1745.0" x2="957.0" y2="1794.5" stroke="#6d4c41" stroke-width="3" stroke-dasharray="3 3"/>
+<text x="880.0" y="1745.0" font-size="10" text-anchor="start" fill="#6d4c41">灰水管（验车时）</text>
+<line x1="786.6" y1="1761.5" x2="786.6" y2="2229.0" stroke="#b02a2a" stroke-width="1"/><line x1="781.6" y1="1761.5" x2="791.6" y2="1761.5" stroke="#b02a2a" stroke-width="1"/><line x1="781.6" y1="2229.0" x2="791.6" y2="2229.0" stroke="#b02a2a" stroke-width="1"/><text x="779.6" y="1995.2" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 779.6 1995.2)">42.5</text>
+<text x="668.8" y="2267.5" font-size="10" text-anchor="middle" fill="#1d1d1d">滑板 + 轮 共 4.4（估）</text>
+<line x1="307.3" y1="1569.0" x2="307.3" y2="2229.0" stroke="#b02a2a" stroke-width="1"/><line x1="302.3" y1="1569.0" x2="312.3" y2="1569.0" stroke="#b02a2a" stroke-width="1"/><line x1="302.3" y1="2229.0" x2="312.3" y2="2229.0" stroke="#b02a2a" stroke-width="1"/><text x="323.3" y="1899.0" font-size="11" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 323.3 1899.0)">水槽底离地 60</text>
+<line x1="536.7" y1="1569.0" x2="536.7" y2="1761.5" stroke="#b02a2a" stroke-width="1"/><line x1="531.7" y1="1569.0" x2="541.7" y2="1569.0" stroke="#b02a2a" stroke-width="1"/><line x1="531.7" y1="1761.5" x2="541.7" y2="1761.5" stroke="#b02a2a" stroke-width="1"/><text x="552.7" y="1665.2" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 552.7 1665.2)">17.5</text>
+<line x1="1099.9" y1="1809.9" x2="1099.9" y2="2229.0" stroke="#b02a2a" stroke-width="1"/><line x1="1094.9" y1="1809.9" x2="1104.9" y2="1809.9" stroke="#b02a2a" stroke-width="1"/><line x1="1094.9" y1="2229.0" x2="1104.9" y2="2229.0" stroke="#b02a2a" stroke-width="1"/><text x="1115.9" y="2019.5" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1115.9 2019.5)">38.1</text>
+<line x1="1801.5" y1="1432.6" x2="1801.5" y2="2229.0" stroke="#b02a2a" stroke-width="1"/><line x1="1796.5" y1="1432.6" x2="1806.5" y2="1432.6" stroke="#b02a2a" stroke-width="1"/><line x1="1796.5" y1="2229.0" x2="1806.5" y2="2229.0" stroke="#b02a2a" stroke-width="1"/><text x="1817.5" y="1830.8" font-size="11" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1817.5 1830.8)">台面下 72.4</text>
+<line x1="1755.7" y1="1767.0" x2="1755.7" y2="2209.2" stroke="#b02a2a" stroke-width="1"/><line x1="1750.7" y1="1767.0" x2="1760.7" y2="1767.0" stroke="#b02a2a" stroke-width="1"/><line x1="1750.7" y1="2209.2" x2="1760.7" y2="2209.2" stroke="#b02a2a" stroke-width="1"/><text x="1748.7" y="1988.1" font-size="11" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1748.7 1988.1)">40.2</text>
+<line x1="267.3" y1="2263.0" x2="803.0" y2="2263.0" stroke="#b02a2a" stroke-width="1"/><line x1="267.3" y1="2258.0" x2="267.3" y2="2268.0" stroke="#b02a2a" stroke-width="1"/><line x1="803.0" y1="2258.0" x2="803.0" y2="2268.0" stroke="#b02a2a" stroke-width="1"/><text x="535.1" y="2279.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">48.7</text>
+<line x1="822.8" y1="2263.0" x2="1343.1" y2="2263.0" stroke="#b02a2a" stroke-width="1"/><line x1="822.8" y1="2258.0" x2="822.8" y2="2268.0" stroke="#b02a2a" stroke-width="1"/><line x1="1343.1" y1="2258.0" x2="1343.1" y2="2268.0" stroke="#b02a2a" stroke-width="1"/><text x="1082.9" y="2279.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">47.3</text>
+<line x1="1362.9" y1="2263.0" x2="1767.7" y2="2263.0" stroke="#b02a2a" stroke-width="1"/><line x1="1362.9" y1="2258.0" x2="1362.9" y2="2268.0" stroke="#b02a2a" stroke-width="1"/><line x1="1767.7" y1="2258.0" x2="1767.7" y2="2268.0" stroke="#b02a2a" stroke-width="1"/><text x="1565.3" y="2279.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">36.8</text>
+<line x1="272.8" y1="2291.0" x2="532.4" y2="2291.0" stroke="#b02a2a" stroke-width="1"/><line x1="272.8" y1="2286.0" x2="272.8" y2="2296.0" stroke="#b02a2a" stroke-width="1"/><line x1="532.4" y1="2286.0" x2="532.4" y2="2296.0" stroke="#b02a2a" stroke-width="1"/><text x="402.6" y="2307.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">23.6</text>
+<line x1="539.0" y1="2291.0" x2="798.6" y2="2291.0" stroke="#b02a2a" stroke-width="1"/><line x1="539.0" y1="2286.0" x2="539.0" y2="2296.0" stroke="#b02a2a" stroke-width="1"/><line x1="798.6" y1="2286.0" x2="798.6" y2="2296.0" stroke="#b02a2a" stroke-width="1"/><text x="668.8" y="2307.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">23.6</text>
 <text x="60.0" y="2560.0" font-size="18" text-anchor="start" fill="#1d1d1d" font-weight="bold">四个桶：Rotaform Jerry Can 20L Industrial，官网 $25.69 一个（Natural 不打孔，12/6 查）</text>
 <rect x="60.0" y="2574.0" width="1080.0" height="34.0" fill="#f1ede4" stroke="#bbb" stroke-width="0.8" />
 <text x="67.0" y="2597.1" font-size="16" text-anchor="start" fill="#1d1d1d" font-weight="bold">桶</text>
@@ -136,6 +136,6 @@
 <text x="947.0" y="2733.1" font-size="16" text-anchor="start" fill="#1d1d1d">验车 / 3 个人</text>
 <text x="60.0" y="2782.0" font-size="16" text-anchor="start" fill="#b02a2a">· 盖子不含，要另买（价格没查）。官网标题写 58mm 盖、正文写 63mm 口，买前问清楚。</text>
 <text x="60.0" y="2814.0" font-size="16" text-anchor="start" fill="#b02a2a">· 桶 A、B 哪个装清水哪个装灰水，等存水弯量完、看怎么好接再定。灰水桶顶要比存水弯出口低。</text>
-<text x="60.0" y="2846.0" font-size="16" text-anchor="start" fill="#1d1d1d">· 过绿证时四个桶都直接放地上，不装滑板。桶顶 38.1，存水弯多出 4.4，有 16.9。K3 的位置：做柜子时把两个桶放进去，比着定（图上按两桶 47.2 + 留 1.5 算）。</text>
+<text x="60.0" y="2846.0" font-size="16" text-anchor="start" fill="#1d1d1d">· 过绿证时四个桶都直接放地上，不装滑板。桶顶 38.1，存水弯多出 4.4，有 21.9。K3 的位置：做柜子时把两个桶放进去，比着定（图上按两桶 47.2 + 留 1.5 算）。</text>
 <text x="60.0" y="2878.0" font-size="16" text-anchor="start" fill="#1d1d1d">· 清水 20 + 20 = 40，灰水 20 + 20 = 40，3 个人够（各要 36）。灰水桶都要有通气管通到车外。</text>
 </svg>

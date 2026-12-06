@@ -103,22 +103,22 @@ def sink():
     p.H(4.5, CX, CY, "斜 8", off=-4, col="#7a5a2c", size=11)
 
     # ================= front section
-    s = V(o, 110, 1360, 11.0, -8, 74)
+    s = V(o, 110, 1360, 11.0, -8, 79)
     o.append(t(s.A(70), 1318, "② 正面剖开（坐在床上往车头看，门和挡条拿掉）", 19, bold=True))
     s.box(0, -25.5, 16, 0, "#cfcfcf", stroke="#6b6b6b")
     s.box(6.3, -1.8, 16, 0, "#d8c7a4")
     s.text(11, -8, "K14", 9)
     s.box(133, -25.5, 149, 0, "#cfcfcf", stroke="#6b6b6b")
     s.line(16, 0, 133, 0, sw=3)
-    s.box(4.5, -25.5, 6.3, 67.4, PLY18)
-    s.box(K3A, 0, K3B, 67.4, PLY18)
-    s.box(104.1, 0, 105.9, 67.4, PLY18)
-    s.box(142.7, -25.5, 144.5, 67.4, PLY18)
-    s.box(4.5, 67.4, 144.5, 70, BEN)
+    s.box(4.5, -25.5, 6.3, 72.4, PLY18)
+    s.box(K3A, 0, K3B, 72.4, PLY18)
+    s.box(104.1, 0, 105.9, 72.4, PLY18)
+    s.box(142.7, -25.5, 144.5, 72.4, PLY18)
+    s.box(4.5, 72.4, 144.5, 75, BEN)
     s.box(105.9, 0, 142.7, 1.8, PLY18)
-    s.box(12.7, 55, 42.7, 70, "#b8c0c6", ["水槽 Ø30 深 15"], 11, extra='fill-opacity="0.8"')
-    s.box(25.7, 42.5, 29.7, 55, "none", stroke=RED, sw=2, extra='stroke-dasharray="5 4"')
-    s.text(31, 50, "存水弯 + 接管：只有 12.5（等实测）", 11, "start", RED)
+    s.box(12.7, 60, 42.7, 75, "#b8c0c6", ["水槽 Ø30 深 15"], 11, extra='fill-opacity="0.8"')
+    s.box(25.7, 42.5, 29.7, 60, "none", stroke=RED, sw=2, extra='stroke-dasharray="5 4"')
+    s.text(31, 50, "存水弯 + 接管：有 17.5（等实测）", 11, "start", RED)
     # sink cabinet cans
     for i, lx in enumerate(LX):
         s.box(lx + 0.5, 3.2, lx + CW - 0.5, CAST, TRAY, stroke="#7a5a2c")
@@ -141,10 +141,10 @@ def sink():
     # dims
     s.Vd(LX[1] + CW, 0, CAST + CH, f"{CAST + CH:.1f}", off=-12, left=True)
     s.text(LX[1] + CW / 2, -3.5, "滑板 + 轮 共 4.4（估）", 10)
-    s.Vd(6.3, 0, 55, "水槽底离地 55", off=40, size=11)
-    s.Vd(29.7, CAST + CH, 55, "12.5", off=12)
+    s.Vd(6.3, 0, 60, "水槽底离地 60", off=40, size=11)
+    s.Vd(29.7, CAST + CH, 60, "17.5", off=12)
     s.Vd(57.3 + CW, 0, CH, "38.1", off=12)
-    s.Vd(144.5, 0, 67.4, "台面下 67.4", off=14, size=11)
+    s.Vd(144.5, 0, 72.4, "台面下 72.4", off=14, size=11)
     s.Vd(142.7, 1.8, 42, "40.2", off=-12, left=True, size=11)
     s.H(6.3, K3A, 0, "48.7", off=34, up=False)
     s.H(K3B, 104.1, 0, "47.3", off=34, up=False)
@@ -161,7 +161,7 @@ def sink():
     yy = table(o, 60, 2560, "四个桶：Rotaform Jerry Can 20L Industrial，官网 $25.69 一个（Natural 不打孔，12/6 查）", rows, [130, 330, 420, 200], 16, 34)
     notes = ["!盖子不含，要另买（价格没查）。官网标题写 58mm 盖、正文写 63mm 口，买前问清楚。",
              "!桶 A、B 哪个装清水哪个装灰水，等存水弯量完、看怎么好接再定。灰水桶顶要比存水弯出口低。",
-             "过绿证时四个桶都直接放地上，不装滑板。桶顶 38.1，存水弯多出 4.4，有 16.9。K3 的位置：做柜子时把两个桶放进去，比着定（图上按两桶 47.2 + 留 1.5 算）。",
+             "过绿证时四个桶都直接放地上，不装滑板。桶顶 38.1，存水弯多出 4.4，有 21.9。K3 的位置：做柜子时把两个桶放进去，比着定（图上按两桶 47.2 + 留 1.5 算）。",
              "清水 20 + 20 = 40，灰水 20 + 20 = 40，3 个人够（各要 36）。灰水桶都要有通气管通到车外。"]
     for i, n_ in enumerate(notes):
         col = RED if n_.startswith("!") else "#1d1d1d"

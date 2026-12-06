@@ -30,7 +30,7 @@
 <rect x="875.0" y="550.0" width="217.0" height="180.0" fill="#f4f4f1" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="5 4" fill-opacity="0.7"/><text x="983.5" y="637.0" font-size="11" text-anchor="middle" fill="#1d1d1d" font-weight="bold">马桶拉出来</text><text x="983.5" y="650.8" font-size="11" text-anchor="middle" fill="#1d1d1d">← 面朝左</text>
 <ellipse cx="780.0" cy="625.0" rx="70.0" ry="45.0" fill="#fff3c4" stroke="#b08a2a" stroke-dasharray="5 4"/>
 <text x="780.0" y="628.9" font-size="11" text-anchor="middle" fill="#1d1d1d" font-weight="bold">脚</text>
-<rect x="427.5" y="331.0" width="225.0" height="190.0" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="6 4" fill-opacity="0.45"/><text x="540.0" y="415.3" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">翻板桌</text><text x="540.0" y="430.3" font-size="12" text-anchor="middle" fill="#1d1d1d">45 × 38</text><text x="540.0" y="445.3" font-size="12" text-anchor="middle" fill="#1d1d1d">放炉子</text>
+<rect x="427.5" y="331.0" width="225.0" height="190.0" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" stroke-dasharray="6 4" fill-opacity="0.45"/><text x="540.0" y="415.3" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">翻板桌</text><text x="540.0" y="430.3" font-size="12" text-anchor="middle" fill="#1d1d1d">45 × 36.5</text><text x="540.0" y="445.3" font-size="12" text-anchor="middle" fill="#1d1d1d">放炉子</text>
 <line x1="630.0" y1="865.0" x2="630.0" y2="325.0" stroke="#2e7d32" stroke-width="7"/>
 <line x1="1375.0" y1="865.0" x2="1375.0" y2="325.0" stroke="#2e7d32" stroke-width="7"/>
 <text x="590.0" y="825.0" font-size="13" text-anchor="end" fill="#2e7d32" font-weight="bold">左门（进出）</text>
@@ -65,10 +65,10 @@
 <rect x="2438.0" y="744.5" width="220.0" height="28.6" fill="#d98f6c" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="2438.0" y="739.2" width="220.0" height="5.3" fill="#5a3d1e" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="1874.8" y="686.4" width="814.0" height="52.8" fill="#8fa6b8" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.65"/><text x="2281.8" y="716.6" font-size="11" text-anchor="middle" fill="#1d1d1d" font-weight="bold">床垫 12</text>
-<rect x="2655.4" y="572.0" width="7.9" height="352.0" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="2655.4" y="558.8" width="7.9" height="365.2" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="2663.3" y="680.7" width="167.2" height="235.4" fill="#dfe6ea" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.6" stroke-dasharray="5 4"/><text x="2746.9" y="795.4" font-size="11" text-anchor="middle" fill="#1d1d1d" font-weight="bold">冰箱</text><text x="2746.9" y="809.2" font-size="11" text-anchor="middle" fill="#1d1d1d">（右边）</text>
-<rect x="2837.5" y="627.4" width="167.2" height="296.6" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.6"/><text x="2921.1" y="779.9" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">橱柜</text>
-<rect x="2833.1" y="616.0" width="171.6" height="11.4" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="2837.5" y="605.4" width="167.2" height="318.6" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.6"/><text x="2921.1" y="768.9" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">橱柜</text>
+<rect x="2833.1" y="594.0" width="171.6" height="11.4" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="3004.7" y="396.0" width="5.3" height="528.0" fill="#efe0c4" stroke="#7a5a2c" stroke-width="1.3" />
 <rect x="3010.0" y="792.0" width="118.8" height="132.0" fill="#8d8d8d" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.45"/><text x="3069.4" y="861.5" font-size="10" text-anchor="middle" fill="#1d1d1d" font-weight="bold">铁台</text>
 <rect x="3128.8" y="440.0" width="35.2" height="352.0" fill="#bdbdbd" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.5"/>
@@ -78,7 +78,7 @@
 <line x1="1760.0" y1="686.4" x2="1760.0" y2="924.0" stroke="#b02a2a" stroke-width="1"/><line x1="1755.0" y1="686.4" x2="1765.0" y2="686.4" stroke="#b02a2a" stroke-width="1"/><line x1="1755.0" y1="924.0" x2="1765.0" y2="924.0" stroke="#b02a2a" stroke-width="1"/><text x="1753.0" y="805.2" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1753.0 805.2)">床垫面 54</text>
 <line x1="2174.0" y1="352.0" x2="2174.0" y2="686.4" stroke="#b02a2a" stroke-width="1"/><line x1="2169.0" y1="352.0" x2="2179.0" y2="352.0" stroke="#b02a2a" stroke-width="1"/><line x1="2169.0" y1="686.4" x2="2179.0" y2="686.4" stroke="#b02a2a" stroke-width="1"/><text x="2190.0" y="519.2" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 2190.0 519.2)">床上净高 76</text>
 <line x1="2746.0" y1="352.0" x2="2746.0" y2="924.0" stroke="#555" stroke-width="1"/><line x1="2741.0" y1="352.0" x2="2751.0" y2="352.0" stroke="#555" stroke-width="1"/><line x1="2741.0" y1="924.0" x2="2751.0" y2="924.0" stroke="#555" stroke-width="1"/><text x="2762.0" y="638.0" font-size="13" text-anchor="middle" fill="#555" font-weight="bold" transform="rotate(-90 2762.0 638.0)">车内高 130（中）</text>
-<line x1="3200.0" y1="616.0" x2="3200.0" y2="924.0" stroke="#b02a2a" stroke-width="1"/><line x1="3195.0" y1="616.0" x2="3205.0" y2="616.0" stroke="#b02a2a" stroke-width="1"/><line x1="3195.0" y1="924.0" x2="3205.0" y2="924.0" stroke="#b02a2a" stroke-width="1"/><text x="3216.0" y="770.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 3216.0 770.0)">台面 70</text>
+<line x1="3200.0" y1="594.0" x2="3200.0" y2="924.0" stroke="#b02a2a" stroke-width="1"/><line x1="3195.0" y1="594.0" x2="3205.0" y2="594.0" stroke="#b02a2a" stroke-width="1"/><line x1="3195.0" y1="924.0" x2="3205.0" y2="924.0" stroke="#b02a2a" stroke-width="1"/><text x="3216.0" y="759.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 3216.0 759.0)">台面 75</text>
 <line x1="3238.0" y1="396.0" x2="3238.0" y2="924.0" stroke="#b02a2a" stroke-width="1"/><line x1="3233.0" y1="396.0" x2="3243.0" y2="396.0" stroke="#b02a2a" stroke-width="1"/><line x1="3233.0" y1="924.0" x2="3243.0" y2="924.0" stroke="#b02a2a" stroke-width="1"/><text x="3254.0" y="660.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 3254.0 660.0)">隔墙 120</text>
 <line x1="2657.3" y1="660.0" x2="2657.3" y2="924.0" stroke="#b02a2a" stroke-width="1"/><line x1="2652.3" y1="660.0" x2="2662.3" y2="660.0" stroke="#b02a2a" stroke-width="1"/><line x1="2652.3" y1="924.0" x2="2662.3" y2="924.0" stroke="#b02a2a" stroke-width="1"/><text x="2650.3" y="792.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 2650.3 792.0)">挡板 60</text>
 <line x1="1910.0" y1="944.0" x2="2438.0" y2="944.0" stroke="#b02a2a" stroke-width="1"/><line x1="1910.0" y1="939.0" x2="1910.0" y2="949.0" stroke="#b02a2a" stroke-width="1"/><line x1="2438.0" y1="939.0" x2="2438.0" y2="949.0" stroke="#b02a2a" stroke-width="1"/><text x="2174.0" y="960.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">120</text>
@@ -98,12 +98,12 @@
 <rect x="1800.0" y="1291.0" width="1120.0" height="27.0" fill="#fff" stroke="#bbb" stroke-width="0.8" />
 <text x="1807.0" y="1309.4" font-size="14" text-anchor="start" fill="#1d1d1d">贴隔墙一整排</text>
 <text x="1957.0" y="1309.4" font-size="14" text-anchor="start" fill="#1d1d1d">橱柜</text>
-<text x="2087.0" y="1309.4" font-size="14" text-anchor="start" fill="#1d1d1d">140 × 39 × 70</text>
-<text x="2287.0" y="1309.4" font-size="14" text-anchor="start" fill="#1d1d1d">水槽（左）、锅碗（中）、电池（右，从右门拿）；调料在橱柜顶部一排；右格上面衣柜 40 × 38 × 52</text>
+<text x="2087.0" y="1309.4" font-size="14" text-anchor="start" fill="#1d1d1d">140 × 39 × 75</text>
+<text x="2287.0" y="1309.4" font-size="14" text-anchor="start" fill="#1d1d1d">水槽（左）、锅碗（中）、电池（右，从右门拿）；调料在橱柜顶部一排；右格上面衣柜 40 × 38 × 47</text>
 <rect x="1800.0" y="1318.0" width="1120.0" height="27.0" fill="#faf8f3" stroke="#bbb" stroke-width="0.8" />
 <text x="1807.0" y="1336.4" font-size="14" text-anchor="start" fill="#1d1d1d">橱柜左端外面</text>
 <text x="1957.0" y="1336.4" font-size="14" text-anchor="start" fill="#1d1d1d">翻板桌</text>
-<text x="2087.0" y="1336.4" font-size="14" text-anchor="start" fill="#1d1d1d">45 × 38</text>
+<text x="2087.0" y="1336.4" font-size="14" text-anchor="start" fill="#1d1d1d">45 × 36.5</text>
 <text x="2287.0" y="1336.4" font-size="14" text-anchor="start" fill="#1d1d1d">从左门翻出去放炉子，旁边就是水槽</text>
 <rect x="1800.0" y="1345.0" width="1120.0" height="27.0" fill="#fff" stroke="#bbb" stroke-width="0.8" />
 <text x="1807.0" y="1363.4" font-size="14" text-anchor="start" fill="#1d1d1d">右门口贴床脚</text>
