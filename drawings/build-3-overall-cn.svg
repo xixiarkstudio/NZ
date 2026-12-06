@@ -18,7 +18,7 @@
 <text x="1002.5" y="945.0" font-size="12" text-anchor="middle" fill="#1d1d1d">座位 / 床脚翻板</text>
 <text x="830.0" y="711.5" font-size="11" text-anchor="middle" fill="#1d1d1d">床垫伸出 7</text>
 <rect x="630.0" y="325.0" width="745.0" height="6.0" fill="#efe0c4" stroke="#7a5a2c" stroke-width="2" />
-<path d="M 652.5 331.0 L 652.5 456.0 A 70.0 70.0 0 0 0 722.5 526.0 L 1057.5 526.0 A 30.0 30.0 0 0 1 1087.5 556.0 L 1087.5 670.0 A 65.0 65.0 0 0 0 1152.5 735.0 L 1352.5 735.0 L 1352.5 331.0 L 652.5 331.0 Z" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.6"/>
+<path d="M 652.5 331.0 L 652.5 456.0 A 70.0 70.0 0 0 0 722.5 526.0 L 1057.5 526.0 A 30.0 30.0 0 0 1 1087.5 556.0 L 1087.5 719.0 L 1352.5 719.0 L 1352.5 331.0 L 652.5 331.0 Z" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.6"/>
 <line x1="880.0" y1="526.0" x2="880.0" y2="331.0" stroke="#3a3a3a" stroke-width="1.5"/>
 <line x1="1155.0" y1="526.0" x2="1155.0" y2="331.0" stroke="#3a3a3a" stroke-width="1.5"/>
 <circle cx="768.5" cy="428.5" r="75.0" fill="#b8c0c6" stroke="#3a3a3a"/>
@@ -65,7 +65,7 @@
 <rect x="2438.0" y="744.5" width="220.0" height="28.6" fill="#d98f6c" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="2438.0" y="739.2" width="220.0" height="5.3" fill="#5a3d1e" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="1874.8" y="686.4" width="814.0" height="52.8" fill="#8fa6b8" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.65"/><text x="2281.8" y="716.6" font-size="11" text-anchor="middle" fill="#1d1d1d" font-weight="bold">床垫 12</text>
-<rect x="2658.0" y="660.0" width="5.3" height="264.0" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="2658.0" y="572.0" width="5.3" height="352.0" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="2663.3" y="680.7" width="167.2" height="235.4" fill="#dfe6ea" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.6" stroke-dasharray="5 4"/><text x="2746.9" y="795.4" font-size="11" text-anchor="middle" fill="#1d1d1d" font-weight="bold">冰箱</text><text x="2746.9" y="809.2" font-size="11" text-anchor="middle" fill="#1d1d1d">（右边）</text>
 <rect x="2837.5" y="627.4" width="167.2" height="296.6" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.6"/><text x="2921.1" y="779.9" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">橱柜</text>
 <rect x="2833.1" y="616.0" width="171.6" height="11.4" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" />
