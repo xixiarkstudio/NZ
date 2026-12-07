@@ -92,7 +92,7 @@
 <line x1="110.0" y1="1548.0" x2="1142.0" y2="1548.0" stroke="#b02a2a" stroke-width="1"/><line x1="110.0" y1="1543.0" x2="110.0" y2="1553.0" stroke="#b02a2a" stroke-width="1"/><line x1="1142.0" y1="1543.0" x2="1142.0" y2="1553.0" stroke="#b02a2a" stroke-width="1"/><text x="626.0" y="1564.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">240</text>
 <line x1="98.0" y1="1010.0" x2="98.0" y2="1526.0" stroke="#b02a2a" stroke-width="1"/><line x1="93.0" y1="1010.0" x2="103.0" y2="1010.0" stroke="#b02a2a" stroke-width="1"/><line x1="93.0" y1="1526.0" x2="103.0" y2="1526.0" stroke="#b02a2a" stroke-width="1"/><text x="91.0" y="1268.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 91.0 1268.0)">120</text>
 <text x="110.0" y="1588.0" font-size="14" text-anchor="start" fill="#1d1d1d">① 横裁 1 刀在 149 → 隔墙 P1 整块 149 × 120（不要再裁）</text>
-<text x="110.0" y="1612.0" font-size="14" text-anchor="start" fill="#1d1d1d">② 剩下的 90.6 × 120：顺裁 19、19、18.5、18.5 四条，每条截到 71.3 → 四片折叠门</text>
+<text x="110.0" y="1612.0" font-size="14" text-anchor="start" fill="#1d1d1d">② 剩下的 90.6 × 120：顺裁 19、19、18.5、18.5 四条，每条截到 71.3 → 四片门（K5a 两片、K5b 两片）</text>
 <text x="110.0" y="1636.0" font-size="14" text-anchor="start" fill="#1d1d1d">③ 再剩的那块（约 90.6 × 43）：截 45.8、40，两块都裁窄到 38 → W1、W2</text>
 <text x="1290.0" y="994.0" font-size="18" text-anchor="start" fill="#1d1d1d" font-weight="bold">12 mm 第 2 张（Tigerply 12）</text>
 <rect x="1290.0" y="1010.0" width="1032.0" height="516.0" fill="#f1f1ee" stroke="#6b6b6b" stroke-width="2" />
@@ -210,7 +210,7 @@
 <text x="577.0" y="2592.4" font-size="14" text-anchor="start" fill="#1d1d1d">水龙头孔约 Ø3.2（到货按实物）；K3（x 104.1）清水管孔；R4 一排通风孔</text>
 <text x="110.0" y="2627.0" font-size="14" text-anchor="start" fill="#b02a2a">· 每块板都按图上写的尺寸裁足，锯缝（约 0.3–0.4）吃在余料上。每张板横竖两个方向都留了余料；只有隔墙 P1 的 120 就是整板宽，不用裁。</text>
 <text x="110.0" y="2653.0" font-size="14" text-anchor="start" fill="#1d1d1d">· 两种胶合板各买 2 张就够排下所有板件（原来清单写 12 mm 买 3 张）。12 mm 第 2 张排得满，没有备料。</text>
-<text x="110.0" y="2679.0" font-size="14" text-anchor="start" fill="#1d1d1d">· 木纹：端板、竖板、折叠门、K9、衣柜门都是木纹竖着；隔墙木纹横着（149 比板宽 120 长，只能这样）。</text>
-<text x="110.0" y="2705.0" font-size="14" text-anchor="start" fill="#1d1d1d">· 店里裁的尺寸可能差几毫米。成对的板（K2、K3、W1、折叠门）请店员一次定位连着裁，这样两块一样大。</text>
+<text x="110.0" y="2679.0" font-size="14" text-anchor="start" fill="#1d1d1d">· 木纹：端板、竖板、柜门、K9、衣柜门都是木纹竖着；隔墙木纹横着（149 比板宽 120 长，只能这样）。</text>
+<text x="110.0" y="2705.0" font-size="14" text-anchor="start" fill="#1d1d1d">· 店里裁的尺寸可能差几毫米。成对的板（K2、K3、W1、柜门）请店员一次定位连着裁，这样两块一样大。</text>
 <text x="110.0" y="2731.0" font-size="14" text-anchor="start" fill="#1d1d1d">· 头托板长度没定，8 宽那条先整条留着。K15 桶滑板以后才用，可以先不裁。</text>
 </svg>

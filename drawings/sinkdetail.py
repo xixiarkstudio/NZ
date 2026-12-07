@@ -55,7 +55,7 @@ def sink():
     p.text(36.8, 199.5, "折叠门 2 × 19（合页在 K3，往右折；左片按钮锁扣 K13）", 11, fill=BLUE)
     p.box(56.1, 209.6, 74.6, 210.8, PLY12)
     p.box(74.8, 209.6, 93.3, 210.8, PLY12)
-    p.text(74.6, 205.5, "折叠门 2 × 18.5", 11, fill=BLUE)
+    p.text(74.6, 205.5, "对开门 2 × 18.5", 11, fill=BLUE)
     # two cans on dollies
     for i, lx in enumerate(LX):
         p.box(lx + 0.5, YF + 0.5, lx + CW - 0.5, YB - 0.5, TRAY, stroke="#7a5a2c", sw=1.6)

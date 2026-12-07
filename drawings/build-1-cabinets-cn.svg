@@ -50,21 +50,22 @@
 <text x="355.8" y="789.1" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">水槽柜</text><text x="355.8" y="804.1" font-size="12" text-anchor="middle" fill="#1d1d1d">折叠门</text><text x="355.8" y="819.1" font-size="12" text-anchor="middle" fill="#1d1d1d">左片 19</text><text x="355.8" y="834.1" font-size="12" text-anchor="middle" fill="#1d1d1d">按钮锁扣 K13</text>
 <text x="474.9" y="796.5" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">右片 19</text><text x="474.9" y="811.5" font-size="12" text-anchor="middle" fill="#1d1d1d">合页在 K3</text><text x="474.9" y="826.5" font-size="12" text-anchor="middle" fill="#1d1d1d">往右折</text>
 <circle cx="311.2" cy="627.4" r="7" fill="#c9a227" stroke="#3a3a3a" stroke-width="1.5"/>
-<text x="592.1" y="781.6" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">中间柜</text><text x="592.1" y="796.6" font-size="12" text-anchor="middle" fill="#1d1d1d">折叠门</text><text x="592.1" y="811.6" font-size="12" text-anchor="middle" fill="#1d1d1d">左片 18.5</text><text x="592.1" y="826.6" font-size="12" text-anchor="middle" fill="#1d1d1d">合页在 K3</text><text x="592.1" y="841.6" font-size="12" text-anchor="middle" fill="#1d1d1d">往左折</text>
-<text x="708.0" y="796.5" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">锅 碗</text><text x="708.0" y="811.5" font-size="12" text-anchor="middle" fill="#1d1d1d">右片 18.5</text><text x="708.0" y="826.5" font-size="12" text-anchor="middle" fill="#1d1d1d">按钮锁</text>
-<rect x="648.5" y="903.3" width="3.7" height="31.0" fill="#555" stroke="#3a3a3a" stroke-width="1.3" />
+<text x="592.1" y="789.1" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">中间柜</text><text x="592.1" y="804.1" font-size="12" text-anchor="middle" fill="#1d1d1d">对开门</text><text x="592.1" y="819.1" font-size="12" text-anchor="middle" fill="#1d1d1d">左扇 18.5</text><text x="592.1" y="834.1" font-size="12" text-anchor="middle" fill="#1d1d1d">合页在 K3</text>
+<text x="708.0" y="796.5" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">锅 碗</text><text x="708.0" y="811.5" font-size="12" text-anchor="middle" fill="#1d1d1d">右扇 18.5</text><text x="708.0" y="826.5" font-size="12" text-anchor="middle" fill="#1d1d1d">合页在 K12</text>
+<rect x="761.9" y="903.3" width="3.7" height="31.0" fill="#555" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="534.4" y="903.3" width="3.7" height="31.0" fill="#555" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="529.4" y="903.3" width="3.7" height="31.0" fill="#555" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="413.5" y="903.3" width="3.7" height="31.0" fill="#555" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="648.5" y="742.1" width="3.7" height="31.0" fill="#555" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="761.9" y="742.1" width="3.7" height="31.0" fill="#555" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="534.4" y="742.1" width="3.7" height="31.0" fill="#555" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="529.4" y="742.1" width="3.7" height="31.0" fill="#555" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="413.5" y="742.1" width="3.7" height="31.0" fill="#555" stroke="#3a3a3a" stroke-width="1.3" />
-<rect x="648.5" y="580.9" width="3.7" height="31.0" fill="#555" stroke="#3a3a3a" stroke-width="1.3" />
+<rect x="761.9" y="580.9" width="3.7" height="31.0" fill="#555" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="534.4" y="580.9" width="3.7" height="31.0" fill="#555" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="529.4" y="580.9" width="3.7" height="31.0" fill="#555" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="413.5" y="580.9" width="3.7" height="31.0" fill="#555" stroke="#3a3a3a" stroke-width="1.3" />
-<circle cx="752.6" cy="627.4" r="7" fill="#c9a227" stroke="#3a3a3a" stroke-width="1.5"/>
+<circle cx="637.3" cy="559.2" r="7" fill="#c9a227" stroke="#3a3a3a" stroke-width="1.5"/>
+<circle cx="663.4" cy="559.2" r="7" fill="#c9a227" stroke="#3a3a3a" stroke-width="1.5"/>
 <rect x="265.9" y="503.4" width="186.0" height="93.0" fill="#b8c0c6" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.7" stroke-dasharray="4 3"/><text x="358.9" y="553.8" font-size="11" text-anchor="middle" fill="#1d1d1d" font-weight="bold">圆水槽 Ø30 深 15（已买）</text>
 <line x1="472.4" y1="503.4" x2="472.4" y2="367.0" stroke="#1565c0" stroke-width="3" stroke-dasharray="5 3"/>
 <line x1="472.4" y1="367.0" x2="401.1" y2="367.0" stroke="#1565c0" stroke-width="3" stroke-dasharray="5 3"/>
@@ -72,7 +73,7 @@
 <text x="484.8" y="463.1" font-size="11" text-anchor="start" fill="#1565c0">在水槽右后方</text>
 <rect x="766.9" y="957.2" width="334.8" height="11.2" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="766.9" y="503.4" width="316.2" height="16.1" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" />
-<polygon points="754.5,966.5 754.5,782.4 754.5,777.6 754.5,771.3 754.6,763.7 754.6,755.3 754.5,746.4 754.3,737.4 753.9,728.6 753.3,720.4 752.3,712.6 751.2,704.6 749.8,696.6 748.3,688.6 746.7,680.7 745.1,673.0 743.5,665.6 742.1,658.4 740.7,651.5 739.2,644.8 737.7,638.3 736.2,632.0 734.8,625.9 733.5,620.0 732.4,614.3 731.6,608.8 730.9,603.6 730.4,598.6 730.1,593.9 729.9,589.4 729.8,585.0 729.9,580.6 730.1,576.2 730.3,571.6 730.7,566.9 731.2,562.2 731.9,557.4 732.6,552.6 733.5,547.9 734.4,543.3 735.4,538.8 736.5,534.4 737.7,530.2 739.0,526.0 740.5,521.9 742.0,518.0 743.5,514.1 745.1,510.4 746.7,506.8 748.3,503.4 749.8,500.1 751.4,496.9 752.9,493.9 754.4,491.0 756.0,488.2 757.7,485.6 759.4,483.2 761.3,481.1 763.3,479.1 765.4,477.3 767.5,475.7 769.8,474.3 772.1,473.1 774.4,472.0 776.8,471.2 779.3,470.5 781.8,470.2 784.4,470.1 787.0,470.2 789.7,470.5 792.5,470.9 795.3,471.4 798.1,471.9 801.0,472.4 804.0,472.9 807.0,473.6 810.1,474.4 813.2,475.2 816.4,476.0 819.5,476.7 822.7,477.1 825.8,477.4 828.9,477.4 832.0,477.2 835.1,476.9 838.2,476.5 841.3,476.0 844.4,475.3 847.5,474.5 850.6,473.6 853.7,472.6 856.8,471.3 859.9,469.8 863.0,468.3 866.1,466.7 869.2,465.2 872.3,463.7 875.4,462.5 878.5,461.3 881.7,460.2 885.0,459.1 888.2,458.1 891.4,457.2 894.4,456.4 897.4,455.6 900.2,455.0 902.8,454.6 905.3,454.2 907.6,454.0 909.9,453.8 912.1,453.8 914.3,453.8 916.5,453.8 918.8,453.8 921.1,453.8 923.3,453.9 925.5,454.0 927.7,454.1 930.0,454.4 932.3,454.7 934.8,455.1 937.4,455.7 940.2,456.4 943.2,457.2 946.2,458.1 949.4,459.2 952.6,460.3 955.9,461.4 959.1,462.6 962.2,463.7 965.3,464.9 968.4,466.2 971.5,467.5 974.6,468.9 977.7,470.2 980.8,471.5 983.9,472.6 987.0,473.6 990.1,474.5 993.2,475.4 996.3,476.2 999.4,476.9 1002.5,477.5 1005.6,478.0 1008.7,478.4 1011.8,478.6 1014.9,478.7 1018.0,478.6 1021.1,478.4 1024.2,478.0 1027.3,477.6 1030.4,477.1 1033.5,476.6 1036.6,476.1 1039.7,475.5 1042.9,474.8 1046.0,473.9 1049.2,473.1 1052.3,472.2 1055.4,471.5 1058.4,470.9 1061.4,470.5 1064.4,470.4 1067.6,470.5 1070.7,470.8 1073.8,471.1 1076.7,471.5 1079.3,471.9 1081.4,472.2 1083.1,472.4 1083.1,966.5" fill="#f0e2c8" stroke="#3a3a3a" stroke-width="2" fill-opacity="0.92"/>
+<polygon points="754.5,966.5 754.5,782.4 754.5,777.6 754.5,771.3 754.6,763.7 754.6,755.3 754.5,746.4 754.3,737.4 753.9,728.6 753.3,720.4 752.3,712.6 751.2,704.6 749.8,696.6 748.3,688.6 746.7,680.7 745.1,673.0 743.5,665.6 742.1,658.4 740.7,651.5 739.2,644.8 737.7,638.3 736.2,632.0 734.8,625.9 733.5,620.0 732.4,614.3 731.6,608.8 730.9,603.6 730.4,598.6 730.1,593.9 729.9,589.4 729.8,585.0 729.9,580.6 730.1,576.2 730.3,571.6 730.7,566.9 731.2,562.2 731.9,557.4 732.6,552.6 733.5,547.9 734.4,543.3 735.4,538.8 736.5,534.4 737.7,530.2 739.0,526.0 740.5,521.9 742.0,518.0 743.5,514.1 745.1,510.4 746.7,506.8 748.3,503.4 749.8,500.1 751.4,496.9 752.9,493.9 754.4,491.0 756.0,488.2 757.7,485.6 759.4,483.2 761.3,481.1 763.3,479.1 765.4,477.3 767.5,475.7 769.8,474.3 772.1,473.1 774.4,472.0 776.8,471.2 779.3,470.5 781.8,470.2 784.4,470.1 787.0,470.2 789.7,470.5 792.5,470.9 795.3,471.4 798.1,471.9 801.0,472.4 804.0,472.9 807.0,473.6 810.1,474.4 813.2,475.2 816.4,476.0 819.5,476.7 822.7,477.1 825.8,477.4 828.9,477.4 832.0,477.2 835.1,476.9 838.2,476.5 841.3,476.0 844.4,475.3 847.5,474.5 850.6,473.6 853.7,472.6 856.8,471.3 859.9,469.8 863.0,468.3 866.1,466.7 869.2,465.2 872.3,463.7 875.4,462.5 878.5,461.3 881.7,460.2 885.0,459.1 888.2,458.1 891.4,457.2 894.4,456.4 897.4,455.6 900.2,455.0 902.8,454.6 905.3,454.2 907.6,454.0 909.9,453.8 912.1,453.8 914.3,453.8 916.5,453.8 918.8,453.8 921.1,453.8 923.3,453.9 925.5,454.0 927.7,454.1 930.0,454.4 932.3,454.7 934.8,455.1 937.4,455.7 940.2,456.4 943.2,457.2 946.2,458.1 949.4,459.2 952.6,460.3 955.9,461.4 959.1,462.6 962.2,463.7 965.3,464.9 968.4,466.2 971.5,467.5 974.6,468.9 977.7,470.2 980.8,471.5 983.9,472.6 987.0,473.6 990.1,474.5 993.2,475.4 996.3,476.2 999.4,476.9 1002.5,477.5 1005.6,478.0 1008.7,478.4 1011.8,478.6 1014.9,478.7 1018.1,478.5 1021.2,478.2 1024.4,477.9 1027.5,477.4 1030.6,477.0 1033.6,476.5 1036.6,476.1 1039.5,475.7 1042.4,475.2 1045.3,474.6 1048.1,474.1 1050.8,473.6 1053.5,473.2 1056.0,473.0 1058.3,473.0 1060.5,473.3 1062.5,473.7 1064.5,474.2 1066.3,474.9 1068.0,475.7 1069.6,476.6 1071.1,477.6 1072.6,478.6 1073.9,479.7 1075.1,480.9 1076.3,482.1 1077.3,483.5 1078.3,484.9 1079.1,486.4 1079.9,488.1 1080.6,489.8 1081.2,491.7 1081.7,493.9 1082.1,496.4 1082.4,498.8 1082.6,501.2 1082.8,503.4 1082.9,505.2 1083.1,506.5 1083.1,966.5" fill="#f0e2c8" stroke="#3a3a3a" stroke-width="2" fill-opacity="0.92"/>
 <text x="918.8" y="596.4" font-size="12" text-anchor="middle" fill="#b02a2a">R1 上边和左边锯成大波浪（见图 8-4）</text>
 <rect x="766.9" y="519.5" width="316.2" height="447.0" fill="none" stroke="none" stroke-width="0.01" /><text x="925.0" y="724.9" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">冰箱罩侧板 R1（坐在床上看到的是这块板）</text><text x="925.0" y="739.9" font-size="12" text-anchor="middle" fill="#1d1d1d">冰箱在它后面，门朝左（朝过道）</text><text x="925.0" y="754.9" font-size="12" text-anchor="middle" fill="#1d1d1d">冰箱最大 38 宽 × 53 深 × 53.5 高</text><text x="925.0" y="769.9" font-size="12" text-anchor="middle" fill="#1d1d1d">右格（电池；验车时放清水桶）：从右门开端板的门拿</text>
 <line x1="838.2" y1="519.5" x2="838.2" y2="503.4" stroke="#b02a2a" stroke-width="3"/>
@@ -128,8 +129,7 @@
 <rect x="1868.8" y="430.2" width="117.8" height="7.4" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
 <text x="1868.2" y="450.7" font-size="10" text-anchor="middle" fill="#1d1d1d">折叠门 2 × 19</text>
 <rect x="1964.9" y="437.7" width="16.1" height="117.8" fill="none" stroke="#1f5fa8" stroke-width="1.5" stroke-dasharray="4 3"/>
-<rect x="1992.2" y="437.7" width="16.1" height="108.5" fill="none" stroke="#1f5fa8" stroke-width="1.5" stroke-dasharray="4 3"/>
-<text x="1961.2" y="491.0" font-size="9" text-anchor="end" fill="#1f5fa8">打开后折好的门贴在 K3 两边 →</text>
+<text x="1961.2" y="491.0" font-size="9" text-anchor="end" fill="#1f5fa8">水槽柜的门折好后贴在 K3 左边 →</text>
 <line x1="1607.9" y1="194.6" x2="1607.9" y2="430.2" stroke="#b02a2a" stroke-width="1"/><line x1="1602.9" y1="194.6" x2="1612.9" y2="194.6" stroke="#b02a2a" stroke-width="1"/><line x1="1602.9" y1="430.2" x2="1612.9" y2="430.2" stroke="#b02a2a" stroke-width="1"/><text x="1600.9" y="312.4" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1600.9 312.4)">端板 38（翻板桌合页）</text>
 <rect x="1981.0" y="194.6" width="11.2" height="235.6" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="2285.4" y="194.6" width="11.2" height="235.6" fill="#d9b98a" stroke="#3a3a3a" stroke-width="1.3" />
@@ -311,18 +311,18 @@
 <text x="2323.0" y="1755.4" font-size="14" text-anchor="start" fill="#b02a2a">两片用合页连成折叠门；右片合页装在 K3，往右折；左片装按钮锁，扣在 K13</text>
 <rect x="1840.0" y="1764.0" width="896.0" height="27.0" fill="#faf8f3" stroke="#bbb" stroke-width="0.8" />
 <text x="1847.0" y="1782.4" font-size="14" text-anchor="start" fill="#1d1d1d">K5b</text>
-<text x="1905.0" y="1782.4" font-size="14" text-anchor="start" fill="#1d1d1d">中间柜折叠门</text>
+<text x="1905.0" y="1782.4" font-size="14" text-anchor="start" fill="#1d1d1d">中间柜对开门</text>
 <text x="2055.0" y="1782.4" font-size="14" text-anchor="start" fill="#1d1d1d">12</text>
 <text x="2119.0" y="1782.4" font-size="14" text-anchor="start" fill="#1d1d1d">18.5 × 71.3</text>
 <text x="2269.0" y="1782.4" font-size="14" text-anchor="start" fill="#1d1d1d">2</text>
-<text x="2323.0" y="1782.4" font-size="14" text-anchor="start" fill="#b02a2a">两片用 2 个合页连成折叠门；左片合页装在 K3 上；右片装按钮锁</text>
+<text x="2323.0" y="1782.4" font-size="14" text-anchor="start" fill="#b02a2a">两扇各开各的：左扇合页在 K3，右扇合页在 K12（挨着冰箱，只能开到约 90°）；每扇一把按钮锁，装在中缝上角；中缝后面、台面底下拧一块小木块当锁扣</text>
 <rect x="1840.0" y="1791.0" width="896.0" height="27.0" fill="#fff" stroke="#bbb" stroke-width="0.8" />
 <text x="1847.0" y="1809.4" font-size="14" text-anchor="start" fill="#1d1d1d">K12</text>
 <text x="1905.0" y="1809.4" font-size="14" text-anchor="start" fill="#1d1d1d">门挡竖条</text>
 <text x="2055.0" y="1809.4" font-size="14" text-anchor="start" fill="#1d1d1d">18</text>
 <text x="2119.0" y="1809.4" font-size="14" text-anchor="start" fill="#1d1d1d">5 × 72.4</text>
 <text x="2269.0" y="1809.4" font-size="14" text-anchor="start" fill="#1d1d1d">1</text>
-<text x="2323.0" y="1809.4" font-size="14" text-anchor="start" fill="#1d1d1d">在 x 92.4–94.2，折叠门右边靠在它上面；锁舌扣在这里，贴防撞胶垫</text>
+<text x="2323.0" y="1809.4" font-size="14" text-anchor="start" fill="#1d1d1d">在 x 92.4–94.2；中间柜右扇门的合页装在它上面</text>
 <rect x="1840.0" y="1818.0" width="896.0" height="27.0" fill="#faf8f3" stroke="#bbb" stroke-width="0.8" />
 <text x="1847.0" y="1836.4" font-size="14" text-anchor="start" fill="#1d1d1d">K9</text>
 <text x="1905.0" y="1836.4" font-size="14" text-anchor="start" fill="#1d1d1d">右格前板（固定）</text>
@@ -423,7 +423,7 @@
 <text x="2323.0" y="2187.4" font-size="14" text-anchor="start" fill="#1d1d1d">用边角料</text>
 <text x="1840.0" y="2226.0" font-size="14" text-anchor="start" fill="#1d1d1d">· 橱柜整体抬高 5：台面上皮 75（26 厚相思木），竖板 72.4。台面两头在 75 高处比车身每边约宽 0.3，现场修。台面只有 140 宽：因为车身在 70 高的地方只有约 140 宽，两边各缩 4.5。</text>
 <text x="1840.0" y="2254.0" font-size="14" text-anchor="start" fill="#1d1d1d">· 柜子没有底板，直接站在车的木地板上；背面就是隔墙。全部用角码固定在木地板和隔墙上，不钻车身铁皮。</text>
-<text x="1840.0" y="2282.0" font-size="14" text-anchor="start" fill="#1d1d1d">· 门离地 0.8、上面留 0.3（以后想在过道铺地毯也行）。柜身、门、衣柜都是直角，不做斜角；露在外面的棱用砂纸磨圆。只有台面内角 R6 和 R1 的波浪边要用曲线锯。水槽柜、中间柜是折叠门，衣柜一扇门，都装按钮锁。</text>
+<text x="1840.0" y="2282.0" font-size="14" text-anchor="start" fill="#1d1d1d">· 门离地 0.8、上面留 0.3（以后想在过道铺地毯也行）。柜身、门、衣柜都是直角，不做斜角；露在外面的棱用砂纸磨圆。只有台面内角 R6 和 R1 的波浪边要用曲线锯。水槽柜是折叠门，中间柜是对开门，衣柜一扇门，都装按钮锁。</text>
 <text x="1840.0" y="2310.0" font-size="14" text-anchor="start" fill="#1d1d1d">· 冰箱 Sphere UCF44（38 × 53 × 53.5）在原马桶凳的位置，背靠右门，门朝过道。右门不再进出。</text>
 <text x="1840.0" y="2338.0" font-size="14" text-anchor="start" fill="#b02a2a">· 冰箱最大 38 宽 × 53 深 × 53.5 高（按 UCF44 留）。以后只买比它小的。冰箱到货先比一下，R1 最后装。</text>
 <text x="1840.0" y="2366.0" font-size="14" text-anchor="start" fill="#1d1d1d">· 右格（电池；验车时放清水 20L）被冰箱挡住，从右门打开右端板上的门 K10 拿。马桶在座位箱中格，见图 2。</text>
