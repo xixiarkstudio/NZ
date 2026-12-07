@@ -125,14 +125,12 @@
 <text x="2032.6" y="1304.9" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">K6</text><text x="2032.6" y="1321.2" font-size="13" text-anchor="middle" fill="#1d1d1d">36.8 × 38</text>
 <rect x="1953.5" y="1391.8" width="150.5" height="133.3" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
 <text x="2028.7" y="1455.0" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">D1</text><text x="2028.7" y="1471.2" font-size="13" text-anchor="middle" fill="#1d1d1d">35 × 31</text>
-<rect x="2113.4" y="1226.7" width="159.1" height="160.8" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" />
-<text x="2193.0" y="1303.6" font-size="13" text-anchor="middle" fill="#1d1d1d" font-weight="bold">W3</text><text x="2193.0" y="1319.9" font-size="13" text-anchor="middle" fill="#1d1d1d">37 × 37.4</text>
 <line x1="1290.0" y1="1548.0" x2="2322.0" y2="1548.0" stroke="#b02a2a" stroke-width="1"/><line x1="1290.0" y1="1543.0" x2="1290.0" y2="1553.0" stroke="#b02a2a" stroke-width="1"/><line x1="2322.0" y1="1543.0" x2="2322.0" y2="1553.0" stroke="#b02a2a" stroke-width="1"/><text x="1806.0" y="1564.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold">240</text>
 <line x1="1278.0" y1="1010.0" x2="1278.0" y2="1526.0" stroke="#b02a2a" stroke-width="1"/><line x1="1273.0" y1="1010.0" x2="1283.0" y2="1010.0" stroke="#b02a2a" stroke-width="1"/><line x1="1273.0" y1="1526.0" x2="1283.0" y2="1526.0" stroke="#b02a2a" stroke-width="1"/><text x="1271.0" y="1268.0" font-size="13" text-anchor="middle" fill="#b02a2a" font-weight="bold" transform="rotate(-90 1271.0 1268.0)">120</text>
 <text x="1290.0" y="1588.0" font-size="14" text-anchor="start" fill="#1d1d1d">① 顺着长边裁 1 条宽 50：截 150、36、45.8 → F1、M1（裁窄到 43.4）、W1（裁窄到 38）</text>
-<text x="1290.0" y="1612.0" font-size="14" text-anchor="start" fill="#1d1d1d">② 剩下的 69.6 宽：横裁 71.8、36、45.3、36.8、37 五块</text>
+<text x="1290.0" y="1612.0" font-size="14" text-anchor="start" fill="#1d1d1d">② 剩下的 69.6 宽：横裁 71.8、36、45.3、36.8 四块，最后剩的那块留整块</text>
 <text x="1290.0" y="1636.0" font-size="14" text-anchor="start" fill="#1d1d1d">③ 71.8 那块裁 39.3 → K9，余下截两块 23 → K15；36 那块截到 66 → K10</text>
-<text x="1290.0" y="1660.0" font-size="14" text-anchor="start" fill="#1d1d1d">④ 45.3 那块裁窄到 39.6，先截 10 → W6，剩下的 34.9 × 39.6 从中间顺裁成两片 19.6 → W5；余下裁 R4 38.4 × 17.1，再裁 D2 抽屉面板 37.2 × 7.6（整块）；36.8 那块截到 38 → K6，余下裁 D1 抽屉板 35 × 31；37 那块截到 37.4 → W3</text>
+<text x="1290.0" y="1660.0" font-size="14" text-anchor="start" fill="#1d1d1d">④ 45.3 那块裁窄到 39.6，先截 10 → W6，剩下的 34.9 × 39.6 从中间顺裁成两片 19.6 → W5；余下裁 R4 38.4 × 17.1，再裁 D2 抽屉面板 37.2 × 7.6（整块）；36.8 那块截到 38 → K6，余下裁 D1 抽屉板 35 × 31</text>
 <text x="110.0" y="1814.0" font-size="18" text-anchor="start" fill="#1d1d1d" font-weight="bold">相思木 2200 × 600 × 26</text>
 <rect x="110.0" y="1830.0" width="946.0" height="258.0" fill="#f1f1ee" stroke="#6b6b6b" stroke-width="2" />
 <text x="1047.4" y="2075.1" font-size="11" text-anchor="end" fill="#777">灰色 = 余料</text>
