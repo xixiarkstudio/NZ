@@ -7,11 +7,11 @@ from final1 import V, head, table, poly, t, mt, r, ln, RED, BLUE, PLY18, PLY12, 
 WATER, GREYW, TRAY, CURVE = "#cfe3f3", "#c9c4b8", "#e9d6ae", "#e3c9a0"
 K3A, K3B = 55.0, 56.8
 R, CX, CY = 8.0, 12.5, 218.8            # 45-degree corner panel: leg 8
-CW, CD, CH = 23.6, 29.6, 38.1          # Rotaform 20L: W x L x H
+CW, CD, CH = 23.0, 29.0, 48.0          # RV Mega 25L jerry can: W x D x H (web page)
 CAST = 4.4                             # dolly top (castor 3.2 est + 12 ply)
 YB = 248.5                             # can back face (0.3 off the partition)
 YF = YB - CD                           # can front face 218.9
-LX = (6.8, 31.0)                       # can left edges in the sink cabinet
+LX = (7.2, 31.1)                       # can left edges in the sink cabinet
 
 
 def arc(cx, cy, rr, a0, a1, n=24):
@@ -26,7 +26,7 @@ def mpoly(v, pts, fill, stroke="#3a3a3a", sw=1.3, extra=""):
 def sink():
     W, H = 1900, 3000
     o = head(W, H, "图 4 · 水桶：水槽柜两个 + 验车时再加两个 · 单位厘米",
-             "桶都是 Rotaform 20L（23.6 宽 × 29.6 深 × 38.1 高）。轮子高度、存水弯高度是估的，买到实物再改。")
+             "桶都是 RV Mega 25L（网页尺寸 23 宽 × 29 深 × 48 高），直接放地上。桶到货先量。")
     o.append('<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker></defs>')
     # ================= plan
     p = V(o, 110, 200, 11.0, -8, 253)
@@ -58,10 +58,9 @@ def sink():
     p.text(74.6, 205.5, "对开门 2 × 18.5", 11, fill=BLUE)
     # two cans on dollies
     for i, lx in enumerate(LX):
-        p.box(lx + 0.5, YF + 0.5, lx + CW - 0.5, YB - 0.5, TRAY, stroke="#7a5a2c", sw=1.6)
         p.box(lx, YF, lx + CW, YB, GREYW if i == 0 else WATER, extra='fill-opacity="0.85"')
-    p.note(LX[0] + CW / 2, 240, ["桶 A", "20L"], 13)
-    p.note(LX[1] + CW / 2, 240, ["桶 B", "20L"], 13)
+    p.note(LX[0] + CW / 2, 240, ["桶 A", "25L"], 13)
+    p.note(LX[1] + CW / 2, 240, ["桶 B", "25L"], 13)
     p.text(42.8, 222, "清 / 灰按接管定", 10)
     # batten
     p.box(8.0, 217.1, K3A, 218.9, "#8b5a2b")
@@ -72,10 +71,10 @@ def sink():
     p.text(27.7, 232.2, "下水口", 9)
     o.append(f'<circle cx="{p.A(46):.1f}" cy="{p.B(243.5):.1f}" r="{1.75*p.S:.1f}" fill="{BLUE}"/>')
     # middle: inspection grey can, on the floor
-    p.box(57.3, YF, 57.3 + CW, YB, GREYW, ["验车时", "灰水 20L", "直接放地上"], 12, extra='stroke-dasharray="6 4" fill-opacity="0.7"')
+    p.box(57.3, YF, 57.3 + CW, YB, GREYW, ["验车时", "灰水 25L", "直接放地上"], 12, extra='stroke-dasharray="6 4" fill-opacity="0.7"')
     p.note(92.5, 234, ["锅 碗"], 13)
     # right cell: inspection fresh can
-    p.box(110.0, 214.0, 110.0 + CW, 214.0 + CD, WATER, ["验车时", "清水 20L", "平时：电池"], 12, extra='stroke-dasharray="6 4" fill-opacity="0.7"')
+    p.box(110.0, 214.0, 110.0 + CW, 214.0 + CD, WATER, ["验车时", "清水 25L", "平时：电池"], 12, extra='stroke-dasharray="6 4" fill-opacity="0.7"')
     p.box(144.5, 212.8, 146.5, 246.8, "#c0392b", extra='fill-opacity="0.6"')
     p.text(147.5, 230, "K10 侧门 →", 10, "start", RED)
     # hoses
@@ -94,10 +93,10 @@ def sink():
     p.H(6.3, K3A, 248.8, "水槽柜内 48.7", off=-40)
     p.H(K3B, 104.1, 248.8, "中间柜内 47.3", off=-40)
     p.H(105.9, 142.7, 248.8, "右格内 36.8", off=-40)
-    p.H(LX[0], LX[1] + CW, 248.8, "两桶 47.8", off=-14)
+    p.H(LX[0], LX[1] + CW, 248.8, "两桶 46.9", off=-14)
     p.H(22.5, K3A, 196, "门洞 32.5", off=0, up=False)
     p.H(K3B, 92.4, 196, "门洞 35.6", off=0, up=False)
-    p.Vd(LX[1] + CW, YF, YB, "29.6", off=-6, left=True)
+    p.Vd(LX[1] + CW, YF, YB, "29", off=-6, left=True)
 
     # ================= front section
     s = V(o, 110, 1360, 11.0, -8, 79)
@@ -114,52 +113,48 @@ def sink():
     s.box(4.5, 72.4, 144.5, 75, BEN)
     s.box(105.9, 0, 142.7, 1.8, PLY18)
     s.box(12.7, 60, 42.7, 75, "#b8c0c6", ["水槽 Ø30 深 15"], 11, extra='fill-opacity="0.8"')
-    s.box(25.7, 42.5, 29.7, 60, "none", stroke=RED, sw=2, extra='stroke-dasharray="5 4"')
-    s.text(31, 50, "存水弯 + 接管：有 17.5（等实测）", 11, "start", RED)
+    s.box(25.7, 48, 29.7, 60, "none", stroke=RED, sw=2, extra='stroke-dasharray="5 4"')
+    s.text(34, 56.5, "存水弯横着装：有 12", 11, "start", RED)
     # sink cabinet cans
     for i, lx in enumerate(LX):
-        s.box(lx + 0.5, 3.2, lx + CW - 0.5, CAST, TRAY, stroke="#7a5a2c")
-        for cx in (lx + 2.5, lx + CW - 2.5):
-            o.append(f'<circle cx="{s.A(cx):.1f}" cy="{s.B(1.6):.1f}" r="{1.6*s.S:.1f}" fill="#555"/>')
-        s.box(lx, CAST, lx + CW, CAST + CH, GREYW if i == 0 else WATER, ["桶 " + "AB"[i], "20L", "高 38.1"], 13)
+        s.box(lx, 0, lx + CW, CH, GREYW if i == 0 else WATER, ["桶 " + "AB"[i], "25L", "高 48"], 13)
     # middle + right
-    s.box(57.3, 0, 57.3 + CW, CH, GREYW, ["验车时", "灰水 20L", "放地上"], 12, extra='stroke-dasharray="6 4" fill-opacity="0.7"')
-    s.box(110.0, 1.8, 110.0 + CW, 1.8 + CH, WATER, ["验车时", "清水 20L"], 12, extra='stroke-dasharray="6 4" fill-opacity="0.7"')
-    s.box(105.9, 42, 142.7, 43.2, PLY12)
-    s.text(124.3, 46, "K6 隔板 离地 42（活动）", 10)
-    s.text(124.3, 58, "上格（不放调料）", 11)
+    s.box(57.3, 0, 57.3 + CW, CH, GREYW, ["验车时", "灰水 25L", "放地上"], 12, extra='stroke-dasharray="6 4" fill-opacity="0.7"')
+    s.box(110.0, 1.8, 110.0 + CW, 1.8 + CH, WATER, ["验车时", "清水 25L"], 12, extra='stroke-dasharray="6 4" fill-opacity="0.7"')
+    s.box(105.9, 42, 142.7, 43.2, PLY12, extra='stroke-dasharray="5 3" fill-opacity="0.6"')
+    s.text(124.3, 53, "K6 隔板 离地 42（活动，验车放桶时拿掉）", 10)
+    s.text(124.3, 62, "上格（不放调料）", 11)
     s.text(92.5, 30, "锅 碗", 13)
     # hose holes
     for hx in (K3A, 104.1):
         o.append(f'<circle cx="{s.A(hx + 0.9):.1f}" cy="{s.B(62):.1f}" r="{1.5*s.S:.1f}" fill="#fff" stroke="{BLUE}" stroke-width="2"/>')
     s.text(80, 63.5, "清水管孔 Ø3（离地约 62）", 10, fill=BLUE)
-    s.line(29.7, 44, 69, 39.5, "#6d4c41", 3, dash="3 3")
-    s.text(62, 44, "灰水管（验车时）", 10, "start", "#6d4c41")
+    s.line(29.7, 53, 69, 49, "#6d4c41", 3, dash="3 3")
+    s.text(70, 53.5, "灰水管（验车时）", 10, "start", "#6d4c41")
     # dims
-    s.Vd(LX[1] + CW, 0, CAST + CH, f"{CAST + CH:.1f}", off=-12, left=True)
-    s.text(LX[1] + CW / 2, -3.5, "滑板 + 轮 共 4.4（估）", 10)
+    s.Vd(LX[1] + CW, 0, CH, "48", off=-12, left=True)
     s.Vd(6.3, 0, 60, "水槽底离地 60", off=40, size=11)
-    s.Vd(29.7, CAST + CH, 60, "17.5", off=12)
-    s.Vd(57.3 + CW, 0, CH, "38.1", off=12)
+    s.Vd(29.7, CH, 60, "12", off=12)
+    s.Vd(57.3 + CW, 0, CH, "48", off=12)
     s.Vd(144.5, 0, 72.4, "台面下 72.4", off=14, size=11)
     s.Vd(142.7, 1.8, 42, "40.2", off=-12, left=True, size=11)
     s.H(6.3, K3A, 0, "48.7", off=34, up=False)
     s.H(K3B, 104.1, 0, "47.3", off=34, up=False)
     s.H(105.9, 142.7, 0, "36.8", off=34, up=False)
-    s.H(LX[0], LX[0] + CW, 0, "23.6", off=62, up=False)
-    s.H(LX[1], LX[1] + CW, 0, "23.6", off=62, up=False)
+    s.H(LX[0], LX[0] + CW, 0, "23", off=62, up=False)
+    s.H(LX[1], LX[1] + CW, 0, "23", off=62, up=False)
 
     # ================= table
     rows = [["桶", "放哪", "怎么放", "什么时候用"],
-            ["桶 A 20L", "水槽柜左（在下水口下面）", "直接放地上；滑板 + 轮子以后再加", "平时"],
-            ["桶 B 20L", "水槽柜右", "直接放地上；滑板 + 轮子以后再加", "平时"],
-            ["灰水 20L", "中间柜左", "直接放地上，不加滑板", "验车 / 3 个人"],
-            ["清水 20L", "右格（电池格）", "直接放 K7 上，从 K10 侧门进出", "验车 / 3 个人"]]
-    yy = table(o, 60, 2560, "四个桶：Rotaform Jerry Can 20L Industrial，官网 $25.69 一个（Natural 不打孔，12/6 查）", rows, [130, 330, 420, 200], 16, 34)
-    notes = ["!盖子不含，要另买（价格没查）。官网标题写 58mm 盖、正文写 63mm 口，买前问清楚。",
-             "!桶 A、B 哪个装清水哪个装灰水，等存水弯量完、看怎么好接再定。灰水桶顶要比存水弯出口低。",
-             "过绿证时四个桶都直接放地上，不装滑板。桶顶 38.1，存水弯多出 4.4，有 21.9。K3 的位置：做柜子时把两个桶放进去，比着定（图上按两桶 47.2 + 留 1.5 算）。",
-             "清水 20 + 20 = 40，灰水 20 + 20 = 40，3 个人够（各要 36）。灰水桶都要有通气管通到车外。"]
+            ["桶 A 25L", "水槽柜左（在下水口下面）", "直接放地上", "平时"],
+            ["桶 B 25L", "水槽柜右", "直接放地上", "平时"],
+            ["灰水 25L", "中间柜左", "直接放地上，不加滑板", "验车 / 3 个人"],
+            ["清水 25L", "右格（电池格）", "直接放 K7 上，从 K10 侧门进出；先拿掉隔板 K6", "验车 / 3 个人"]]
+    yy = table(o, 60, 2560, "四个桶：RV Mega「25 litre Jerry Can with Cap」SKU 8009975，$29.99 一个，带盖（rvmega.co.nz，12/7 查）", rows, [130, 330, 420, 200], 16, 34)
+    notes = ["!尺寸是网页写的（高 48 × 宽 23 × 深 29），桶到货先量。只能网购，库存下单时才知道。",
+             "!存水弯横着装（U 弯和清洗盖朝下）：水槽下水口 → 存水弯 → 软管 → 灰水桶。桶 A、B 哪个装灰水，接管时看怎么顺再定。",
+             "四个桶都直接放地上。桶顶 48，到水槽底 12。以后要加滑板和轮子（约 4.4 高）就只剩 7.6，加之前先试。两桶宽 46，柜内净宽 48.7。",
+             "清水 25 + 25 = 50，灰水 25 + 25 = 50，3 个人够（各要 36）。灰水桶都要有通气管通到车外。"]
     for i, n_ in enumerate(notes):
         col = RED if n_.startswith("!") else "#1d1d1d"
         o.append(t(60, yy + 38 + i * 32, "· " + n_.lstrip("!"), 16, "start", col))
