@@ -42,17 +42,17 @@
 <rect x="215.1" y="503.4" width="868.0" height="16.1" fill="#b98b56" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="296.9" y="521.4" width="117.8" height="442.1" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.85"/>
 <rect x="416.0" y="521.4" width="117.8" height="442.1" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.85"/>
-<rect x="535.0" y="564.2" width="114.7" height="399.3" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.85"/>
-<rect x="651.0" y="564.2" width="114.7" height="399.3" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.85"/>
-<rect x="535.0" y="521.4" width="230.6" height="40.9" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.85"/>
+<rect x="535.0" y="570.4" width="114.7" height="393.1" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.85"/>
+<rect x="651.0" y="570.4" width="114.7" height="393.1" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.85"/>
+<rect x="535.0" y="521.4" width="230.6" height="47.1" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.85"/>
 <rect x="838.8" y="521.4" width="243.7" height="445.2" fill="#efe0c4" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.85"/>
 <text x="261.6" y="717.7" font-size="10" text-anchor="middle" fill="#1d1d1d" font-weight="bold">K13</text><text x="261.6" y="730.2" font-size="10" text-anchor="middle" fill="#1d1d1d">固定</text>
 <text x="649.1" y="1098.6" font-size="12" text-anchor="middle" fill="#7a5a2c">柜身、门、衣柜都是直角，露在外面的棱用砂纸磨圆（约 R0.5）。台面左前角磨小圆角 R1，内角 R6，靠床那头直角。金色圆点 = 按钮锁。</text>
 <text x="355.8" y="789.1" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">水槽柜</text><text x="355.8" y="804.1" font-size="12" text-anchor="middle" fill="#1d1d1d">折叠门</text><text x="355.8" y="819.1" font-size="12" text-anchor="middle" fill="#1d1d1d">左片 19</text><text x="355.8" y="834.1" font-size="12" text-anchor="middle" fill="#1d1d1d">按钮锁扣 K13</text>
 <text x="474.9" y="796.5" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">右片 19</text><text x="474.9" y="811.5" font-size="12" text-anchor="middle" fill="#1d1d1d">合页在 K3</text><text x="474.9" y="826.5" font-size="12" text-anchor="middle" fill="#1d1d1d">往右折</text>
 <circle cx="311.2" cy="627.4" r="7" fill="#c9a227" stroke="#3a3a3a" stroke-width="1.5"/>
-<text x="592.1" y="789.1" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">中间柜</text><text x="592.1" y="804.1" font-size="12" text-anchor="middle" fill="#1d1d1d">对开门</text><text x="592.1" y="819.1" font-size="12" text-anchor="middle" fill="#1d1d1d">左扇 18.5 × 64.4</text><text x="592.1" y="834.1" font-size="12" text-anchor="middle" fill="#1d1d1d">合页在 K3</text>
-<text x="708.0" y="796.5" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">锅 碗</text><text x="708.0" y="811.5" font-size="12" text-anchor="middle" fill="#1d1d1d">右扇 18.5 × 64.4</text><text x="708.0" y="826.5" font-size="12" text-anchor="middle" fill="#1d1d1d">合页在 K12</text>
+<text x="592.1" y="789.1" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">中间柜</text><text x="592.1" y="804.1" font-size="12" text-anchor="middle" fill="#1d1d1d">对开门</text><text x="592.1" y="819.1" font-size="12" text-anchor="middle" fill="#1d1d1d">左扇 18.5 × 63.4</text><text x="592.1" y="834.1" font-size="12" text-anchor="middle" fill="#1d1d1d">合页在 K3</text>
+<text x="708.0" y="796.5" font-size="12" text-anchor="middle" fill="#1d1d1d" font-weight="bold">锅 碗</text><text x="708.0" y="811.5" font-size="12" text-anchor="middle" fill="#1d1d1d">右扇 18.5 × 63.4</text><text x="708.0" y="826.5" font-size="12" text-anchor="middle" fill="#1d1d1d">合页在 K12</text>
 <rect x="761.9" y="903.3" width="3.7" height="31.0" fill="#555" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="534.4" y="903.3" width="3.7" height="31.0" fill="#555" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="529.4" y="903.3" width="3.7" height="31.0" fill="#555" stroke="#3a3a3a" stroke-width="1.3" />
@@ -66,9 +66,9 @@
 <rect x="529.4" y="580.9" width="3.7" height="31.0" fill="#555" stroke="#3a3a3a" stroke-width="1.3" />
 <rect x="413.5" y="580.9" width="3.7" height="31.0" fill="#555" stroke="#3a3a3a" stroke-width="1.3" />
 <text x="577.8" y="546.8" font-size="11" text-anchor="middle" fill="#1d1d1d">抽屉 D2</text>
-<circle cx="637.3" cy="596.4" r="7" fill="#c9a227" stroke="#3a3a3a" stroke-width="1.5"/>
-<circle cx="663.4" cy="596.4" r="7" fill="#c9a227" stroke="#3a3a3a" stroke-width="1.5"/>
-<circle cx="650.3" cy="541.8" r="7" fill="#c9a227" stroke="#3a3a3a" stroke-width="1.5"/>
+<circle cx="637.3" cy="602.6" r="7" fill="#c9a227" stroke="#3a3a3a" stroke-width="1.5"/>
+<circle cx="663.4" cy="602.6" r="7" fill="#c9a227" stroke="#3a3a3a" stroke-width="1.5"/>
+<circle cx="650.3" cy="544.9" r="7" fill="#c9a227" stroke="#3a3a3a" stroke-width="1.5"/>
 <rect x="265.9" y="503.4" width="186.0" height="93.0" fill="#b8c0c6" stroke="#3a3a3a" stroke-width="1.3" fill-opacity="0.7" stroke-dasharray="4 3"/><text x="358.9" y="553.8" font-size="11" text-anchor="middle" fill="#1d1d1d" font-weight="bold">圆水槽 Ø30 深 15（已买）</text>
 <line x1="472.4" y1="503.4" x2="472.4" y2="367.0" stroke="#1565c0" stroke-width="3" stroke-dasharray="5 3"/>
 <line x1="472.4" y1="367.0" x2="401.1" y2="367.0" stroke="#1565c0" stroke-width="3" stroke-dasharray="5 3"/>
@@ -316,44 +316,44 @@
 <text x="1847.0" y="1782.4" font-size="14" text-anchor="start" fill="#1d1d1d">K5b</text>
 <text x="1905.0" y="1782.4" font-size="14" text-anchor="start" fill="#1d1d1d">中间柜对开门</text>
 <text x="2055.0" y="1782.4" font-size="14" text-anchor="start" fill="#1d1d1d">12</text>
-<text x="2119.0" y="1782.4" font-size="14" text-anchor="start" fill="#1d1d1d">18.5 × 64.4</text>
+<text x="2119.0" y="1782.4" font-size="14" text-anchor="start" fill="#1d1d1d">18.5 × 63.4</text>
 <text x="2269.0" y="1782.4" font-size="14" text-anchor="start" fill="#1d1d1d">2</text>
 <text x="2323.0" y="1782.4" font-size="14" text-anchor="start" fill="#b02a2a">在抽屉下面。两扇各开各的：左扇合页在 K3，右扇合页在 K12（挨着冰箱，只能开到约 90°）；每扇一把按钮锁，装在中缝上角，扣在横条 D3 上</text>
 <rect x="1840.0" y="1791.0" width="896.0" height="27.0" fill="#fff" stroke="#bbb" stroke-width="0.8" />
 <text x="1847.0" y="1809.4" font-size="14" text-anchor="start" fill="#1d1d1d">D1</text>
-<text x="1905.0" y="1809.4" font-size="14" text-anchor="start" fill="#1d1d1d">餐具抽屉底板</text>
+<text x="1905.0" y="1809.4" font-size="14" text-anchor="start" fill="#1d1d1d">抽屉板（就一块板）</text>
 <text x="2055.0" y="1809.4" font-size="14" text-anchor="start" fill="#1d1d1d">12 余料</text>
 <text x="2119.0" y="1809.4" font-size="14" text-anchor="start" fill="#1d1d1d">35 × 31</text>
 <text x="2269.0" y="1809.4" font-size="14" text-anchor="start" fill="#1d1d1d">1</text>
-<text x="2323.0" y="1809.4" font-size="14" text-anchor="start" fill="#b02a2a">不用滑轨。四周钉木条（高 4.5），里面放买的餐具盒；底板两边搭在滑道 D4 上推拉，滑道上擦蜡；离台面底 0.5，两边各留 0.3</text>
+<text x="2323.0" y="1809.4" font-size="14" text-anchor="start" fill="#b02a2a">不做侧板、不用滑轨。前面钉面板 D2；两边夹在上下木条 D4 中间推拉，木条上擦蜡；板上面到台面底净高 6；两边各留 0.3。板底后面拧一个小木块，拉到头碰到横条 D3，不会掉。里面卡餐具盒的木方以后比着加</text>
 <rect x="1840.0" y="1818.0" width="896.0" height="27.0" fill="#faf8f3" stroke="#bbb" stroke-width="0.8" />
 <text x="1847.0" y="1836.4" font-size="14" text-anchor="start" fill="#1d1d1d">D2</text>
 <text x="1905.0" y="1836.4" font-size="14" text-anchor="start" fill="#1d1d1d">抽屉面板（露在外面）</text>
 <text x="2055.0" y="1836.4" font-size="14" text-anchor="start" fill="#1d1d1d">12</text>
-<text x="2119.0" y="1836.4" font-size="14" text-anchor="start" fill="#1d1d1d">37.2 × 6.6</text>
+<text x="2119.0" y="1836.4" font-size="14" text-anchor="start" fill="#1d1d1d">37.2 × 7.6</text>
 <text x="2269.0" y="1836.4" font-size="14" text-anchor="start" fill="#1d1d1d">1</text>
-<text x="2323.0" y="1836.4" font-size="14" text-anchor="start" fill="#b02a2a">整块，12 mm 第 2 张裁；离地 65.5–72.1，和下面两扇门一样宽；钉在抽屉前面；中间一把按钮锁，扣在台面底下的小木块上，木块顺便挡住抽屉不让拉掉（位置等锁到货比着定）</text>
+<text x="2323.0" y="1836.4" font-size="14" text-anchor="start" fill="#b02a2a">整块，12 mm 第 2 张裁；离地 64.5–72.1，和下面两扇门一样宽；钉在抽屉板前边；中间一把按钮锁，扣在台面底下的小木块上（位置等锁到货比着定）</text>
 <rect x="1840.0" y="1845.0" width="896.0" height="27.0" fill="#fff" stroke="#bbb" stroke-width="0.8" />
 <text x="1847.0" y="1863.4" font-size="14" text-anchor="start" fill="#1d1d1d">D3</text>
 <text x="1905.0" y="1863.4" font-size="14" text-anchor="start" fill="#1d1d1d">横条（门和抽屉之间）</text>
 <text x="2055.0" y="1863.4" font-size="14" text-anchor="start" fill="#1d1d1d">18 余料</text>
 <text x="2119.0" y="1863.4" font-size="14" text-anchor="start" fill="#1d1d1d">35.6 × 4</text>
 <text x="2269.0" y="1863.4" font-size="14" text-anchor="start" fill="#1d1d1d">1</text>
-<text x="2323.0" y="1863.4" font-size="14" text-anchor="start" fill="#b02a2a">平放（厚 1.8 朝上下），横在 K3 和 K12 之间，离地 64.4–66.2，跟竖板前边齐平；抽屉从它上面滑过；两扇门的锁扣在它上面</text>
+<text x="2323.0" y="1863.4" font-size="14" text-anchor="start" fill="#b02a2a">平放（厚 1.8 朝上下），横在 K3 和 K12 之间，离地 63.4–65.2，跟竖板前边齐平；抽屉板从它上面滑过；两扇门的锁扣在它上面</text>
 <rect x="1840.0" y="1872.0" width="896.0" height="27.0" fill="#faf8f3" stroke="#bbb" stroke-width="0.8" />
 <text x="1847.0" y="1890.4" font-size="14" text-anchor="start" fill="#1d1d1d">D4</text>
 <text x="1905.0" y="1890.4" font-size="14" text-anchor="start" fill="#1d1d1d">抽屉滑道木条</text>
 <text x="2055.0" y="1890.4" font-size="14" text-anchor="start" fill="#1d1d1d">18 余料</text>
-<text x="2119.0" y="1890.4" font-size="14" text-anchor="start" fill="#1d1d1d">34 × 3</text>
-<text x="2269.0" y="1890.4" font-size="14" text-anchor="start" fill="#1d1d1d">2</text>
-<text x="2323.0" y="1890.4" font-size="14" text-anchor="start" fill="#b02a2a">立着拧（高 3），上边离地 66.2：左边一根拧在 K3 上，右边一根拧在挂板上</text>
+<text x="2119.0" y="1890.4" font-size="14" text-anchor="start" fill="#1d1d1d">34 × 3 两根 + 34 × 2 两根</text>
+<text x="2269.0" y="1890.4" font-size="14" text-anchor="start" fill="#1d1d1d">4</text>
+<text x="2323.0" y="1890.4" font-size="14" text-anchor="start" fill="#b02a2a">只用螺丝拧，不上胶（以后想换滑轨可以拆）。下面两根高 3，上边离地 65.2；上面两根高 2，下边离地 66.5；左边拧在 K3 上，右边拧在挂板 D5 上</text>
 <rect x="1840.0" y="1899.0" width="896.0" height="27.0" fill="#fff" stroke="#bbb" stroke-width="0.8" />
 <text x="1847.0" y="1917.4" font-size="14" text-anchor="start" fill="#1d1d1d">D5</text>
 <text x="1905.0" y="1917.4" font-size="14" text-anchor="start" fill="#1d1d1d">挂板</text>
 <text x="2055.0" y="1917.4" font-size="14" text-anchor="start" fill="#1d1d1d">18 余料</text>
-<text x="2119.0" y="1917.4" font-size="14" text-anchor="start" fill="#1d1d1d">33 × 9.2</text>
+<text x="2119.0" y="1917.4" font-size="14" text-anchor="start" fill="#1d1d1d">33 × 10.2</text>
 <text x="2269.0" y="1917.4" font-size="14" text-anchor="start" fill="#1d1d1d">1</text>
-<text x="2323.0" y="1917.4" font-size="14" text-anchor="start" fill="#1d1d1d">拧在台面底下，贴在 K12 后面（x 92.4–94.2），下边离地 63.2</text>
+<text x="2323.0" y="1917.4" font-size="14" text-anchor="start" fill="#1d1d1d">拧在台面底下，贴在 K12 后面（x 92.4–94.2），下边离地 62.2</text>
 <rect x="1840.0" y="1926.0" width="896.0" height="27.0" fill="#faf8f3" stroke="#bbb" stroke-width="0.8" />
 <text x="1847.0" y="1944.4" font-size="14" text-anchor="start" fill="#1d1d1d">K12</text>
 <text x="1905.0" y="1944.4" font-size="14" text-anchor="start" fill="#1d1d1d">门挡竖条</text>
