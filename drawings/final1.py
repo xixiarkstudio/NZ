@@ -80,9 +80,9 @@ def rpath(v, pts, radii, fill, stroke="#3a3a3a", sw=1.3, extra=""):
     return f'<path d="{s}Z" fill="{fill}" stroke="{stroke}" stroke-width="{sw}" {extra}/>'
 
 
-def r1_pts():
+def r1_pts(P=None):
     """Fridge side panel R1 outline (model x, z): straight right edge and bottom, wavy top and left (QQ's sketch)."""
-    P = [(91.5, 30), (91.5, 40), (90.6, 47), (88.4, 53), (87.5, 60), (88.6, 66.5), (91, 70.5), (91.6, 74), (92.2, 78), (95, 81.5),
+    P = P or [(91.5, 30), (91.5, 40), (90.6, 47), (88.4, 53), (87.5, 60), (88.6, 66.5), (91, 70.5), (91.6, 74), (92.2, 78), (95, 81.5),
          (100, 82.5), (106, 81.5), (112, 79.2), (118, 78), (123, 79), (128, 81.5), (133, 83), (138, 82.6), (142, 80.5), (144.5, 77)]
     Q = [P[0]] + P + [P[-1]]
     out = [(91.5, 0.3)]
@@ -93,7 +93,7 @@ def r1_pts():
             c = [0.5 * ((2 * p1[j]) + (-p0[j] + p2[j]) * u + (2 * p0[j] - 5 * p1[j] + 4 * p2[j] - p3[j]) * u * u
                         + (-p0[j] + 3 * p1[j] - 3 * p2[j] + p3[j]) * u ** 3) for j in (0, 1)]
             out.append((max(87.5, min(144.5, c[0])), min(83, c[1])))
-    return out + [(144.5, 77), (144.5, 0.3)]
+    return out + [P[-1], (144.5, 0.3)]
 
 
 def head(W, H, title, sub):
