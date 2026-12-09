@@ -91,16 +91,14 @@ o.append('''<p>问店员：</p>
 <div class="en">Which screws fit this hinge? I need them 12 mm long, countersunk.</div>
 <div class="en">Could you cut these sheets on the panel saw from my cutting list? How much is it per cut?</div>''')
 # Mitre 10
-M = [('m269162', 'https://ccapi.mitre10.co.nz/medias/sys_master/productimages/h16/h0c/10937923633182/Mitre10-300x300_Mitre10-WorkingFormat_269162xlg/Mitre10-300x300-Mitre10-WorkingFormat-269162xlg.jpg',
-      'Black+Decker 18V POWERCONNECT Cordless Pendulum Jigsaw Skin Only', 'SKU 269162',
-      'https://www.mitre10.co.nz/shop/black-decker-18v-powerconnect-cordless-pendulum-jigsaw-skin-only/p/269162', 89.99, 1, '曲线锯，只有机身，用你现有的电池'),
+M = [
      ('m277302', 'https://ccapi.mitre10.co.nz/medias/sys_master/productimages/h17/hc4/8815843770398/Mitre10-300x300_Mitre10-WorkingFormat_277302xlg/Mitre10-300x300-Mitre10-WorkingFormat-277302xlg.jpg',
       'Number 8 Jigsaw Blade Set 14 Piece Assorted', 'SKU 277302',
-      'https://www.mitre10.co.nz/shop/number-8-jigsaw-blade-set-14-piece-assorted/p/277302', 12.75, 1, '曲线锯条 14 支')]
-o.append('<h2>2. Mitre 10 Cromwell（20 Elspeth Street）</h2><table>' + H)
+      'https://www.mitre10.co.nz/shop/number-8-jigsaw-blade-set-14-piece-assorted/p/277302', 12.75, 1, '曲线锯条 14 支（买曲线锯时没一起买的话）')]
+o.append('<h2>2. Mitre 10 Cromwell（20 Elspeth Street）— 曲线锯已买</h2><table>' + H)
 for k, iu, name, code, url, price, q, note in M: o.append(tr(img(k, iu), name, code, url, price, q, note))
 o.append(tr('', '灰水管、管夹', '', '', None, None, '等水槽柜装好、量了长度再买；估 $30'))
-o.append('<tr class="sum"><td></td><td></td><td colspan="3">小计</td><td class="n">约 $133</td></tr></table>')
+o.append('<tr class="sum"><td></td><td></td><td colspan="3">小计</td><td class="n">约 $43</td></tr></table>')
 # online
 O = [('o-toilet', 'https://cdn.shopify.com/s/files/1/0966/9931/8553/files/10_litre_portable_toilet_and_fix-a-potty_bracket_for_Green_certification.png?v=1782257847&width=300',
       '10L Portable Toilet + Fix-a-Potty Bracket', 'Kiwi Self Contained',
@@ -117,6 +115,6 @@ o.append('<h2>3. 网购（点链接下单）</h2><table>' + H)
 for k, iu, name, code, url, price, q, note in O: o.append(tr(img(k, iu) if k else '', name, code, url, price, q, note))
 o.append('<tr class="sum"><td></td><td></td><td colspan="3">小计（含运费估 $40）</td><td class="n">约 $414</td></tr></table>')
 o.append('<div class="en">Will this pump tap fit a 26 mm thick benchtop? What is the maximum benchtop thickness?</div>')
-o.append(f'<h2>合计</h2><p>Bunnings 约 ${total_b:.0f} + Mitre 10 约 $133 + 网购约 $414 = 约 ${total_b+133+414:.0f}。坐垫还没定（等试坐 Farmlands 垫子），没算在内。</p></body></html>')
+o.append(f'<h2>合计</h2><p>Bunnings 约 ${total_b:.0f} + Mitre 10 约 $43 + 网购约 $414 = 约 ${total_b+43+414:.0f}。曲线锯已买，不在清单里。坐垫还没定（等试坐 Farmlands 垫子），没算在内。</p></body></html>')
 open(os.path.join(D, 'buy-list.html'), 'w', encoding='utf8').write('\n'.join(o))
 print('bunnings', round(total, 2), 'with paint+cut', round(total_b, 2))
